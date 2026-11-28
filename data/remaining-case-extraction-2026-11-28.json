@@ -90,7 +90,7 @@
     },
     {
       "id": "EYESPY",
-      "source_ids": ["HYAS-EYESPY-WHITEPAPER-2023", "SIMS-EYESPY-AUTHOR-2023"],
+      "source_ids": ["HYAS-EYESPY-WHITEPAPER-2023", "HYAS-EYESPY-2023"],
       "field_status": ["not_reported", "reported", "not_reported", "reported", "reported", "not_reported", "outside_scope", "not_reported"],
       "basis": "HYAS author describes in-memory generation, compilation and correction in a proof of concept. The archived whitepaper URL was inaccessible in this pass; the author's syndicated 2023 explanation says the demonstrator intentionally withheld weaponized functions. See source-access caveat in companion note.",
       "decisive_limit": "A described compile/repair loop without version-specific activation and remote task records cannot establish the strict claim."

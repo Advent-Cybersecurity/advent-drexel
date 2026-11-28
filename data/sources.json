@@ -304,7 +304,7 @@
     "title": "EyeSpy Proof-of-Concept",
     "published": "2023-08-02",
     "url": "https://securityboulevard.com/2023/08/eyespy-proof-of-concept/",
-    "note": "First-party prototype claim without quantitative trials or independent before/after artifacts in the public article."
+    "note": "First-party syndicated author account of the EyeSpy prototype and deliberate omissions, without quantitative trials or independent before/after artifacts. The archived technical whitepaper was inaccessible during the 2026-11-28 pass."
   },
   {
     "id": "HUANG-LLM-VARIANTS-2024",
@@ -4213,14 +4213,6 @@
     "note": "One-workstation controlled Windows study of 12 synthetic agents, 3 AI components and 9 benign workloads, repeated five times. It establishes some endpoint observability and important temporal limits, not a malware detection rate or universal coverage. See docs/recoverability-and-device-budget-audit-2026-11-28.md."
   },
   {
-    "id": "SIMS-EYESPY-AUTHOR-2023",
-    "publisher": "Jeff Sims / HYAS; syndicated author post",
-    "title": "EyeSpy Proof-of-Concept",
-    "published": "2023-08-02",
-    "url": "https://securityboulevard.com/2023/08/eyespy-proof-of-concept/",
-    "note": "Author explanation of EyeSpy proof-of-concept claims and deliberate omissions. The archived technical whitepaper was inaccessible during the 2026-11-28 pass; this post is primary authorship but lacks a version-specific run trace."
-  },
-  {
     "id": "VANGALA-DEPENDENCY-GAPS-2026",
     "publisher": "Vangala et al.; AAAI / SRI author copy",
     "title": "AI-Generated Code Is Not Reproducible (Yet): An Empirical Study of Dependency Gaps in LLM-Based Coding Agents",
@@ -4243,5 +4235,61 @@
     "published": "2026-09-22",
     "url": "https://arxiv.org/html/2609.26749v1",
     "note": "Controlled single-function C/C++ repair metric study. Compiler success varies with harness and flag and can reward non-repair; does not estimate Drexel patch reliability. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "LIU-LOCAL-2026",
+    "publisher": "Liu et al.; arXiv version 1",
+    "title": "LOCAL: Enabling Learning On-device Contiguously for Agent LLMs",
+    "published": "2026-08-15",
+    "url": "https://arxiv.org/html/2608.15241v1",
+    "note": "Single 24 GB GPU, 7B-class-model runtime study of continuous inference and adapter training. It measures model-version continuity and resource contention, not executable-code revision or malware. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "HUANG-REALEMBEDBENCH-2026",
+    "publisher": "Huang et al.; arXiv version 1",
+    "title": "RealEmbedBench: Benchmarking LLMs on Real-World Application-Layer Embedded Software Tasks",
+    "published": "2026-11-08",
+    "url": "https://arxiv.org/html/2611.11469v1",
+    "note": "Embedded-code benchmark with 610 cross-OS pairs. Its 0.1667 Harmony-to-RT-Thread six-model mean rests on one task; the role and sample-size limits matter. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "MA-LIR-LVM-2026",
+    "publisher": "Ma et al.; Journal of Systems Architecture online article",
+    "title": "LIR+LVM: Bounded execution of LLM-generated code on microcontrollers",
+    "published": "2026",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1383762126003310",
+    "note": "Accessible abstract and search snippets only; full article blocked in this pass. Restricted program language and device-side VM are a bounded portability comparator, not a general-purpose local model or Drexel trace. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "SYROS-KERKOPORTA-2026",
+    "publisher": "Syros et al.; arXiv version 1",
+    "title": "Kerkoporta: Injecting Structured-Output Backdoors in Reasoning Coding Agents",
+    "published": "2026-10-29",
+    "url": "https://arxiv.org/html/2611.00138v1",
+    "note": "Controlled compromised-agent-checkpoint study. Harness transfer and ordinary-task utility concern agent actions; the paper's stealth metric is false triggering, not endpoint detection. No resident executable-code revision was studied. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-TRAINED-TO-BETRAY-2026",
+    "publisher": "Microsoft Security Research and AI Red Team",
+    "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
+    "published": "2026-11-12",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
+    "note": "First-party summary of two laboratory post-training agent-backdoor studies, with harness-dependent transfer. No Drexel resident revision or defender-invisibility finding. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "LI-CONTINUAL-HARNESS-2026",
+    "publisher": "Jia Li; arXiv version 1",
+    "title": "Can Coding Agents Sustain Continual Evolution without Forgetting?",
+    "published": "2026-11-02",
+    "url": "https://arxiv.org/html/2611.03219v1",
+    "note": "Single-model, sampled-task study of agent-harness evolution across task families and loss of prior-task performance; no same-process payload revision. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "LI-ADR-MLSYS-2026",
+    "publisher": "Li et al.; MLSys 2026 Industry Track / arXiv version 1",
+    "title": "ADR: An Agentic Detection System for Enterprise Agentic AI Security",
+    "published": "2026-05-17",
+    "url": "https://arxiv.org/html/2605.17380v1",
+    "note": "Enterprise agent-session detector. On ADR-Bench, 28/42 malicious and 0/260 benign task alerts; production credential-exposure precision is a separate metric. No resident-malware or Drexel detection trial. See docs/recoverability-and-device-budget-audit-2026-11-28.md."
   }
 ]
