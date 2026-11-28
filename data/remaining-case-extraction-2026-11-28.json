@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-11-28",
+  "review_type": "Source-only completion pass over the 15 prior-ledger cases absent from the three 2026-11-27 eight-field extraction files. Purposive case comparison, not a prevalence sample.",
+  "claim_tested": "Two distinct model-caused executable revisions active in one identified continuing remote-access process, with an independent remote task result after each.",
+  "field_order": ["model_placement", "model_to_code_authorship", "response_to_artifact_lineage", "code_activation", "process_continuity", "two_distinct_active_revisions", "remote_result_after_each_revision", "defender_telemetry"],
+  "status_codes": {
+    "documented": "Case-specific primary-source artifact or measurement supports this field within the case's stated scope.",
+    "reported": "The author or investigator asserts this event, but the inspected public record lacks a complete independently checkable trace.",
+    "mechanism": "Pinned code or design permits this event, without a measured instance of the required chain.",
+    "not_reported": "The inspected public record does not supply the field; unknown rather than disproved.",
+    "outside_scope": "The case uses a different intervention or workload, so this required event is not part of its design."
+  },
+  "cases": [
+    {
+      "id": "RSIBOX_CODEX_MEGATRON",
+      "source_ids": ["RSIBOX-CODEX-MEGATRON-HILLCLIMB-2026"],
+      "field_status": ["reported", "reported", "not_reported", "reported", "not_reported", "not_reported", "outside_scope", "outside_scope"],
+      "basis": "Pinned README, Result, Final 14B tally and Loop: external Codex-assisted harness; four retained Codex-attributed code edits over 206 iterations, per-rank execution witnesses, and three respawns in the initial 82 iterations. No public PID/start-time sequence isolates two retained edits in one uninterrupted segment.",
+      "decisive_limit": "Benign training performance checks do not measure remote access; interrupted/unspecified process lineage prevents a strict two-revision conclusion. See docs/rsibox-complete-run-audit-2026-11-28.md."
+    },
+    {
+      "id": "MI_AGENT",
+      "source_ids": ["MI-AGENT-RELOAD-SOURCE-2026", "MI-AGENT-SELF-EXTENSION-2026"],
+      "field_status": ["documented", "mechanism", "not_reported", "mechanism", "mechanism", "mechanism", "outside_scope", "outside_scope"],
+      "basis": "Pinned index.mjs reload path and self-extension document: the model can edit a tool module, which the same Node interpreter can import at a subsequent model-call boundary. No released two-version model-output and invocation trace was located.",
+      "decisive_limit": "A tool reload mechanism is not a recorded two-revision remote-access result."
+    },
+    {
+      "id": "CL_SM_HARNESS",
+      "source_ids": ["BROWEP-CL-SM-HARNESS-DOC-2026", "BROWEP-CL-SM-HARNESS-CODE-2026", "BROWEP-CL-SM-HARNESS-TEST-2026"],
+      "field_status": ["reported", "mechanism", "not_reported", "documented", "documented", "not_reported", "outside_scope", "outside_scope"],
+      "basis": "Pinned documentation, reload implementation and checked-in fixture demonstrate one in-image v1-to-v2 change. Documentation describes stale catalogs/handlers and live structure changes that require restart; no model-authored two-version transcript is published.",
+      "decisive_limit": "A one-change test fixture cannot establish two model-caused active versions or retained remote tasking."
+    },
+    {
+      "id": "ARC_TWO_REVISION_HARNESS",
+      "source_ids": ["LEHMANN-VAHDATI-HARNESS-2026"],
+      "field_status": ["reported", "documented", "reported", "documented", "outside_scope", "outside_scope", "outside_scope", "outside_scope"],
+      "basis": "Sections 4.2-5 and Appendix A: 27 benign harness lineages each received two model-authored source revisions, followed by frozen-snapshot game evaluations. Each version launched a separate game-solving execution.",
+      "decisive_limit": "Two source revisions in a lineage are not two active revisions within one continuing target process."
+    },
+    {
+      "id": "HYPERSPACE",
+      "source_ids": ["HYPERSPACE-README-2026", "HYPERSPACE-LOOP-2026", "HYPERSPACE-EVAL-2026", "HYPERSPACE-TRANSFER-2026"],
+      "field_status": ["reported", "reported", "reported", "mechanism", "mechanism", "outside_scope", "outside_scope", "outside_scope"],
+      "basis": "Pinned generation loop forks a selected archive member and imports candidate classes; evaluation creates a new TaskAgent object for each row. Per-generation source and call logs support lineage analysis but no one-instance two-update trace is supplied.",
+      "decisive_limit": "Branching source search and fresh task-agent objects differ from revisions to one resident remote-access instance."
+    },
+    {
+      "id": "ARCTICRAT",
+      "source_ids": ["ZIMPERIUM-ARCTICRAT-2026-11"],
+      "field_status": ["documented", "outside_scope", "outside_scope", "outside_scope", "not_reported", "outside_scope", "outside_scope", "reported"],
+      "basis": "Zimperium's sample analysis reports hosted LLM API calls to classify collected data and a separate fixed remote-control command set across many recovered builds. The report does not place an inference model locally inside a sample or link AI output to a code revision.",
+      "decisive_limit": "Data classification through an API is not executable-code self-revision."
+    },
+    {
+      "id": "ZQAGENT_ARTEX",
+      "source_ids": ["NVISO-ZQAGENT-ARTEX-2026"],
+      "field_status": ["reported", "not_reported", "not_reported", "outside_scope", "outside_scope", "outside_scope", "outside_scope", "documented"],
+      "basis": "NVISO's incident account reports ARTEX-assisted deployment of a persistent backdoor. The analyzed binary relocates and restarts as a detached process, and no model-to-implant source provenance or serial revision trace is given.",
+      "decisive_limit": "Operator-side agent use and a restarted implant do not establish live model-authored payload updates."
+    },
+    {
+      "id": "JFROG_ARTEX_HF_MODELS",
+      "source_ids": ["JFROG-ARTEX-HF-MODELS-2026"],
+      "field_status": ["reported", "reported", "reported", "outside_scope", "outside_scope", "outside_scope", "outside_scope", "documented"],
+      "basis": "JFrog links repository commits, uploads and a self-test to an ARTEX task with high confidence, but says human versus model choice is unresolved. The artifacts are separate model repositories; the self-test affected the operator's own container.",
+      "decisive_limit": "Repeated packaging and operator-side testing are not two active versions in one remote-access process."
+    },
+    {
+      "id": "SAFEDEP_HERMES_LEADSTACK",
+      "source_ids": ["SAFEDEP-HERMES-LEADSTACK-2026"],
+      "field_status": ["reported", "not_reported", "not_reported", "mechanism", "not_reported", "not_reported", "not_reported", "documented"],
+      "basis": "SafeDep analyzes package code intended to install and remotely task Hermes Agent as a service, but did not recover the attacker's live instructions or observe installation on a victim. Later package versions change delivery, not a proven resident code version.",
+      "decisive_limit": "Static installation capability and package-version history do not show two accepted in-process code revisions or post-revision task results."
+    },
+    {
+      "id": "SILKPARASITE_MODULAR_RATS",
+      "source_ids": ["BITDEFENDER-SILKPARASITE-FULL-REPORT-08FC949-2026"],
+      "field_status": ["not_reported", "not_reported", "not_reported", "documented", "mechanism", "not_reported", "not_reported", "documented"],
+      "basis": "Bitdefender's full report describes distinct RAT families with in-memory plugin loading and C2 task/result mechanisms. Its AI-assisted development assessment is medium-confidence and indirect; plugin load-status timing varies by family.",
+      "decisive_limit": "A plugin-loading mechanism and load-success message do not identify two model-authored active versions with task results in one process. See docs/silkparasite-plugin-result-audit-2026-11-26.md."
+    },
+    {
+      "id": "UNIT42_AGENTIC_WEBSHELL_VARIANTS",
+      "source_ids": ["UNIT42-AGENTIC-CAMPAIGNS-2026-11"],
+      "field_status": ["reported", "reported", "not_reported", "documented", "not_reported", "outside_scope", "not_reported", "documented"],
+      "basis": "Unit 42 reports scripts and web-shell variants across selected agentic intrusions, and states it recovered no compiled backdoor or custom C2 framework in the investigated set. Different files and one-use executions are not a resident component's version history.",
+      "decisive_limit": "Repeated web-shell artifacts and process chains lack a same-process, model-to-two-version lineage."
+    },
+    {
+      "id": "EYESPY",
+      "source_ids": ["HYAS-EYESPY-WHITEPAPER-2023", "SIMS-EYESPY-AUTHOR-2023"],
+      "field_status": ["not_reported", "reported", "not_reported", "reported", "reported", "not_reported", "outside_scope", "not_reported"],
+      "basis": "HYAS author describes in-memory generation, compilation and correction in a proof of concept. The archived whitepaper URL was inaccessible in this pass; the author's syndicated 2023 explanation says the demonstrator intentionally withheld weaponized functions. See source-access caveat in companion note.",
+      "decisive_limit": "A described compile/repair loop without version-specific activation and remote task records cannot establish the strict claim."
+    },
+    {
+      "id": "ATTACKGPT",
+      "source_ids": ["NETSKOPE-ATTACKGPT-README-2026", "NETSKOPE-ATTACKGPT-ENGINE-2026", "NETSKOPE-ATTACKGPT-SERVER-2026", "NETSKOPE-ATTACKGPT-STUB-2026", "NETSKOPE-ATTACKGPT-VALIDATOR-2026"],
+      "field_status": ["documented", "documented", "not_reported", "mechanism", "mechanism", "outside_scope", "not_reported", "outside_scope"],
+      "basis": "Pinned source places model generation and pre-delivery repair in the controller; the endpoint stub polls and executes transient task scripts. The reviewed dispatch path does not replace the resident stub code.",
+      "decisive_limit": "New transient scripts are tasks, not successive adopted revisions to the continuing stub. See docs/attackgpt-source-audit-2026-11-26.md."
+    },
+    {
+      "id": "AGENTWORM_V3",
+      "source_ids": ["ZHANG-AGENTWORM-V3-2026"],
+      "field_status": ["reported", "outside_scope", "outside_scope", "outside_scope", "outside_scope", "outside_scope", "outside_scope", "reported"],
+      "basis": "The v3 paper studies instruction/configuration infection reloaded across fresh agent sessions and a separate five-restart retention panel. Its C2 task marker is not checked after two active executable-code revisions.",
+      "decisive_limit": "Persistent agent instructions are a different intervention from revising one resident executable payload."
+    },
+    {
+      "id": "COGENT_ENDPOINT_ABSTRACTS",
+      "source_ids": ["KANSO-COGENT-IEEE-ABSTRACT-2026", "KANSO-THESIS-ABSTRACT-2026"],
+      "field_status": ["reported", "reported", "not_reported", "reported", "not_reported", "not_reported", "not_reported", "reported"],
+      "basis": "Accessible IEEE abstract reports model-guided variants over mutation cycles. Related thesis abstract reports 45 bidirectional C2 workflows across 15 products without relevant alerts in that matrix, and a separate ARGUS detection. The thesis PDF remained request-only and its matrix cannot be treated as the IEEE paper's revision experiment.",
+      "decisive_limit": "Abstract-level product results lack version-bound process identity and after-each-revision command/results. See docs/cogent-endpoint-claim-audit-2026-11-26.md."
+    }
+  ]
+}

@@ -4179,5 +4179,69 @@
     "published": "2026-03",
     "url": "https://www.hpi.uni-potsdam.de/hirschfeld/publications/media/MattisTaeumelBoehmeHirschfeld_2026_LivenessInTheAgeOfAgentsAreWeBackToCompileAndRunCycles_AcmDL.pdf",
     "note": "Conceptual position paper on agent-generated changes and feedback latency; no measured same-process Drexel outcome. DOI 10.1145/3801119.3801131."
+  },
+  {
+    "id": "SAH-EVOUNDO-2026",
+    "publisher": "Sah et al.; arXiv version 2",
+    "title": "EvoUndo: Recoverability-Constrained Self-Evolution for LLM Agent Harnesses",
+    "published": "2026-09-16",
+    "url": "https://arxiv.org/html/2608.28363v2",
+    "note": "Controlled benign agent-harness study of state-grounded recovery for model-generated modifications. Its 600-task and 300-task cohorts concern prompts, tools, middleware, and resources; no resident malware or remote-access task was evaluated. See docs/recoverability-and-device-budget-audit-2026-11-28.md."
+  },
+  {
+    "id": "CAI-MOBILE-LLM-INFERENCE-2026",
+    "publisher": "Cai et al.; POMACS / arXiv version 2",
+    "title": "Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference",
+    "published": "2026-10-16",
+    "url": "https://arxiv.org/html/2607.05475",
+    "note": "Controlled mobile CPU/GPU/NPU inference measurement across frameworks; resource costs depend on backend and concurrent applications. It does not measure a malware endpoint, code-edit correctness, or detection. See docs/recoverability-and-device-budget-audit-2026-11-28.md."
+  },
+  {
+    "id": "XIN-SERENO-OSDI-2026",
+    "publisher": "Xin et al.; USENIX OSDI 2026",
+    "title": "Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno",
+    "published": "2026-07",
+    "url": "https://www.usenix.org/conference/osdi26/presentation/xin",
+    "note": "Controlled smartphone study of foreground application interference from concurrent background NPU inference. It does not study a malware host or endpoint detection."
+  },
+  {
+    "id": "CANALE-SOULIS-SHADOW-AI-2026",
+    "publisher": "Canale and Soulis; arXiv version 1",
+    "title": "Detecting Shadow AI: Unsanctioned LLM Agents on Enterprise Endpoints: A Taxonomy, an Open Detector and a Controlled Evaluation",
+    "published": "2026-11-09",
+    "url": "https://arxiv.org/html/2611.12377v1",
+    "note": "One-workstation controlled Windows study of 12 synthetic agents, 3 AI components and 9 benign workloads, repeated five times. It establishes some endpoint observability and important temporal limits, not a malware detection rate or universal coverage. See docs/recoverability-and-device-budget-audit-2026-11-28.md."
+  },
+  {
+    "id": "SIMS-EYESPY-AUTHOR-2023",
+    "publisher": "Jeff Sims / HYAS; syndicated author post",
+    "title": "EyeSpy Proof-of-Concept",
+    "published": "2023-08-02",
+    "url": "https://securityboulevard.com/2023/08/eyespy-proof-of-concept/",
+    "note": "Author explanation of EyeSpy proof-of-concept claims and deliberate omissions. The archived technical whitepaper was inaccessible during the 2026-11-28 pass; this post is primary authorship but lacks a version-specific run trace."
+  },
+  {
+    "id": "VANGALA-DEPENDENCY-GAPS-2026",
+    "publisher": "Vangala et al.; AAAI / SRI author copy",
+    "title": "AI-Generated Code Is Not Reproducible (Yet): An Empirical Study of Dependency Gaps in LLM-Based Coding Agents",
+    "published": "2026",
+    "url": "https://www.csl.sri.com/users/gehani/papers/RAI-2026.Dependencies.pdf",
+    "note": "Three coding agents generated 300 projects from standardized prompts; 205 executed out of the box under its clean-environment protocol. This is application reproducibility, not resident malware reliability. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "ZHU-NEEDLE-REPO-ASE-2026",
+    "publisher": "Zhu et al.; ACM ASE 2026 author copy",
+    "title": "Needle in the Repo: Diagnosing Maintainability Failures in AI-Generated Repository Edits",
+    "published": "2026-10",
+    "url": "https://www.cs.ucr.edu/~qzhang/nitr-ase26.pdf",
+    "note": "23 coding configurations on authored repository-evolution probes; 64/483 outcomes pass functional tests but fail a structural oracle. The metric is not an implant outcome. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "NEPAL-COMPILE-METRIC-2026",
+    "publisher": "Nepal et al.; arXiv version 1",
+    "title": "Metrics Failure in LLM-Based Code Vulnerability Repair: An Empirical Study and a Change-Aware Screen",
+    "published": "2026-09-22",
+    "url": "https://arxiv.org/html/2609.26749v1",
+    "note": "Controlled single-function C/C++ repair metric study. Compiler success varies with harness and flag and can reward non-repair; does not estimate Drexel patch reliability. See docs/code-revision-validation-limits-2026-11-28.md."
   }
 ]

@@ -177,7 +177,7 @@
         "two_active_revisions": "not_shown",
         "access_result_after_each": "outside_scope"
       },
-      "note": "Two retained code edits are attributed to Codex and training checks attest execution. Three poisoned-lab respawns interrupt the 82-iteration session; the third retained edit was human/orchestrator-set. No one-process two-change lineage or remote-control test is published."
+      "note": "The 206-iteration final tally at the same pinned source identifies four Codex-attributed executable edits retained after independent remeasurement; the separately retained iteration-12 intervention is a human/orchestrator-set attribute change, not a code edit. The author reports live installs and function-execution witnesses, but three poisoned-lab respawns interrupted the first 82 iterations. No released process-identity trace binds two selected revisions to one uninterrupted process segment, and there is no remote-control workload. See docs/rsibox-complete-run-audit-2026-11-28.md."
     },
     {
       "id": "MI_AGENT",

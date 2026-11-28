@@ -14,6 +14,10 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |
 | [27 November accepted-version evidence chain](live-update-evidence-chain-2026-11-27.md) | Re-extracts four additional live-update comparators and separates accepted artifacts, loaded code, selected calls, and version-specific outcomes. |
 | [27 November revision placement and continuity](revision-placement-and-continuity-2026-11-27.md) | Re-extracts five more cases, separating offline builds, restored-endpoint trials, benign in-process revision, traffic parameters, and operator-side redevelopment. |
+| [28 November remaining-case boundary audit](remaining-case-boundary-audit-2026-11-28.md) | Completes eight-field coverage of the 31 prior-ledger cases and states the joined-evidence limit. |
+| [28 November RSIBOX complete-run audit](rsibox-complete-run-audit-2026-11-28.md) | Corrects the earlier 82-iteration snapshot using the pinned source's 206-iteration final tally. |
+| [28 November recoverability and device-budget audit](recoverability-and-device-budget-audit-2026-11-28.md) | Adds primary evidence on update rollback, host interference, and endpoint agent observability. |
+| [28 November code-revision validation limits](code-revision-validation-limits-2026-11-28.md) | Reviews dependency portability, structural regression, and compile-rate validity for future benign study design. |
 | [27 November platform-policy boundaries](platform-policy-boundaries-2026-11-27.md) | Compares documented Windows, Linux, and macOS update paths with conditional policy constraints. |
 | [27 November environmental-observation trust](environment-observation-trust-2026-11-27.md) | Reviews observation provenance, noisy tools, benchmark validity, and defender collection health. |
 | [Drexel feasibility assessment](drexel-feasibility-assessment.md) | The original claim and the available public evidence. |
