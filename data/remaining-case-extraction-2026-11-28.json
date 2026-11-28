@@ -91,9 +91,9 @@
     {
       "id": "EYESPY",
       "source_ids": ["HYAS-EYESPY-WHITEPAPER-2023", "HYAS-EYESPY-2023"],
-      "field_status": ["not_reported", "reported", "not_reported", "reported", "reported", "not_reported", "outside_scope", "not_reported"],
-      "basis": "HYAS author describes in-memory generation, compilation and correction in a proof of concept. The archived whitepaper URL was inaccessible in this pass; the author's syndicated 2023 explanation says the demonstrator intentionally withheld weaponized functions. See source-access caveat in companion note.",
-      "decisive_limit": "A described compile/repair loop without version-specific activation and remote task records cannot establish the strict claim."
+      "field_status": ["documented", "reported", "not_reported", "reported", "reported", "not_reported", "outside_scope", "not_reported"],
+      "basis": "The archived 13-page HYAS white paper, pages 4-11, describes OpenAI API generation of C# source, in-memory compile/invoke, one illustrated successful module reflection, and an error-retry design. Page 2 calls the proof of concept deliberately curtailed. See docs/eyespy-archived-primary-audit-2026-11-28.md.",
+      "decisive_limit": "The illustrated invocation and retry design lack a named process and two accepted version-specific remote task records. No defender stack or alert measurement is given."
     },
     {
       "id": "ATTACKGPT",

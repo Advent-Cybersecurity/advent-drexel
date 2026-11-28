@@ -1,0 +1,15 @@
+# Managed-runtime lifetime and visibility boundaries
+
+28 November 2026. Source-only follow-up to the [archived EyeSpy audit](eyespy-archived-primary-audit-2026-11-28.md). This note checks vendor documentation for whether an in-memory module should be assumed invisible or easily replaced. It does not inspect a live endpoint or test a security product.
+
+## What an in-memory assembly changes
+
+HYAS's original paper says EyeSpy generated a managed module through a remote model API, compiled it in memory, and invoked it by reflection. The absence of an ordinary executable file for that module is a narrow storage claim. It is **not** evidence that the module's execution leaves no runtime or defender-observable record.
+
+Microsoft documents [.NET loader and binder events](https://learn.microsoft.com/en-us/dotnet/fundamentals/diagnostics/runtime-loader-binder-events) for assembly/module loads and unloads. The documented assembly-load event includes flags distinguishing dynamic and collectible assemblies; module-load events identify dynamic modules. These are *available event types*, not proof that a particular defender collected them for EyeSpy or would alert on them. The event stream also does not, by itself, identify the model response that caused a module to exist or verify the later task outcome.
+
+Microsoft's [managed assembly unloadability guidance](https://learn.microsoft.com/en-us/dotnet/standard/assembly/unloadability) shows a separate continuity constraint: a collectible load context unloads cooperatively only after executing frames and external strong references to its types or instances are gone. This matters to any proposed serial module replacement because a new accepted module does not prove the previous version ceased executing or that state was transferred correctly. The documented mechanism is for applicable .NET runtimes and contexts; the EyeSpy white paper does not identify a version-by-version unload or reference-lifetime trace.
+
+For a particular Windows security stack, Microsoft's [AMSI integration description](https://learn.microsoft.com/en-us/defender-endpoint/amsi-on-mdav) lists supported script and assembly inspection surfaces, including .NET Framework 4.8 or newer, and says Defender combines memory scanning and behavioral monitoring. Its [custom data collection documentation](https://learn.microsoft.com/en-us/defender-endpoint/custom-data-collection) describes optional process, image-load, network, and script event families, with deployment prerequisites and collection latency. These product capabilities cannot be converted into a detection rate without a named version, policy, collection configuration, observation interval, benign comparator, and independently graded outcome.
+
+**Research implication:** The two-revision outcome needs both an invocation witness for each version and a clear account of old-version lifetime. Defender visibility must be measured on the same time line as model request, code activation, and task result. In-memory generation alone supports neither universal invisibility nor reliable same-process replacement.

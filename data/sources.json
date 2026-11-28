@@ -304,7 +304,7 @@
     "title": "EyeSpy Proof-of-Concept",
     "published": "2023-08-02",
     "url": "https://securityboulevard.com/2023/08/eyespy-proof-of-concept/",
-    "note": "First-party syndicated author account of the EyeSpy prototype and deliberate omissions, without quantitative trials or independent before/after artifacts. The archived technical whitepaper was inaccessible during the 2026-11-28 pass."
+    "note": "First-party syndicated author account of the EyeSpy prototype and deliberate omissions, without quantitative trials or independent before/after artifacts. The original white paper was subsequently retrieved from the Internet Archive; see HYAS-EYESPY-WHITEPAPER-2023 and docs/eyespy-archived-primary-audit-2026-11-28.md."
   },
   {
     "id": "HUANG-LLM-VARIANTS-2024",
@@ -4291,5 +4291,53 @@
     "published": "2026-05-17",
     "url": "https://arxiv.org/html/2605.17380v1",
     "note": "Enterprise agent-session detector. On ADR-Bench, 28/42 malicious and 0/260 benign task alerts; production credential-exposure precision is a separate metric. No resident-malware or Drexel detection trial. See docs/recoverability-and-device-budget-audit-2026-11-28.md."
+  },
+  {
+    "id": "FAN-SELF-REWRITING-WEIGHTS-2026",
+    "publisher": "Fan et al.; arXiv version 1",
+    "title": "Language Models Can Rewrite Their Own Weights",
+    "published": "2026-11-16",
+    "url": "https://arxiv.org/html/2611.21885v1",
+    "note": "27B model weight-editing study with held-out math outcomes and eight reported second-protocol sessions, each starting from base weights; smaller models failed in the reported setup. No endpoint payload-code revision. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "NGUYEN-AI-CHECKPOINTING-2026",
+    "publisher": "Nguyen et al.; HPDC 2026 / arXiv version 1",
+    "title": "Towards Transparent Checkpointing with AI-driven Code Generation",
+    "published": "2026-06-29",
+    "url": "https://arxiv.org/html/2606.30921v1",
+    "note": "Frontier-agent predeployment checkpoint/restart code on six selected MPI applications, with independent fail/relaunch validation and substantial time/token costs. Process restart is explicit; no live payload-code continuity. See docs/recoverability-and-device-budget-audit-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-DOTNET-LOADER-EVENTS-2026",
+    "publisher": "Microsoft Learn",
+    "title": ".NET runtime loader and binder events",
+    "published": "accessed 2026-11-28",
+    "url": "https://learn.microsoft.com/en-us/dotnet/fundamentals/diagnostics/runtime-loader-binder-events",
+    "note": "Documents dynamic and collectible assembly-load flags and module events. Instrumentation availability is not a claim of particular Defender collection or alerting; see docs/managed-runtime-visibility-and-lifetime-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-DOTNET-UNLOADABILITY-2026",
+    "publisher": "Microsoft Learn",
+    "title": "How to use and debug assembly unloadability in .NET",
+    "published": "accessed 2026-11-28",
+    "url": "https://learn.microsoft.com/en-us/dotnet/standard/assembly/unloadability",
+    "note": "Collectible load-context unload is cooperative and can be held by executing frames and strong references. It does not prove EyeSpy unload behavior; see docs/managed-runtime-visibility-and-lifetime-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-DEFENDER-AMSI-2026",
+    "publisher": "Microsoft Learn",
+    "title": "Anti-malware Scan Interface integration with Microsoft Defender Antivirus",
+    "published": "accessed 2026-11-28",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/amsi-on-mdav",
+    "note": "Documents supported inspection surfaces and behavior/memory monitoring. No EyeSpy-specific or universal detection result; see docs/managed-runtime-visibility-and-lifetime-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-MDE-CUSTOM-DATA-2026",
+    "publisher": "Microsoft Learn",
+    "title": "Custom data collection in Microsoft Defender for Endpoint",
+    "published": "accessed 2026-11-28",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/custom-data-collection",
+    "note": "Describes optional collection of process, image-load, network and script events under prerequisites; not a default-coverage or detection-rate measurement. See docs/managed-runtime-visibility-and-lifetime-2026-11-28.md."
   }
 ]
