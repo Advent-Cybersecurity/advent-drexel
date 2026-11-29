@@ -4771,5 +4771,21 @@
     "published": "2024-09-17",
     "url": "https://arxiv.org/html/2409.11276",
     "note": "7B specialist action selector in a finite network-security simulator on one 32-GB V100; three-scenario results fall with task complexity and simulated stochastic defender. No model-authored executable-code revision, resident process, remote-access continuity, or live EDR. Detailed figures are from 2024 preprint, not assumed identical to 2026 journal publication. See docs/specialized-cyber-model-feasibility-2026-11-11.md."
+  },
+  {
+    "id": "PINTO-DB-AGENT-ACCESS-2026-V1",
+    "publisher": "Pinto; arXiv v1",
+    "title": "Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning",
+    "published": "2026-11-12",
+    "url": "https://arxiv.org/html/2611.17304v1",
+    "note": "Retrospective one-system field observation: eight database incidents in ten days; all five concurrency-dependent incidents had false starts and runtime evidence access gaps, four mixed with reasoning errors. No controlled access/model comparison or resident-code update. See docs/runtime-evidence-and-model-contract-audit-2026-11-28.md."
+  },
+  {
+    "id": "WENG-AGENT-CALL-CONTRACTS-2026-V1",
+    "publisher": "Weng et al.; arXiv v1",
+    "title": "When Code Becomes an LLM Call: An Empirical Study of Call-Site Contracts in Agentic Systems",
+    "published": "2026-10-17",
+    "url": "https://arxiv.org/html/2610.24545v1",
+    "note": "496 call sites in 40 selected open-source agents; 26/492 sites with judged expected constraints met the full reconstructed contract despite 82% having before/after code checks. Normative audit and selected trigger tests, not a malware frequency or resident-update experiment. See docs/runtime-evidence-and-model-contract-audit-2026-11-28.md."
   }
 ]
