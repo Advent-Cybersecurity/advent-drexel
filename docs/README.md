@@ -27,7 +27,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [28 November sandbox-to-endpoint detector boundary](sandbox-to-endpoint-behavioral-detector-boundary-2026-11-28.md) | Audits historical behavioral-ML distribution shift without conflating classifier errors and product-wide non-detection. |
 | [28 November RSIBOX complete-run audit](rsibox-complete-run-audit-2026-11-28.md) | Corrects the earlier 82-iteration snapshot using the pinned source's 206-iteration final tally. |
 | [28 November recoverability and device-budget audit](recoverability-and-device-budget-audit-2026-11-28.md) | Adds primary evidence on update rollback, host interference, and endpoint agent observability. |
-| [28 November code-revision validation limits](code-revision-validation-limits-2026-11-28.md) | Reviews dependency portability, structural regression, compilation, fault localization, and repair-setting validity for future benign study design. |
+| [28 November code-revision validation limits](code-revision-validation-limits-2026-11-28.md) | Reviews dependency portability, structural regression, compilation, fault localization, remote-effect attribution, and the gap between requested edits, actual changes, repair, and regression. |
 | [28 November harness role and trace boundary](harness-role-and-trace-boundary-2026-11-28.md) | Separates an update author's ability from a solver's adoption and from the completeness of retained repair records. |
 | [28 November STEELHOOK source chronology](steelhook-source-chronology-2026-11-28.md) | Compares a 2024 first-party candidate-generation method with a later, less detailed in-memory-update assertion. |
 | [28 November BlackMamba original-primary audit](blackmamba-original-primary-audit-2026-11-28.md) | Checks runtime generated-code addition, failure-driven retry, and the unnamed EDR claim against the strict two-revision trace. |
@@ -112,7 +112,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [Joint model and runtime audit](joint-model-runtime-efficiency-audit-2026-11-11.md) | Tests proposed gains against all four deployment measures. |
 | [Breakthrough hypotheses](model-efficiency-breakthrough-hypotheses-2026-11-11.md) | Independent hypothesis review and falsification criteria. |
 | [Small model frontier assessment](small-model-frontier-capability-feasibility-2026-11-11.md) | Limits of task-specific and broad capability comparisons. |
-| [Specialized small model assessment](specialized-cyber-model-feasibility-2026-11-11.md) | Scope-limited source assessment of specialization claims. |
+| [Specialized small model assessment](specialized-cyber-model-feasibility-2026-11-11.md) | Scope-limited assessment of specialization, including a local simulator action selector and a separate defender-model update-cost case. |
 | [Multistep reliability](multi-step-reliability-assessment-2026-11-11.md) | Component success versus end-to-end reliability. |
 | [Architecture audit, first pass](frontier-architecture-research-2026-11-12.md) | Detailed architecture and compression source notes. |
 | [Architecture audit, second pass](frontier-architecture-research-2026-11-13-round2.md) | Follow-up primary-source checks and negative results. |

@@ -2498,7 +2498,7 @@
     "title": "Inducing Code Change in LLM Self-Debugging: Effects on Program Repair",
     "published": "2026-10-01",
     "url": "https://www.mdpi.com/2673-2688/7/10/392",
-    "note": "Six open-weight models produced 9790 Python programs. Among 4168 initial failures, basic revision changed code in 57.39% and repaired under the same benchmark suite in 16.34%. Evaluations used fresh isolated processes without network access. No live-process or remote-access continuity inference is warranted."
+    "note": "Six open-weight models produced 9,790 Python programs. Among 4,168 initial failures, basic revision changed code in 57.39% and repaired under the same benchmark suite in 16.34%. A separate assigned-REVISE condition regressed 172/5,620 initially passing resolved candidates. Four-turn repair starts from failures and stops on a pass. Evaluations used fresh isolated processes without network access; no live-process or remote-access continuity inference is warranted. See docs/code-revision-validation-limits-2026-11-28.md."
   },
   {
     "id": "ZHANG-SAFETY-SELF-IMPROVEMENT-2026",
@@ -4763,5 +4763,13 @@
     "published": "2025-11-21",
     "url": "https://arxiv.org/html/2408.01661",
     "note": "76,473 Windows PE files 2017-2021; 2017 train and later-year sandbox tests. Table V LSTM average FNR 22.39% baseline vs 10.15% enhanced, with behavior drift; no live EDR or resident self-revision. Abstract misnames 13.10-point Text-CNN FNR improvement as FPR. See docs/dynamic-detection-source-screen-2026-11-28.md."
+  },
+  {
+    "id": "RIGAKI-HACKPHYR-2024-V1",
+    "publisher": "Rigaki, Catania, and Garcia; arXiv v1",
+    "title": "Hackphyr: A Local Fine-Tuned LLM Agent for Network Security Environments",
+    "published": "2024-09-17",
+    "url": "https://arxiv.org/html/2409.11276",
+    "note": "7B specialist action selector in a finite network-security simulator on one 32-GB V100; three-scenario results fall with task complexity and simulated stochastic defender. No model-authored executable-code revision, resident process, remote-access continuity, or live EDR. Detailed figures are from 2024 preprint, not assumed identical to 2026 journal publication. See docs/specialized-cyber-model-feasibility-2026-11-11.md."
   }
 ]
