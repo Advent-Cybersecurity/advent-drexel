@@ -5195,5 +5195,13 @@
     "published": "2007",
     "url": "https://ipads.sjtu.edu.cn/_media/publications/chen-polus.pdf",
     "note": "Prepared live updater changes code/data in a running server process and retains old versions for rollback; selected vsftpd, sshd, and Apache releases and timing tests do not establish a model-authored two-revision remote task chain. Later TSE 2011 article is an expansion of the same lineage. See docs/polus-inprocess-rollback-boundary-2026-11-28.md."
+  },
+  {
+    "id": "LE-PATCH-BENCHMARK-RELIABILITY-2026",
+    "publisher": "Dang K Le, Wenxuan Shi, and Xinyu Xing, arXiv preprint",
+    "title": "On the Reliability of LLM-Based Vulnerability Patching Benchmarks",
+    "published": "2026-10-07",
+    "url": "https://arxiv.org/html/2610.10150v1",
+    "note": "112 curated historical repair cases show selected failure-input, regression, and developer-test outcomes depend on oracle and disclosed agent information; case studies show leakage and evaluation-error confounds. These are offline patches, not live model-caused serial resident revisions. See docs/patch-benchmark-oracle-sensitivity-2026-11-28.md."
   }
 ]
