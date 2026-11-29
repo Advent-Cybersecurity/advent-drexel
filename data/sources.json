@@ -4795,5 +4795,21 @@
     "published": "2026-11-21",
     "url": "https://github.com/open-agent-infra/RSInfer/blob/bd26c7e1554211a578e733f7e2fc59feb3a21452/README.md",
     "note": "Author reports 95 live applies and zero restarts in a six-hour autonomous session on 4xSM100 and a 475.2-GiB served checkpoint. Applies include code/config classes; inspected README and dated notes do not provide a 95-row response-to-code-to-active-version-to-function trace. Separate four-hour account reports 29 applies and two cold starts; relation not stated. See docs/rsinfer-aggregate-live-apply-claim-audit-2026-11-28.md."
+  },
+  {
+    "id": "SUBUDHI-GATED-SELF-MOD-2026",
+    "publisher": "Subudhi et al.; Technical Disclosure Commons",
+    "title": "Gated Self-Modification of a Running Software Agent Using Impact-Scope Routing and Functional-Replica Admission Testing",
+    "published": "2026-11-16",
+    "url": "https://www.tdcommons.org/dpubs_series/13125/",
+    "note": "Abstract-level disclosure describes expert-directed source changes, admission gating, hot-load for some edit classes, replica check for others. Full download returned 403 during review; accessible record gives no measured two-revision active-version/function trace. Screened only; see docs/self-editing-agent-disclosure-screen-2026-11-28.md."
+  },
+  {
+    "id": "ROBOL-SELF-EVOLVING-AGENTS-2026",
+    "publisher": "Robol and Giorgini; AAMAS 2026 extended abstract/arXiv",
+    "title": "Self-Evolving Software Agents",
+    "published": "2026-04-29",
+    "url": "https://arxiv.org/html/2604.27264",
+    "note": "Short qualitative BDI-LLM agent prototype claims generated executable behaviors in a dynamic multi-agent setting, but reports no task counts, version/process trace, after-each independent function, or remote-access outcome. Screened only; see docs/self-editing-agent-disclosure-screen-2026-11-28.md."
   }
 ]
