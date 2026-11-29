@@ -88,6 +88,8 @@ Time zone: America/New_York. This log records the source-only review requested f
 
 | 21:18–21:19 | Read Huntley's [first-party Jiti account](https://ghuntley.com/lisp/) and [pinned source tree](https://github.com/ghuntley/jiti/tree/70146a2236dcd34696807102028af943cf0be370), including the README's worker and revision claims, model endpoint, illustrative chat, scripted repair, and experiment program. | Jiti supports a benign model-directed live-definition design, but the published examples do not join two accepted model-caused versions, one identified process, and after-each independent remote tasks. The default model endpoint is hosted, and managed checkpoints have declared-effect scope. See [Jiti boundary](jiti-live-lisp-model-boundary-2026-11-28.md). |
 
+| 21:20–21:21 | Read [Zheng et al.'s primary eBPF verifier paper](https://arxiv.org/html/2607.02748v1) and its [workshop abstract](https://ebpf.github.io/2026/papers), checking selected rejection reports, the separate 75-task repair benchmark, stage-specific outcomes, and model/feedback comparisons. | 235 of 936 candidate reports reproduced as verifier rejections on one stack; 44/235 required non-source remedies. The localized diagnostic improved one-shot 27B results from 22/75 to 38/75, but a hosted model's one-retry comparison reversed direction. No live serial code update or endpoint model budget. See [verifier-feedback audit](ebpf-verifier-feedback-boundary-2026-11-28.md). |
+
 ## Source-selection guardrails
 
 - Do not treat search snippets, syndicated summaries, or a title such as “agentic RAT” as a function trace. Use original methods and per-version evidence where available.

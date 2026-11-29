@@ -4893,6 +4893,14 @@
     "note": "Repository documents persistent worker, accepted definitions, caller checks, revision store, scripted repair and a separate model experiment program. Illustrative conversation is not an archived joined run; default model endpoint is hosted. See docs/jiti-live-lisp-model-boundary-2026-11-28.md."
   },
   {
+    "id": "ZHENG-BPFIX-VERIFIER-DIAGNOSTIC-2026-V1",
+    "publisher": "Zheng et al.; arXiv preprint v1 and eBPF 2026 proceedings",
+    "title": "Characterizing and Bridging the Diagnostic Gap in eBPF Verifier Rejections",
+    "published": "2026-07-02",
+    "url": "https://arxiv.org/html/2607.02748v1",
+    "note": "235 of 936 candidate reports reproduced as rejections on one Linux/Clang stack; 191 source bugs and 44 non-source causes. Separate 75-task repair benchmark: 27B one-shot 22 raw-log versus 38 enriched-diagnostic successes; 3B 0 versus 8. No resident AI update or endpoint fit. See docs/ebpf-verifier-feedback-boundary-2026-11-28.md."
+  },
+  {
     "id": "SANTOS-GENERATED-SERVICE-AGING-2026-V2",
     "publisher": "Santos, Vitagliano, Natella, and Andrade; arXiv v2",
     "title": "Software Aging in LLM-Generated Applications: Runtime Evidence, Static Analysis, and Human-Written Comparisons",
