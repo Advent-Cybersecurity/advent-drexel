@@ -5267,5 +5267,13 @@
     "published": "2026-04-01",
     "url": "https://arxiv.org/html/2604.00491v1",
     "note": "Overlapping hosted-model streaming with task-local Python execution reduces selected benchmark end-to-end latency, but local execution refers to the script rather than model residency. Early partial-code repair underperforms full-code repair on five of seven models in the version-specific API benchmark; error resolution is not full function preservation. No two accepted revisions in one remote-access process or defender result. See docs/streamed-code-execution-latency-boundary-2026-11-28.md."
+  },
+  {
+    "id": "RSTCLOUD-AI-THREAT-REPORT-CORPUS-2026",
+    "publisher": "RST Cloud, authors' original report-corpus analysis",
+    "title": "The cyber threat intelligence assumptions adversary AI is already breaking",
+    "published": "2026-10-13",
+    "url": "https://www.rstcloud.com/the-cyber-threat-intelligence-assumptions-adversary-ai-is-already-breaking/",
+    "note": "Authors report screening 3,980 public threat reports and classify 293 AI-related wild cases, including 18 victim-side model-calling malware cases. Case-level dataset and adjudication are not released; figures characterize a selected public-report corpus, not operational prevalence or Drexel attempts. Authors also correct PROMPTFLUX development/test versus field-status drift. See docs/ai-malware-report-corpus-boundary-2026-11-28.md."
   }
 ]
