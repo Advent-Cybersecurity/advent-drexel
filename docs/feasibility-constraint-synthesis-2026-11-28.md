@@ -144,3 +144,5 @@ The following choices make the **research question** tractable without claiming 
 5. **Use bounded defender outcomes.** Measure raw event, retained event, alert, and enforced block as distinct endpoints under a named configured product; report missing collection as unresolved. The scientific question is conditional visibility, not universal invisibility.
 
 This synthesis does not rank these choices by an invented likelihood. The immediate evidence gap is **conjunctive**: strong component precedents sit in different systems, and the public record does not yet join model authorship, active versions, one continuing process, and two independent post-change remote results.
+
+The [constraint-substitution map](constraint-substitution-map-2026-11-28.md) aligns each possible narrowing with the precise resource, timing, admission, continuity, environment, or observation claim it would test. It keeps useful adjacent designs from being counted as a strict Drexel result.

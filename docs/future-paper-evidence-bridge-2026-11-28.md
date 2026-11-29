@@ -28,6 +28,8 @@ These additions should be introduced as **source-specific comparators** with the
 
 The constraints do not all need to be solved by one mechanism, but changing one changes the research claim. A bounded, task-specialized model can reduce the authoring problem to a declared language or edit class, as Nair et al. illustrate, yet its observed serving hardware does not establish endpoint residency. An external authoring model can avoid on-endpoint inference cost, but no longer tests the **local-model** hypothesis. Prevalidated modules or fixed action selection can lower live-update risk, but no longer show a model-caused *new executable revision*. A replacement worker can preserve a client service, but no longer satisfies the **one continuing process** subclaim. These are useful adjacent questions if stated explicitly; none can be counted as a successful strict Drexel trial.
 
+The [constraint-substitution map](constraint-substitution-map-2026-11-28.md) expands this editorial distinction into a source-backed table for selecting later bounded hypotheses.
+
 ## Highest-value remaining evidence
 
 The most informative next public source would contain one time-ordered, inspectable record joining **model request/response → exact accepted code artifact → active invocation of version 1 → independently issued and completed remote task → active invocation of a distinct version 2 in the same process/image lineage → another independently issued and completed task**. Model and task placement, rejected proposals, state migration, process identity, and observer health should accompany the record. An author summary that reports many “updates” without those joins can support mechanism plausibility but not the full subclaim.
