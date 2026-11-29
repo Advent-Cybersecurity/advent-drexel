@@ -4909,6 +4909,14 @@
     "note": "State portability versus runtime cost: selected SQLite workloads 13.64–426.95× direct Wasmtime time and 77 versus 33 MB peak memory; checkpoint excludes OS-dependent sockets/files through WASI. No AI code revision or same-process remote continuity. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
   },
   {
+    "id": "HAYDEN-CLIENT-ORIENTED-DSU-CORRECTNESS-2012",
+    "publisher": "Hayden, Magill, Hicks, Foster, and Foster; VSTTE 2012 author PDF",
+    "title": "Specifying and Verifying the Correctness of Dynamic Software Updates",
+    "published": "2012-01",
+    "url": "https://www.chrishayden.com/papers/dsucorrectness.pdf",
+    "note": "Client-oriented properties distinguish retained client behavior from generic reachable state; C/Redis core-function reduction explicitly excludes server main loop and network code. Formal component precedent, no model, remote-task trace, or two active resident revisions. See docs/serial-revision-estimand-2026-11-26.md."
+  },
+  {
     "id": "ORLANSKI-SLOPCODEBENCH-ITERATIVE-2026-V2",
     "publisher": "Orlanski et al.; arXiv v2",
     "title": "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks",
