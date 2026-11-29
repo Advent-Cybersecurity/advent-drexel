@@ -5059,5 +5059,13 @@
     "published": "2026-10-05",
     "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.34/LIPIcs.ESEM.2026.34.pdf",
     "note": "40 selected block-local Python bugs; 35 retained for balanced comparison across six models and ten attempts each (2,100). Qwen2.5-Coder-1.5B 0.43 observed test-pass attempt fraction versus StarCoder2-15B 0.23; different model families. Dedicated V100 32GB; energy covers GPU generation only, not whole repair loop or endpoint operation. See docs/small-model-block-repair-boundary-2026-11-28.md."
+  },
+  {
+    "id": "WANG-HUANG-MINGBIRD-2026-V2",
+    "publisher": "Wang and Huang; arXiv v2",
+    "title": "Mingbird: A Local-First Agent Harness Enabling Small Open Models to Complete Real Tasks",
+    "published": "2026-11-17",
+    "url": "https://arxiv.org/html/2610.02001v2",
+    "note": "288 one-run cells on 18 author tasks, four models and four harnesses; 0.886 is partial artifact score, not full success rate. Separate 162-cell completion-control ablation reports +0.152 score effect on later build and different machine. Local 32GB shared-memory matrix; no live resident code revision or remote access. See docs/local-harness-completion-boundary-2026-11-28.md."
   }
 ]
