@@ -5139,5 +5139,13 @@
     "published": "2026-11-26",
     "url": "https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz",
     "note": "Director reports five confirmed AI-agent attack cases, four compromising systems. Relation to NCSC's 24 November 'all known' wording is unstated; selected reports cannot yield population success or Drexel resident-revision rate. See docs/national-agentic-incident-claim-boundary-2026-11-28.md."
+  },
+  {
+    "id": "NAIR-NL2DSL-SLM-2026",
+    "publisher": "Renjini R. Nair et al., arXiv preprint",
+    "title": "SLM Finetuning For Natural Language To Domain Specific Code Generation In Production",
+    "published": "2026-04-10",
+    "url": "https://arxiv.org/html/2604.09952v1",
+    "note": "Fine-tuned Mistral-7B serves a bounded workflow DSL, with 1,000 distribution-based test cases and reported production deployment. Median latency uses multi-GPU serving; action similarity and parse rate are not executable semantic correctness. No endpoint-embedded model or serial resident revision. See docs/custom-small-model-domain-boundary-2026-11-28.md."
   }
 ]
