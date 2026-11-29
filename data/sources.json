@@ -5203,5 +5203,13 @@
     "published": "2026-10-07",
     "url": "https://arxiv.org/html/2610.10150v1",
     "note": "112 curated historical repair cases show selected failure-input, regression, and developer-test outcomes depend on oracle and disclosed agent information; case studies show leakage and evaluation-error confounds. These are offline patches, not live model-caused serial resident revisions. See docs/patch-benchmark-oracle-sensitivity-2026-11-28.md."
+  },
+  {
+    "id": "CHEN-NALLA-DATADOG-2026",
+    "publisher": "Ming Chen and Sesh Nalla, Datadog engineering",
+    "title": "Closing the verification loop, Part 2: Fully autonomous optimization",
+    "published": "2026-03-09",
+    "url": "https://www.datadoghq.com/blog/ai/fully-autonomous-optimization/",
+    "note": "First-party engineering report: external LLM evolution proposes bounded Rust aggregation changes; validated WASM module is hot swapped into a running aggregation server. Three search generations are not documented as three active versions; no exact per-version model/artifact/process/task chain, endpoint-local model, or defender result. See docs/datadog-live-wasm-optimization-boundary-2026-11-28.md."
   }
 ]
