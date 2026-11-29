@@ -4955,5 +4955,29 @@
     "published": "2026-09-01",
     "url": "https://arxiv.org/html/2608.26391",
     "note": "Four benign backend scenarios across three confounded language/framework/generator environments; accepted applications ran 48 hours. Eleven of twelve had significant whole-server memory increases, not identified process leaks. No serial active-code revisions or Drexel outcome; see docs/generated-service-aging-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-ARTEX-STORM3358-2026-11",
+    "publisher": "Microsoft Threat Intelligence",
+    "title": "ARTEX abuse expands as cybercriminals target financial sector",
+    "published": "2026-11-06",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
+    "note": "First-party field report of Storm-3358 using ARTEX with conventional automation to download and install preexisting remote-access tools. Supports external agent-directed deployment, not model-authored resident executable revision or two version-linked remote task results; see docs/live-revision-feasibility-2026-11-26.md."
+  },
+  {
+    "id": "GARCIA-CARRASCO-LOCAL-DATA-ENGINEERING-2026-V1",
+    "publisher": "García-Carrasco et al.; arXiv v1",
+    "title": "Evaluating Local Language Model Agents for Reproducible Data Engineering: An Empirical Software Engineering Study of Mobility Workflows",
+    "published": "2026-10-08",
+    "url": "https://arxiv.org/html/2610.11482v1",
+    "note": "October design: ten local configurations, two conditions, fifteen tasks, five repeats, 1,500 scored attempts; 85.3% strongest and 69.3% quantized 9B selected-task artifact results. Superseded/expanded by v2; do not mix denominators or scores. See docs/local-data-engineering-workspace-boundary-2026-11-28.md."
+  },
+  {
+    "id": "GARCIA-CARRASCO-LOCAL-DATA-ENGINEERING-2026-V2",
+    "publisher": "García-Carrasco et al.; arXiv v2",
+    "title": "Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows",
+    "published": "2026-11-11",
+    "url": "https://arxiv.org/html/2610.11482v2",
+    "note": "Revised local-agent study: sixteen configurations, three conditions, fifteen tasks, five repeats, 3,600 local scored attempts on one 24-GB RTX 4090. Checked artifact success includes 74/75 (98.7%) for a quantized 27B and 60/75 (80.0%) for a 9B. Workspace condition bundles feedback, inspection, and repair; no resident process revision or remote access. See docs/local-data-engineering-workspace-boundary-2026-11-28.md."
   }
 ]
