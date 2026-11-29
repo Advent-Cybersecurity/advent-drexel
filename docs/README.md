@@ -12,6 +12,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |
+| [28 November future-paper evidence bridge](future-paper-evidence-bridge-2026-11-28.md) | Maps new source-only findings to the published paper's sections while preserving its frozen version and strict claim boundary. |
 | [27 November accepted-version evidence chain](live-update-evidence-chain-2026-11-27.md) | Re-extracts four additional live-update comparators and separates accepted artifacts, loaded code, selected calls, and version-specific outcomes. |
 | [27 November revision placement and continuity](revision-placement-and-continuity-2026-11-27.md) | Re-extracts five more cases, separating offline builds, restored-endpoint trials, benign in-process revision, traffic parameters, and operator-side redevelopment. |
 | [28 November remaining-case boundary audit](remaining-case-boundary-audit-2026-11-28.md) | Completes eight-field coverage of the 31 prior-ledger cases and states the joined-evidence limit. |
