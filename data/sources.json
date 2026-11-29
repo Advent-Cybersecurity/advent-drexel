@@ -5163,5 +5163,13 @@
     "published": "2026-08-31",
     "url": "https://arxiv.org/html/2608.30300v1",
     "note": "203 selected real dependency-upgrade repairs across five ecosystems with a four-state causal test oracle; best configuration passes 104/203 offline tasks under a large hosted/containerized budget. The source's 'failed majority' prose conflicts with its 104-pass table. No same-process serial revision or endpoint model. See docs/dependency-upgrade-causal-repair-boundary-2026-11-28.md."
+  },
+  {
+    "id": "LAM-SWE-CHAIN-2026",
+    "publisher": "Man Ho Lam et al., arXiv preprint",
+    "title": "SWE-Chain: Benchmarking Coding Agents on Chained Release-Level Package Upgrades",
+    "published": "2026-05-14",
+    "url": "https://arxiv.org/html/2605.14415v1",
+    "note": "12 Python package chains/155 transitions inherit edited code across releases. Headline resolving/precision are test-behavior aggregates, not complete-chain rates; agent sessions and evaluation containers are fresh per step. No same-process live activation or after-each remote task. See docs/chained-upgrade-inheritance-boundary-2026-11-28.md."
   }
 ]
