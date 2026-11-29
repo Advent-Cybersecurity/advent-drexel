@@ -5171,5 +5171,13 @@
     "published": "2026-05-14",
     "url": "https://arxiv.org/html/2605.14415v1",
     "note": "12 Python package chains/155 transitions inherit edited code across releases. Headline resolving/precision are test-behavior aggregates, not complete-chain rates; agent sessions and evaluation containers are fresh per step. No same-process live activation or after-each remote task. See docs/chained-upgrade-inheritance-boundary-2026-11-28.md."
+  },
+  {
+    "id": "NEAMTIU-GINSENG-2006",
+    "publisher": "Iulian Neamtiu, Michael Hicks, Gareth Stoyle, and Manuel Oriol, PLDI 2006",
+    "title": "Practical Dynamic Software Updating for C",
+    "published": "2006-06-11",
+    "url": "https://mhicks.me/papers/ginseng.pdf",
+    "note": "Prepared C network servers were patched in release order while running: 12 vsftpd, 10 sshd, five Zebra transitions. Developer release code and manual state work; no model authorship, per-version PID/remote-task trace, or modern defender evaluation. Old patches retained memory and no transactional rollback. See docs/ginseng-classical-serial-live-update-boundary-2026-11-28.md."
   }
 ]
