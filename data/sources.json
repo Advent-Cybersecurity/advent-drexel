@@ -4555,5 +4555,13 @@
     "published": "2025-12",
     "url": "https://web-assets.eset.com/fileadmin/ESET/DACH/Press_Releases/Pressemitteilungen/2025/12/H2-2025_Threat-Report.pdf",
     "note": "Pages 6–7 describe PromptLock's static Go main module, server-running model, generated Lua task scripts, and failure-triggered log feedback; not two independently successful accepted resident-code revisions. See docs/hpe-2026-detection-cohort-and-model-location-audit.md."
+  },
+  {
+    "id": "FRUTH-SCHERZINGER-DBMS-LIVE-PATCH-2024",
+    "publisher": "Fruth and Scherzinger; Proceedings of the VLDB Endowment",
+    "title": "The Case for DBMS Live Patching",
+    "published": "2024",
+    "url": "https://www.vldb.org/pvldb/vol17/p4557-fruth.pdf",
+    "note": "Benign prepared MariaDB Figure 1 demonstrates four code versions with retained client queries under synthetic patching; 117 MariaDB and 529 Redis patches are separate candidate/timing subjects, not serial success counts. See docs/dbms-four-version-continuity-audit-2026-11-28.md."
   }
 ]
