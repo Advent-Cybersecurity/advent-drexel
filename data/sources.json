@@ -369,7 +369,7 @@
     "title": "From Billion-Scale to Million-Scale Language Models: Operational Capabilities for Embedded Post-Exploitation",
     "published": "2026-10-16",
     "url": "https://arxiv.org/html/2610.23534v1",
-    "note": "Seven small models tested on code-generation tasks; embedded malware is the scenario, not a measured continuing implant."
+    "note": "Seven 20M-1.5B open models on two author-defined coding tasks in Python/Lua. Ten candidate samples and ten seeded macro-runs per condition; headline near-ceiling Pass@5 is selected best-condition five-attempt score, not single-run success. vLLM inference used V100S 32GB, original unquantized checkpoints; generated scripts ran in fresh isolated processes. No endpoint-embedded model, active serial code revision, or retained remote-access chain. See docs/embedded-small-model-capability-boundary-2026-11-28.md."
   },
   {
     "id": "GEN-PROMPTMORPHISM-2026",
