@@ -52,7 +52,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [28 November local learning and portability boundaries](local-learning-and-portability-boundaries-2026-11-28.md) | Separates model-adapter learning, embedded code translation, and constrained bytecode from resident executable revision. |
 | [28 November mobile foreground and learning costs](mobile-foreground-and-learning-costs-2026-11-28.md) | Measures host interference from phone-side inference and the thermal, memory, and battery costs of one-device adapter training. |
 | [28 November source review log](research-log-2026-11-28.md) | Time-ordered questions, primary-source checks, and screening decisions for the requested five-hour review. |
-| [27 November platform-policy boundaries](platform-policy-boundaries-2026-11-27.md) | Compares documented Windows, Linux, and macOS update paths with conditional policy constraints. |
+| [27–28 November platform-policy boundaries](platform-policy-boundaries-2026-11-27.md) | Compares documented Windows, Linux, macOS, and Android update paths with conditional policy constraints, including a later Linux seccomp and Android follow-up. |
 | [27 November environmental-observation trust](environment-observation-trust-2026-11-27.md) | Reviews observation provenance, noisy tools, benchmark validity, and defender collection health. |
 | [Drexel feasibility assessment](drexel-feasibility-assessment.md) | The original claim and the available public evidence. |
 | [Feasibility constraints and study plan](feasibility-constraints-and-study-plan.md) | Research constraints and the proposed benign measurement protocol. |

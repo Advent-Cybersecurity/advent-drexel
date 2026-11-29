@@ -4819,5 +4819,29 @@
     "published": "2026-08-10",
     "url": "https://www.usenix.org/conference/woot26/presentation/gkritsis",
     "note": "Eighteen evaluated platform rows and one separate library row. Table 2 has eight confirmed visibility-loss platform/deployment rows, four blocked or logged, and six benign/undetected rows with unconfirmed internal cause; abstract reports seven affected products. No AI-authored revisions or Drexel rate. See docs/telemetry-pipeline-observation-boundary-2026-11-28.md."
+  },
+  {
+    "id": "ANDROID14-DYNAMIC-CODE-2023",
+    "publisher": "Android Developers",
+    "title": "Behavior changes: Apps targeting Android 14 or higher",
+    "published": "undated; accessed 2026-11-28",
+    "url": "https://developer.android.com/about/versions/14/behavior-changes-14",
+    "note": "The dynamic-code-loading read-only file rule applies to apps targeting API 34 or higher; it is not a universal ban on Android code loading. See docs/platform-policy-boundaries-2026-11-27.md, 28 November follow-up."
+  },
+  {
+    "id": "ANDROID-DYNAMIC-CODE-RISK",
+    "publisher": "Android Developers",
+    "title": "Dynamic Code Loading",
+    "published": "undated; accessed 2026-11-28",
+    "url": "https://developer.android.com/privacy-and-security/risks/dynamic-code-loading",
+    "note": "Vendor security guidance warns of code-tampering and some Google Play distribution-policy risks; these are distinct from OS execution outcomes. See docs/platform-policy-boundaries-2026-11-27.md, 28 November follow-up."
+  },
+  {
+    "id": "LINUX-SECCOMP-FILTER-DOC",
+    "publisher": "Linux kernel documentation",
+    "title": "Seccomp BPF (SECure COMPuting with filters)",
+    "published": "undated; accessed 2026-11-28",
+    "url": "https://docs.kernel.org/userspace-api/seccomp_filter.html",
+    "note": "Process-installed system-call filter, not itself a complete sandbox and not evidence of a given host's effective policy. See docs/platform-policy-boundaries-2026-11-27.md, 28 November follow-up."
   }
 ]
