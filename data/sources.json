@@ -5211,5 +5211,13 @@
     "published": "2026-03-09",
     "url": "https://www.datadoghq.com/blog/ai/fully-autonomous-optimization/",
     "note": "First-party engineering report: external LLM evolution proposes bounded Rust aggregation changes; validated WASM module is hot swapped into a running aggregation server. Three search generations are not documented as three active versions; no exact per-version model/artifact/process/task chain, endpoint-local model, or defender result. See docs/datadog-live-wasm-optimization-boundary-2026-11-28.md."
+  },
+  {
+    "id": "OSBORNE-LIVELY-2026",
+    "publisher": "Tobias Osborne, original project repository and field notes",
+    "title": "Lively: A Lisp, a page and an agent sharing one running program",
+    "published": "2026-10",
+    "url": "https://github.com/tobiasosborne/lively/tree/1022adc3c61f31dac053bcfa4944e0c3837beb73",
+    "note": "Experimental browser live-programming workspace with externally served DeepSeek agent and author narrative of multi-turn benign code changes. Public pinned tree lacks the cited raw dream-*.json histories and per-version process/remote-task evidence; no local model or defender outcome. See docs/lively-browser-agent-live-code-boundary-2026-11-28.md."
   }
 ]
