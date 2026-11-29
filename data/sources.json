@@ -5291,5 +5291,13 @@
     "published": "2026",
     "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/boot/plugin-manager/README.md",
     "note": "Agent-facing management of persistent bundles is permission-gated. With configured HMR, running host composition can update; without it, changes can require restart. A replacement stops old plugin before new installs, and failed activation may leave old plugin stopped. Saved selection differs from active code. No published two model-authored active revisions with version-bound remote tasks. See docs/deepseek-harness-versioned-plugin-boundary-2026-11-28.md."
+  },
+  {
+    "id": "DEEPSEEK-HARNESS-HMR-2026",
+    "publisher": "DeepSeek AI, pinned first-party repository documentation",
+    "title": "DeepSeek Harness HMR",
+    "published": "2026",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/boot/hmr/README.md",
+    "note": "HMR is profile-dependent. Source-module replacement failures may restore previous plugin implementations, but profile recomposition after module eviction can leave former code stopped when new import/start fails. These are stage-specific outcomes, not a universal rollback guarantee. No model-authored two-version remote task chain. See docs/deepseek-harness-versioned-plugin-boundary-2026-11-28.md."
   }
 ]
