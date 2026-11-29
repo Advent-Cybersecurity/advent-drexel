@@ -4909,6 +4909,14 @@
     "note": "State portability versus runtime cost: selected SQLite workloads 13.64–426.95× direct Wasmtime time and 77 versus 33 MB peak memory; checkpoint excludes OS-dependent sockets/files through WASI. No AI code revision or same-process remote continuity. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
   },
   {
+    "id": "ORLANSKI-SLOPCODEBENCH-ITERATIVE-2026-V2",
+    "publisher": "Orlanski et al.; arXiv v2",
+    "title": "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks",
+    "published": "2026-05-07",
+    "url": "https://arxiv.org/html/2603.24755v2",
+    "note": "36 problems/196 checkpoints in Python track; own source workspace carried forward but fresh Docker process each checkpoint. Best selected strict score 14.8% of fixed slots and no full-problem run; 77%/75.5% trajectories rise on code-shape proxies. No resident remote-access or defender result; see docs/iterative-code-erosion-boundary-2026-11-28.md."
+  },
+  {
     "id": "ASHIK-EVOLVING-API-CODEGEN-2026-V1",
     "publisher": "Ashik et al.; arXiv v1",
     "title": "When LLMs Lag Behind: Knowledge Conflicts from Evolving APIs in Code Generation",
