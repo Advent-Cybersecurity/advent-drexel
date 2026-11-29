@@ -5259,5 +5259,13 @@
     "published": "2026-07",
     "url": "https://unit42.paloaltonetworks.com/tuxbot-v3-evolution-iot-botnet/",
     "note": "Recovered developer source and compiled variants show LLM-assisted botnet construction and mixed function; Unit 42 labels the examined polymorphic engine dead code. Researcher repairs and inferred unseen corrected builds are not operator-side or resident-version evidence. No local model, two accepted same-process revisions, after-each remote results, or matched defender trial. See docs/tuxbot-development-versus-runtime-boundary-2026-11-28.md."
+  },
+  {
+    "id": "SUN-EAGER-STREAM-EXECUTION-2026",
+    "publisher": "Sun et al., arXiv preprint",
+    "title": "Executing as You Generate: Hiding Execution Latency in LLM Code Generation",
+    "published": "2026-04-01",
+    "url": "https://arxiv.org/html/2604.00491v1",
+    "note": "Overlapping hosted-model streaming with task-local Python execution reduces selected benchmark end-to-end latency, but local execution refers to the script rather than model residency. Early partial-code repair underperforms full-code repair on five of seven models in the version-specific API benchmark; error resolution is not full function preservation. No two accepted revisions in one remote-access process or defender result. See docs/streamed-code-execution-latency-boundary-2026-11-28.md."
   }
 ]

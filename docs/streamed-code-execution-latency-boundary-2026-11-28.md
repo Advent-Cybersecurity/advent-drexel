@@ -1,0 +1,17 @@
+# Streaming generated code: a latency result with an admission boundary
+
+Advent Cybersecurity source audit, 28 November 2026. This is a reading of [Sun et al., *Executing as You Generate: Hiding Execution Latency in LLM Code Generation*, arXiv:2604.00491v1](https://arxiv.org/html/2604.00491v1), especially Sections 4–6. No model, program, malware, endpoint, or defender was run for this audit.
+
+## What was measured
+
+Eager overlaps token generation with execution of completed Python statements in a persistent, task-local interpreter. The authors compare latency against a full-generate-then-execute baseline on four short-script benchmarks: data analysis, visualization, and version-specific Python API completion. Seven models were accessed through streaming **OpenRouter APIs**. The “local” execution condition refers to the generated *script* running on the experiment host; it does **not** mean the model was resident on a two-core endpoint. Other execution conditions used Docker and Open Interpreter. The host was an Ubuntu Xeon server, with execution conditions constrained to two CPU cores.
+
+The paper reports up to **55% end-to-end latency reduction** for an error-encountered model–benchmark combination and up to about **37%** for an error-free one. Its headline **99.9% reduction in non-overlapped execution latency** is a different metric: it measures how much execution remains *after* generation, not the reduction in total waiting time. For fixed-rate mock streams, the 20-token/s Docker rows cut end-to-end time by only 1.1–6.1% across the four benchmarks despite hiding most execution behind generation. These are selected benchmark results, not an endpoint update budget.
+
+The study's repair outcome is also task-dependent. Its error-resolution check asks whether a subsequent script avoids reproducing the original runtime error, a weaker criterion than full program correctness or preservation of a remote service. Early interruption improved that check on the three data-centric benchmarks, but on the version-specific GitChameleon benchmark partial-code repair underperformed full-code repair for five of seven models (by up to 15.0 percentage points), tied one, and improved one. The authors infer that the omitted suffix can carry information needed to repair an API mismatch. GitChameleon is relevant to environment adaptation precisely because it varies dependency versions, but its result does not transfer directly to unknown hosts.
+
+## Consequence for Project Drexel
+
+Generation/execution overlap is a **conditional latency optimization** for task-local Python scripts. It does not reduce model weight storage, establish on-device inference, show that a candidate update is safe to admit, or demonstrate two active executable revisions of one continuing remote-access process. A script's persistent interpreter across chunks is not a persistent target process across two separately accepted revisions. A runtime error being caught early is also not evidence that earlier effects can be rolled back or that prior remote function remains available.
+
+For a future benign feasibility study, latency should be reported as the entire model-to-validated-active-version interval, with generation, checking, admission, and after-change task separately observable. The model location and its resource use must remain explicit. The present paper supplies no Drexel success probability or defender observation.
