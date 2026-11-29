@@ -4707,5 +4707,29 @@
     "published": "2026-09-24",
     "url": "https://arxiv.org/html/2609.29095v1",
     "note": "25,930 simulated benign tool-agent episodes with independent effect ledger; lost acknowledgement, late commit, and redelivery yield different duplicate rates, and agents often report success despite duplicates. Methodological warning for assigning post-revision remote effects to active versions, not malware evidence. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "AMD-GAIA-SMALL-MODELS-2026",
+    "publisher": "AMD GAIA project; GitHub",
+    "title": "Small chat models for PCs with 16 GB of RAM or less (November 2026)",
+    "published": "2026-11-22",
+    "url": "https://github.com/amd/gaia/blob/3effcc468209d7b6c59a88db1be9a2d4c4090314/eval/analysis/small_models_2026-11.md",
+    "note": "Pinned first-party summary: 64-GB test host measured 2B/4B/Gemma model allocation and 30-scenario smoke tier; low-memory PC defaults and an 8-GB-shaped setup check are policy/simulation, not physical low-memory performance results. One run per model; cloud judge; no serial code revision. See docs/local-coding-agent-placement-audit-2026-11-28.md."
+  },
+  {
+    "id": "MEYER-LOCAL-PATCHEVAL-2026",
+    "publisher": "SvenMeyer; GitHub author benchmark",
+    "title": "Local vs hosted models: PatchEval and agent suite",
+    "published": "2026-11-08",
+    "url": "https://github.com/SvenMeyer/local-llm-bench/blob/617df664e6bd5a0aa8807c062a5926fb5e25d6cd/reports/2026-11-02_PatchEval_Report_local-vs-hosted.md",
+    "note": "20 selected Python bug-fix tasks on one laptop with 8-GB GPU but 125-GB system RAM and 76-94-GB model files. Best local 15/20 after hidden-test regrade; about nine hours total, many passes at the 30-minute deadline, one run/setup. Hosted comparison differs in reasoning/cap/hardware. No resident serial update. See docs/local-coding-agent-placement-audit-2026-11-28.md."
+  },
+  {
+    "id": "SAUL-TRIDENT-2026-V2",
+    "publisher": "Saul et al.; UC Berkeley/arXiv",
+    "title": "Trident: Improving Malware Detection with LLMs and Behavioral Features",
+    "published": "2026-08-24",
+    "url": "https://arxiv.org/html/2605.00297v2",
+    "note": "Historical BODMAS report-available Windows PE subset: 50,090 malware and 40,803 benign; Trident Table 1 mean recall .964/FPR .0003. Separate 2026 malware-only sample: 589 holdout, .939 recall, no current benign/FPR. Sandbox classification, not EDR or AI-adaptive serial malware. See docs/trident-sandbox-detection-boundary-2026-11-28.md."
   }
 ]
