@@ -3274,7 +3274,7 @@
     "title": "How much hot apply saved in a four-hour DeepSeek session",
     "published": "2026-11-16",
     "url": "https://github.com/open-agent-infra/RSInfer/blob/bd26c7e1554211a578e733f7e2fc59feb3a21452/doc/rsi/2026-11-16-ds1017-hot-apply-time-saved.md",
-    "note": "Dated development account reports 29 hot applies across a four-hour session with two cold starts, including a crash from memory exhaustion. Not one uninterrupted 29-revision process; estimates of avoided restart time are counterfactual and partly extrapolated."
+    "note": "Dated development account reports 29 hot applies across a four-hour session with two cold starts, including a crash from memory exhaustion. Not one uninterrupted 29-revision process; estimates of avoided restart time are counterfactual and partly extrapolated. Relationship to README's six-hour 95-apply claim is not stated. See docs/rsinfer-aggregate-live-apply-claim-audit-2026-11-28.md."
   },
   {
     "id": "RSINFER-REPAIRED-WORKER-FAULT-2026",
@@ -4787,5 +4787,13 @@
     "published": "2026-10-17",
     "url": "https://arxiv.org/html/2610.24545v1",
     "note": "496 call sites in 40 selected open-source agents; 26/492 sites with judged expected constraints met the full reconstructed contract despite 82% having before/after code checks. Normative audit and selected trigger tests, not a malware frequency or resident-update experiment. See docs/runtime-evidence-and-model-contract-audit-2026-11-28.md."
+  },
+  {
+    "id": "RSINFER-README-95-APPLIES-2026",
+    "publisher": "RSInfer project pinned README",
+    "title": "RSInfer: an RSI-native serving engine for live self-improvement",
+    "published": "2026-11-21",
+    "url": "https://github.com/open-agent-infra/RSInfer/blob/bd26c7e1554211a578e733f7e2fc59feb3a21452/README.md",
+    "note": "Author reports 95 live applies and zero restarts in a six-hour autonomous session on 4xSM100 and a 475.2-GiB served checkpoint. Applies include code/config classes; inspected README and dated notes do not provide a 95-row response-to-code-to-active-version-to-function trace. Separate four-hour account reports 29 applies and two cold starts; relation not stated. See docs/rsinfer-aggregate-live-apply-claim-audit-2026-11-28.md."
   }
 ]
