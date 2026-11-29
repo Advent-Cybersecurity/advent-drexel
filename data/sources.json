@@ -5227,5 +5227,13 @@
     "published": "2026-11-25",
     "url": "https://learn.microsoft.com/en-us/windows/ai/apis/phi-silica",
     "note": "Specific Phi Silica support table lists eligible NPU and GPU devices but no CPU path; GPU placement has OS/SDK/driver and on-demand download conditions. LoRA training is cloud-based. Overview prose elsewhere ambiguously mentions CPU despite its own unsupported CPU table. See docs/host-managed-model-availability-audit-2026-11-28.md."
+  },
+  {
+    "id": "GALANTI-FEWER-BITS-MORE-TRIES-2026",
+    "publisher": "Galanti, Susskind, and Malach, arXiv preprint",
+    "title": "Fewer Bits, More Tries: Recovering Capability Under Memory Constraints",
+    "published": "2026-10-11",
+    "url": "https://arxiv.org/html/2610.15372v1",
+    "note": "Benign independent code generation: small/compressed models can recover selected one-shot benchmark accuracy through finite verified retry under named B200 and 64-GiB Apple hardware conditions. Generated-test discrimination, candidate coverage, and full verifier cost limit transfer. No serial active revision, one-process remote result, or defender outcome. See docs/local-model-retry-verifier-boundary-2026-11-28.md."
   }
 ]
