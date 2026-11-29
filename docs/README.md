@@ -17,6 +17,10 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [28 November remaining-case boundary audit](remaining-case-boundary-audit-2026-11-28.md) | Completes eight-field coverage of the 31 prior-ledger cases and states the joined-evidence limit. |
 | [28 November EyeSpy archived-primary audit](eyespy-archived-primary-audit-2026-11-28.md) | Inspects the original 13-page white paper and separates its in-memory module and repair-loop design from unreported serial-version and remote-task evidence. |
 | [28 November managed-runtime visibility](managed-runtime-visibility-and-lifetime-2026-11-28.md) | Checks .NET module lifetime and documented defender observation surfaces without treating in-memory code as invisible. |
+| [28 November local-agent concurrency](local-agent-concurrency-boundary-2026-11-28.md) | Audits a 60-task local/cloud device study and its context, timeout, and comparison limits. |
+| [28 November FreeForm mobile extensions](freeform-mobile-extension-boundary-2026-11-28.md) | Separates commissioned candidate revisions and device admission from two active changes in one resident process. |
+| [28 November static detector drift](static-detector-drift-operating-point-2026-11-28.md) | Separates retrospectively recalibrated static-file results from fixed-threshold deployment outcomes. |
+| [28 November TransForge denominator audit](transforge-denominator-audit-2026-11-28.md) | Records internal aggregate and evaluation-unit inconsistencies before using a transformation study's headline rates. |
 | [28 November RSIBOX complete-run audit](rsibox-complete-run-audit-2026-11-28.md) | Corrects the earlier 82-iteration snapshot using the pinned source's 206-iteration final tally. |
 | [28 November recoverability and device-budget audit](recoverability-and-device-budget-audit-2026-11-28.md) | Adds primary evidence on update rollback, host interference, and endpoint agent observability. |
 | [28 November code-revision validation limits](code-revision-validation-limits-2026-11-28.md) | Reviews dependency portability, structural regression, and compile-rate validity for future benign study design. |

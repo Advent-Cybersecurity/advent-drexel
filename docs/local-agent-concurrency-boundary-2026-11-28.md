@@ -1,0 +1,17 @@
+# Local-agent concurrency is a separate feasibility constraint
+
+28 November 2026. Source-only audit of [Han et al., *AgBench: Agentic AI Benchmarks for Personal AI Devices* (arXiv v1)](https://arxiv.org/html/2609.38652v1). The authors ran benign task agents under local, cloud, and two hybrid inference arrangements. These results are comparators for resource and workflow planning; no model or endpoint was run for Project Drexel.
+
+## Measured setting
+
+The suite contains 60 programmatically graded tasks in eight categories, including 12 multi-step terminal tasks. It used an RTX 5090 workstation with 128 GB RAM and 32 GB GPU memory, and a Ryzen AI Max+ 395 system with 128 GB unified memory and 96 GB allocated to its GPU. Local inference served a quantized 27B model; cloud inference used a different frontier API model with a much larger context allowance. Tool execution remained local in every architecture. The main 2-device × 4-architecture × 4-concurrency matrix has one complete run per cell, with additional repeats for two concurrency settings on the RTX 5090. [Tasks and devices](https://arxiv.org/html/2609.38652v1#S3); [evaluation method](https://arxiv.org/html/2609.38652v1#S3.SS6).
+
+## Results with their denominators
+
+At one task at a time, the local-only agent solved 35/60 on the RTX 5090 and 31/60 on the Max+ 395, while the cloud-only agent solved 50/60 and 47/60 respectively. At concurrency eight, local-only fell to 12/60 and 22/60 while cloud-only solved 48/60 and 51/60. On the RTX 5090, three repeated full-suite local runs yielded 35, 35, and 41 successes at concurrency one and 12, 12, and 11 at concurrency eight. For complex terminal tasks at concurrency one, the local agent solved 4/12 on the RTX 5090 and 5/12 on Max+ 395, versus 11/12 and 10/12 for cloud-only. [Task outcomes](https://arxiv.org/html/2609.38652v1#S4.SS1); [repeatability](https://arxiv.org/html/2609.38652v1#A5).
+
+The failure mechanism is also informative. At concurrency eight on the RTX 5090, the authors logged 32 local-only context-limit errors and 11 execution errors; concurrent requests shared the local model service's KV-cache pool. On Max+ 395, the reported local-only failure pattern centered on slower inference and timeouts rather than context-limit errors. Among tasks all four architectures completed at concurrency one, cloud-only averaged 2.07 minutes versus 7.01 local-only on the RTX 5090, and 1.95 versus 15.15 minutes on Max+ 395. The shared-success subset was 29 and 21 tasks respectively; those means cannot be generalized to failed tasks. [Failures](https://arxiv.org/html/2609.38652v1#S4.SS1); [matched-completion timing](https://arxiv.org/html/2609.38652v1#S4.SS2).
+
+## Boundary for Drexel
+
+The study shows that *fit* and *task completion under load* can diverge, even on devices more capable than many ordinary endpoints. Local execution also removes cloud-model input transfer in this benchmark but does not erase local compute, storage, loader, or defender observation. The local and cloud arms use different models, context limits, and hardware paths; their success gap is a deployment-package comparison, not a causal estimate of model location alone. None of the 60 tasks measures a model modifying one resident remote-access program, and no defender was evaluated. Future benign Drexel feasibility work should stratify host classes and count complete, correct version-adoption tasks under concurrent host load rather than infer viability from model-file size or token speed alone.

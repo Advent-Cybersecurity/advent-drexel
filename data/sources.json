@@ -4339,5 +4339,45 @@
     "published": "accessed 2026-11-28",
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/custom-data-collection",
     "note": "Describes optional collection of process, image-load, network and script events under prerequisites; not a default-coverage or detection-rate measurement. See docs/managed-runtime-visibility-and-lifetime-2026-11-28.md."
+  },
+  {
+    "id": "HAN-AGBENCH-PERSONAL-DEVICES-2026",
+    "publisher": "Han et al.; arXiv version 1",
+    "title": "AgBench: Agentic AI Benchmarks for Personal AI Devices",
+    "published": "2026-09-29",
+    "url": "https://arxiv.org/html/2609.38652v1",
+    "note": "60 benign tasks across two high-end devices, local/cloud/hybrid arrangements and concurrency levels 1-8. Local task success and failure mode vary with load, but models and contexts differ by arm; no resident malware revision or defender test. See docs/local-agent-concurrency-boundary-2026-11-28.md."
+  },
+  {
+    "id": "HUANG-ENGINEAGENT-2026",
+    "publisher": "Huang et al.; arXiv version 1",
+    "title": "EngineAgent: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities",
+    "published": "2026-11-10",
+    "url": "https://arxiv.org/html/2611.14356v1",
+    "note": "Twelve predeployment model-enablement tasks across four mobile backends; specialist agent 9/12 with each hosted model API under a five-hour cap. The target on-device model is not the coding agent, and no live payload revision occurs. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "ZHANG-FREEFORM-HARNESS-2026",
+    "publisher": "Zhang et al.; arXiv version 1",
+    "title": "FreeForm Harness: A Mobile-Native Agent Harness for Open and Composable Extensions",
+    "published": "2026-11-03",
+    "url": "https://arxiv.org/html/2611.04579v1",
+    "note": "Benign Android extension-admission prototype: 44/50 selected requests closed, 27 commissioned candidates, one native-tier case, and revisions counted before admission. Off-device coding agent and no two-active-version remote-access process trace. See docs/freeform-mobile-extension-boundary-2026-11-28.md."
+  },
+  {
+    "id": "SCIENTIFIC-REPORTS-STATIC-DRIFT-2026",
+    "publisher": "Scientific Reports; publisher PDF",
+    "title": "Hybrid rank fusion of a group-token transformer with gradient boosting improves detection of evasive and novel-family malware",
+    "published": "2026-10-12",
+    "url": "https://link.springer.com/content/pdf/10.1038/s41598-026-75034-w.pdf",
+    "note": "Table 11 separates retrospective threshold recalibration from validation-fixed deployment; LAMDA FAR fusion recall advantage falls from 13.8 to 0.06 percentage points. Static files only; no Drexel endpoint trial. See docs/static-detector-drift-operating-point-2026-11-28.md."
+  },
+  {
+    "id": "MINJA-TRANSFORGE-2026",
+    "publisher": "Minja and Ndibwile; Future Internet 18(7), 356",
+    "title": "TransForge: A Genetic Algorithm Framework for Cross-Category Evaluation of Endpoint Detection Robustness to Code Transformations",
+    "published": "2026-07-09",
+    "url": "https://www.mdpi.com/1999-5903/18/7/356",
+    "note": "Offline genetic search, not resident LLM revision. Internal Table 8 zero-alert rows sum to 57 versus overall 53, with other run/engine/functionality denominator mismatches. Do not import headline aggregate rates; see docs/transforge-denominator-audit-2026-11-28.md."
   }
 ]
