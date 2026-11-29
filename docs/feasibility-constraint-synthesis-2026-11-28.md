@@ -146,3 +146,5 @@ The following choices make the **research question** tractable without claiming 
 This synthesis does not rank these choices by an invented likelihood. The immediate evidence gap is **conjunctive**: strong component precedents sit in different systems, and the public record does not yet join model authorship, active versions, one continuing process, and two independent post-change remote results.
 
 The [constraint-substitution map](constraint-substitution-map-2026-11-28.md) aligns each possible narrowing with the precise resource, timing, admission, continuity, environment, or observation claim it would test. It keeps useful adjacent designs from being counted as a strict Drexel result.
+
+A [late targeted joined-record screen](late-joined-record-source-screen-2026-11-28.md) records the search terms, original-source triage, and COGENT full-methods access limit behind the present public-evidence conclusion. It is a bounded screen rather than a systematic literature census.
