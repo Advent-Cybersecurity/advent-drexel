@@ -292,11 +292,11 @@
   },
   {
     "id": "HYAS-BLACKMAMBA-2023",
-    "publisher": "HYAS Labs / Jeff Sims, syndicated by Security Boulevard",
-    "title": "BlackMamba: Using AI to Generate Polymorphic Malware",
-    "published": "2023-03-07",
-    "url": "https://securityboulevard.com/2023/03/blackmamba-using-ai-to-generate-polymorphic-malware/",
-    "note": "First-party proof-of-concept account. The original HYAS URL redirects; this is the researcher's syndicated article."
+    "publisher": "HYAS Labs / Jeff Sims; original white paper",
+    "title": "BlackMamba: AI-Synthesized, Polymorphic Keylogger with On-the-Fly Program Modification",
+    "published": "2023-03",
+    "url": "https://web.archive.org/web/20230308110848id_/https://www.hyas.com/hubfs/Downloadable%20Content/HYAS-AI-Augmented-Cyber-Attack-WP-1.1.pdf",
+    "note": "Original first-party PoC: hosted-model generated code addition on execution, failure-driven regeneration path, unnamed EDR/unspecified trials; no two successful active versions or independent remote-control results. See docs/blackmamba-original-primary-audit-2026-11-28.md."
   },
   {
     "id": "HYAS-EYESPY-2023",
