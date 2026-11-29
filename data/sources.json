@@ -4202,7 +4202,7 @@
     "title": "Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno",
     "published": "2026-07",
     "url": "https://www.usenix.org/conference/osdi26/presentation/xin",
-    "note": "Controlled smartphone study of foreground application interference from concurrent background NPU inference. It does not study a malware host or endpoint detection."
+    "note": "Controlled smartphone study of foreground application interference from concurrent background NPU inference. Full PDF checked for two-phone, short-run design and limits in docs/mobile-foreground-and-learning-costs-2026-11-28.md. It does not study a malware host or endpoint detection."
   },
   {
     "id": "CANALE-SOULIS-SHADOW-AI-2026",
@@ -4443,5 +4443,29 @@
     "published": "2026-10",
     "url": "https://homes.cs.washington.edu/~gshyam/Papers/mobileaifactory.pdf",
     "note": "Four Android phones, 364 attempted model/runtime/backend configurations and 288 completed; 15/18 multi-phone deployments chose different configurations. Specialization used hosted orchestration and server GPUs, with phone-side inference only. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-MDE-EDR-OVERVIEW",
+    "publisher": "Microsoft Learn",
+    "title": "Overview of endpoint detection and response capabilities",
+    "published": "accessed 2026-11-28",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/overview-endpoint-detection-response",
+    "note": "Vendor says Defender for Endpoint collects behavior but is not a complete audit log and throttles repeated events. Telemetry, alerts, incidents, and response are separate. See docs/log-schema-versus-defender-outcome-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-MDE-FALSE-NEGATIVE-GUIDANCE",
+    "publisher": "Microsoft Learn",
+    "title": "Address false positives and false negatives in Microsoft Defender for Endpoint",
+    "published": "accessed 2026-11-28",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-false-positives-negatives",
+    "note": "Vendor guidance distinguishes activity recorded in logs from an alert not generated; not a measured miss rate. See docs/log-schema-versus-defender-outcome-2026-11-28.md."
+  },
+  {
+    "id": "BOROWIECKI-IPHONE-3B-TRAINING-2026",
+    "publisher": "Borowiecki et al.; author PDF",
+    "title": "Fine-Tuning a 3B-Parameter LLM on a Smartphone: Characterizing Sustained Training",
+    "published": "2026-10",
+    "url": "https://borowiecki.dev/pdf/2610.06325",
+    "note": "One-iPhone sustained benign adapter-training study, with measured battery, memory, thermal and foreground-policy limits; not executable-code revision. See docs/mobile-foreground-and-learning-costs-2026-11-28.md."
   }
 ]

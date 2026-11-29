@@ -29,6 +29,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [28 November recoverability and device-budget audit](recoverability-and-device-budget-audit-2026-11-28.md) | Adds primary evidence on update rollback, host interference, and endpoint agent observability. |
 | [28 November code-revision validation limits](code-revision-validation-limits-2026-11-28.md) | Reviews dependency portability, structural regression, compilation, fault localization, and repair-setting validity for future benign study design. |
 | [28 November local learning and portability boundaries](local-learning-and-portability-boundaries-2026-11-28.md) | Separates model-adapter learning, embedded code translation, and constrained bytecode from resident executable revision. |
+| [28 November mobile foreground and learning costs](mobile-foreground-and-learning-costs-2026-11-28.md) | Measures host interference from phone-side inference and the thermal, memory, and battery costs of one-device adapter training. |
 | [28 November source review log](research-log-2026-11-28.md) | Time-ordered questions, primary-source checks, and screening decisions for the requested five-hour review. |
 | [27 November platform-policy boundaries](platform-policy-boundaries-2026-11-27.md) | Compares documented Windows, Linux, and macOS update paths with conditional policy constraints. |
 | [27 November environmental-observation trust](environment-observation-trust-2026-11-27.md) | Reviews observation provenance, noisy tools, benchmark validity, and defender collection health. |
