@@ -5115,5 +5115,29 @@
     "published": "accessed 2026-11-28",
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview",
     "note": "Preview supported-agent loop inspection for malicious prompts and resultant actions under configured audit/block policy. Not ordinary custom-malware EDR sensitivity or a Drexel trial. See docs/local-agent-defender-visibility-scope-2026-11-28.md."
+  },
+  {
+    "id": "CSIRT-ITALIA-AGENTIC-CAMPAIGNS-2026-REGIONAL-REPUBLICATION",
+    "publisher": "CSIRT Italia, republished by CSIRT Toscana",
+    "title": "Impiego di agenti di IA in campagne di compromissione automatizzate (BL01/261123/CSIRT-ITA)",
+    "published": "2026-11-23",
+    "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/",
+    "note": "Government first-party field assertion of externally orchestrated AI-agent campaigns and real-time malicious-code writing, with no published model-output, accepted-artifact, active-version, process-identity, or after-each remote-result trace. Original national page returned 403; accessible regional government page identifies itself as republication. See docs/national-agentic-incident-claim-boundary-2026-11-28.md."
+  },
+  {
+    "id": "SWISS-NCSC-AGENTIC-INCIDENTS-2026",
+    "publisher": "Swiss National Cyber Security Centre",
+    "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
+    "published": "2026-11-24",
+    "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+    "note": "Public authority says all AI-agent-assisted cyberattacks then known to NCSC succeeded; it publishes no case denominator, model placement, implant version trace, or defender results. Director's 26 November interview later reports four compromises among five confirmed cases; relation to release is unstated. See docs/national-agentic-incident-claim-boundary-2026-11-28.md."
+  },
+  {
+    "id": "SRF-SWISS-NCSC-DIRECTOR-INTERVIEW-2026",
+    "publisher": "SRF, interview with Swiss NCSC director Florian Schütz",
+    "title": "Fünf bestätigte Fälle – Erstmals Cyberangriffe mit KI-Agenten in der Schweiz",
+    "published": "2026-11-26",
+    "url": "https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz",
+    "note": "Director reports five confirmed AI-agent attack cases, four compromising systems. Relation to NCSC's 24 November 'all known' wording is unstated; selected reports cannot yield population success or Drexel resident-revision rate. See docs/national-agentic-incident-claim-boundary-2026-11-28.md."
   }
 ]
