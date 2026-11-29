@@ -1,0 +1,15 @@
+# Cereal: field-observed modular commands and the serial-revision boundary
+
+28 November 2026, Advent Cybersecurity. This source-only audit reads ESET Research's [10 November 2026 Cereal white paper](https://web-assets.esetstatic.com/blog/en/papers/white-papers/turla-cereal-tricks.pdf) and its [companion account](https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/). No malware, model, endpoint, or defender was run for Project Drexel. Operational details of the toolset are outside this comparison.
+
+## Published observation
+
+ESET reports discovering the Cereal toolset in two compromised governmental Exchange environments. Its white paper describes a passive backdoor that receives separately compiled command assemblies, runs them in memory, and returns task output. The investigators recovered **thousands of CerealRunner binaries** with common packaging but different task bodies or arguments. This establishes a field case of a stable control component paired with changing executable task modules. It does not mean thousands of versions of the resident control component were successively loaded into one process. [White paper, executive summary and pp. 22–25](https://web-assets.esetstatic.com/blog/en/papers/white-papers/turla-cereal-tricks.pdf).
+
+The paper separately describes two CerealNeuron binary/configuration forms. Those are recovered variants, not a published chronology of one running instance replacing its own code. The described request/output protocol establishes a *mechanism* for task-specific results; the public write-up does not provide two time-aligned model-response-to-assembly-to-process-to-result records. The investigators also say the likely target process of a separate injected component was inferred from the payload rather than observed by PID in the reported delivery chain. These distinctions prevent assigning an unreported process identity to every recovered assembly. [White paper, pp. 19–20 and 28–29](https://web-assets.esetstatic.com/blog/en/papers/white-papers/turla-cereal-tricks.pdf).
+
+ESET says it found the second compromised environment after refining its detection of the toolset. This is evidence of vendor observation and investigation, not a product alert denominator for every assembly or a timed comparison of detection before and after a code revision. [Companion account](https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/).
+
+## Effect on the Drexel claim
+
+Cereal strengthens the **non-AI field precedent** for dynamically delivered executable task modules and a remote result path. It does not show a local or hosted model generating those modules, two accepted changes to the same continuing remote-access process, an independent version-bound task after each change, or invisibility to a named defender configuration. A future comparison must keep three objects distinct: the stable backdoor, each disposable task assembly, and any actual revision to the backdoor's own active code.

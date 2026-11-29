@@ -4563,5 +4563,37 @@
     "published": "2024",
     "url": "https://www.vldb.org/pvldb/vol17/p4557-fruth.pdf",
     "note": "Benign prepared MariaDB Figure 1 demonstrates four code versions with retained client queries under synthetic patching; 117 MariaDB and 529 Redis patches are separate candidate/timing subjects, not serial success counts. See docs/dbms-four-version-continuity-audit-2026-11-28.md."
+  },
+  {
+    "id": "OPENAI-SCOPECREEP-JUNE-2025",
+    "publisher": "OpenAI",
+    "title": "Disrupting malicious uses of AI: June 2025 — ScopeCreep case",
+    "published": "2025-06",
+    "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
+    "note": "Pages 25–28 document iterative actor-side model-assisted malware development, distribution and provider abuse disruption. No resident AI-driven code-revision chain or endpoint EDR rate; see docs/scopecreep-actor-side-development-audit-2026-11-28.md."
+  },
+  {
+    "id": "ESET-CEREAL-WHITE-PAPER-2026",
+    "publisher": "ESET Research",
+    "title": "Exchange for breakfast: Turla's Cereal tricks are not for kids",
+    "published": "2026-11-10",
+    "url": "https://web-assets.esetstatic.com/blog/en/papers/white-papers/turla-cereal-tricks.pdf",
+    "note": "Field analysis of passive backdoor with thousands of separately compiled task assemblies, memory execution and a return path; no AI authorship or two-version same-process trace. See docs/cereal-field-module-boundary-2026-11-28.md."
+  },
+  {
+    "id": "ESET-CEREAL-COMPANION-2026",
+    "publisher": "ESET Research",
+    "title": "Exchange for breakfast: Turla's Cereal tricks are not for kids (companion)",
+    "published": "2026-11-10",
+    "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+    "note": "Shorter companion to the original white paper; not independent confirmation. It says the second environment was found after refining vendor detection. See docs/cereal-field-module-boundary-2026-11-28.md."
+  },
+  {
+    "id": "HASAN-SMALL-CODE-MODELS-JSS-2026",
+    "publisher": "Hasan et al.; Journal of Systems and Software",
+    "title": "Assessing small language models for code generation: An empirical study with benchmarks",
+    "published": "2026-02-13",
+    "url": "https://trepo.tuni.fi/bitstream/handle/10024/235025/Assessing_small_language_models_for_code_generation.pdf?isAllowed=y&sequence=-1",
+    "note": "Twenty open-source models, five code-related benchmarks, BF16 on two 24-GB GPUs. Table 10 contradicts nearby prose for Qwen 3B memory and 1.5B/3B times; static pass@1 cannot imply endpoint fit or serial live-edit success. See docs/small-code-model-journal-table-audit-2026-11-28.md."
   }
 ]
