@@ -4869,6 +4869,14 @@
     "note": "Twelve model configurations, ten selected CyberGym input-reproduction tasks, three runs each; all served on a 96-GB RTX PRO 6000. Aggregate 211/360 includes two tasks accepting empty input; discriminating four yield 27/144. No executable-code revision or ordinary endpoint placement. See docs/local-coding-agent-placement-audit-2026-11-28.md."
   },
   {
+    "id": "AKOUR-GVSE-VERIFICATION-COST-2026",
+    "publisher": "Akour, Al-Omari, and Alzoubi; Computers",
+    "title": "From Generation to Verification: A Reproducible Empirical Study of Verification-Guided LLM Workflows for Software Engineering",
+    "published": "2026-11-12",
+    "url": "https://www.mdpi.com/2073-431X/15/11/825",
+    "note": "20 selected Python function tasks, three locally served models, five confounded whole-workflow conditions, 292/300 completed. Richest verification used adjusted 6.05× tokens and 3.88× inference latency versus direct generation without a statistically resolved held-out correctness gain; no complete verification-time or endpoint host budget. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
     "id": "SANTOS-GENERATED-SERVICE-AGING-2026-V2",
     "publisher": "Santos, Vitagliano, Natella, and Andrade; arXiv v2",
     "title": "Software Aging in LLM-Generated Applications: Runtime Evidence, Static Analysis, and Human-Written Comparisons",

@@ -84,6 +84,8 @@ Time zone: America/New_York. This log records the source-only review requested f
 
 | 21:12–21:14 | Read [García-Carrasco et al.'s local-agent preprint](https://arxiv.org/html/2611.06257v1), including hardware, selected tasks, denominator, run caps, and limitations. | Its 12 configurations ran on one 96-GB RTX PRO 6000, not a constrained endpoint. The 211/360 pooled input-reproduction result includes two tasks accepting an empty input; the four discriminating tasks yielded 27/144. No executable-code revisions were generated or activated. Added a [placement audit section](local-coding-agent-placement-audit-2026-11-28.md#a-local-security-agent-task-is-not-a-resident-update). |
 
+| 21:15–21:17 | Read [Akour et al.'s GV-SE article](https://www.mdpi.com/2073-431X/15/11/825), its model/task setup, workflow confounding, outcome and artifact tables, resource metrics, and limitations. | The 20-task/three-model selected experiment completed 292/300 planned runs. Its richest verification workflow spent adjusted 6.05× model tokens and 3.88× model-inference latency versus direct generation without a statistically resolved held-out correctness gain; it did not measure total verification time or live process revision. Added a [bounded validation note](code-revision-validation-limits-2026-11-28.md#more-verification-has-a-measurable-model-side-cost). |
+
 ## Source-selection guardrails
 
 - Do not treat search snippets, syndicated summaries, or a title such as “agentic RAT” as a function trace. Use original methods and per-version evidence where available.
