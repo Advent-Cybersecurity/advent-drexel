@@ -4811,5 +4811,13 @@
     "published": "2026-04-29",
     "url": "https://arxiv.org/html/2604.27264",
     "note": "Short qualitative BDI-LLM agent prototype claims generated executable behaviors in a dynamic multi-agent setting, but reports no task counts, version/process trace, after-each independent function, or remote-access outcome. Screened only; see docs/self-editing-agent-disclosure-screen-2026-11-28.md."
+  },
+  {
+    "id": "GKRITSIS-TELEMETRY-PIPELINE-2026",
+    "publisher": "Gkritsis, Patsakis, and Stergiopoulos; USENIX WOOT 2026",
+    "title": "Evading and crashing anti-malware solutions via data collection overloading during analysis serialization",
+    "published": "2026-08-10",
+    "url": "https://www.usenix.org/conference/woot26/presentation/gkritsis",
+    "note": "Eighteen evaluated platform rows and one separate library row. Table 2 has eight confirmed visibility-loss platform/deployment rows, four blocked or logged, and six benign/undetected rows with unconfirmed internal cause; abstract reports seven affected products. No AI-authored revisions or Drexel rate. See docs/telemetry-pipeline-observation-boundary-2026-11-28.md."
   }
 ]

@@ -43,6 +43,8 @@ Two other [close self-editing-agent disclosures](self-editing-agent-disclosure-s
 
 The [dynamic-detection source screen](dynamic-detection-source-screen-2026-11-28.md) adds three measurement cautions. Jia et al.'s fused API/memory result comes from a random split of selected Windows 7 sandbox files with periodic registry-adjacent snapshots; it does not guarantee capture of transient changed executable bytes or measure live endpoint alerts. Wei et al.'s historical Windows 10 sandbox study instead tests later years, finding that behavior-based classifier error can change over time while some semantic features remain useful; its “evolution” is across file samples, not self-revision of a process. Alsuwaiket's 93.5% adaptive-attack detection assertion lacks a disclosed adaptive subset denominator. None yields a Drexel visibility probability.
 
+The [WOOT telemetry-pipeline audit](telemetry-pipeline-observation-boundary-2026-11-28.md) adds a different observation failure: events can be collected but lost in downstream reporting or display. Its 18 evaluated platform rows include eight confirmed visibility-loss rows, four blocked/fully-logged rows, and six benign/undetected rows for which the internal cause could not be determined; the paper's abstract groups the affected products differently. Those selected outcomes do not describe AI-authored revisions. In a future study, a missing analyst report should be labeled by collection and pipeline evidence rather than equated with absent detection or universal invisibility.
+
 ## Claim-preserving research choices
 
 The following choices make the **research question** tractable without claiming a general operational solution:
