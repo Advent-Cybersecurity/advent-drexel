@@ -5051,5 +5051,13 @@
     "published": "2026-10-06",
     "url": "https://arxiv.org/html/2610.07832v1",
     "note": "A 'resident' model is logically assigned to a repository component; only artifact/communication state persists and model hidden state does not. Qwen3-8B was served on A40 GPUs; other models used official APIs. Three-revision budget means up to three additional repository edit rounds, not three live resident updates. See docs/modular-agent-residency-boundary-2026-11-28.md."
+  },
+  {
+    "id": "NAQVI-ANWAR-ESEM-BLOCK-REPAIR-2026",
+    "publisher": "Naqvi and Anwar; ESEM 2026, LIPIcs 394",
+    "title": "Bigger Is Not Always Better: Performance and Sustainability Trade-Offs in LLMs for Python Bug-Fixing Tasks",
+    "published": "2026-10-05",
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.34/LIPIcs.ESEM.2026.34.pdf",
+    "note": "40 selected block-local Python bugs; 35 retained for balanced comparison across six models and ten attempts each (2,100). Qwen2.5-Coder-1.5B 0.43 observed test-pass attempt fraction versus StarCoder2-15B 0.23; different model families. Dedicated V100 32GB; energy covers GPU generation only, not whole repair loop or endpoint operation. See docs/small-model-block-repair-boundary-2026-11-28.md."
   }
 ]
