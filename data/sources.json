@@ -4877,6 +4877,22 @@
     "note": "20 selected Python function tasks, three locally served models, five confounded whole-workflow conditions, 292/300 completed. Richest verification used adjusted 6.05× tokens and 3.88× inference latency versus direct generation without a statistically resolved held-out correctness gain; no complete verification-time or endpoint host budget. See docs/code-revision-validation-limits-2026-11-28.md."
   },
   {
+    "id": "HUNTLEY-JITI-FIRST-PARTY-2026",
+    "publisher": "Geoffrey Huntley",
+    "title": "an application in lisp you grow by talking to it",
+    "published": "2026-10-05",
+    "url": "https://ghuntley.com/lisp/",
+    "note": "Author account of model-directed live Lisp extension; the examples do not publish a joined two-revision process and after-each remote-task trace. See docs/jiti-live-lisp-model-boundary-2026-11-28.md."
+  },
+  {
+    "id": "HUNTLEY-JITI-PINNED-REPO-2026",
+    "publisher": "ghuntley/jiti GitHub repository; pinned commit 70146a2236dcd34696807102028af943cf0be370",
+    "title": "Jiti: Live Common Lisp image repair with OpenAI tools, persistent revisions, and a conversational CLI",
+    "published": "accessed 2026-11-28",
+    "url": "https://github.com/ghuntley/jiti/tree/70146a2236dcd34696807102028af943cf0be370",
+    "note": "Repository documents persistent worker, accepted definitions, caller checks, revision store, scripted repair and a separate model experiment program. Illustrative conversation is not an archived joined run; default model endpoint is hosted. See docs/jiti-live-lisp-model-boundary-2026-11-28.md."
+  },
+  {
     "id": "SANTOS-GENERATED-SERVICE-AGING-2026-V2",
     "publisher": "Santos, Vitagliano, Natella, and Andrade; arXiv v2",
     "title": "Software Aging in LLM-Generated Applications: Runtime Evidence, Static Analysis, and Human-Written Comparisons",

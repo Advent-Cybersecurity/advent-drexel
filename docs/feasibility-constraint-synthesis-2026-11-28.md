@@ -15,6 +15,8 @@ The strict subclaim is two distinct **model-caused executable-code revisions** a
 
 The [RSInfer author's broader README claim](rsinfer-aggregate-live-apply-claim-audit-2026-11-28.md) reports 95 live applies and zero restarts in a six-hour session on a four-GPU inference service. It is a useful scale signal for a purpose-built runtime, but the aggregate mixes code and configuration classes and does not expose a per-apply model-response, active-code, process-identity, and independent output chain. A separately dated 29-apply account includes two cold starts; the public relation between those units is unstated. Neither count can be converted to 95 or 29 successful Drexel revisions.
 
+[Jiti's first-party Lisp account and pinned repository](jiti-live-lisp-model-boundary-2026-11-28.md) provide another component precedent: an external model can request executable definitions for a persistent worker, and accepted definitions can be retained as revisions. Its multi-function conversation is illustrative, while its changed-function call is a separate scripted example; the inspected public tree does not contain a joined model-response, two-active-version, same-process, after-each-output trace. The default model endpoint is hosted, and managed checkpoints exclude undeclared external effects. The system does not add a full Drexel case.
+
 Two other [close self-editing-agent disclosures](self-editing-agent-disclosure-screen-2026-11-28.md) describe hot-loading or generated executable behavior at the abstract level but publish no countable model-to-two-version-to-after-each-function chain in the accessible record. Their terminology alone does not upgrade the joined result.
 
 ## Four coupled constraint groups
