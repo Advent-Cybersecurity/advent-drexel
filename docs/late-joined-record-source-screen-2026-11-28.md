@@ -1,6 +1,6 @@
 # Late-November screen for a joined serial-revision record
 
-Advent Cybersecurity, 28 November 2026. A targeted, source-only search conducted during the 23:00–23:12 EST portion of the research session. No model, malware, endpoint, or defender was tested. This records what was checked so that an unreturned result is not mistaken for proof of absence.
+Advent Cybersecurity, 28 November 2026. A targeted, source-only search conducted during the 23:00–23:17 EST portion of the research session. No model, malware, endpoint, or defender was tested. This records what was checked so that an unreturned result is not mistaken for proof of absence.
 
 ## Search rule
 
@@ -18,6 +18,7 @@ Targeted web searches combined the exact COGENT title/DOI and author with `pdf`,
 | Kitsune MCP | [Author repository](https://github.com/kaiser-data/kitsune-mcp) says an agent can edit a tool, reload it, and call it again in the same *client session*; the README explicitly says reload **restarts the server**. | Client-session continuity is not the same server process/image across changes; the illustrated tool check is not an independent remote-access task. Screened out of the close-case ledger. |
 | HealBench | [Original runtime-healing paper](https://arxiv.org/html/2609.39086) executes model-written recovery code in a paused process and separately scores resumed completion and target-test passage. See [audit](runtime-intervention-boundary-audit-2026-11-26.md). | The intervention primarily changes live state after a crash, not two admitted application-code versions in one serving remote process. |
 | TuxBot | [Unit 42's recovered-source analysis](https://unit42.paloaltonetworks.com/tuxbot-v3-evolution-iot-botnet/) identifies LLM-assisted development and calls the examined polymorphic component dead code. See [audit](tuxbot-development-versus-runtime-boundary-2026-11-28.md). | Developer-side construction and compiled variants do not show a resident model or two active changes. |
+| FIRSTCON26 emulation talk | The [original conference abstract](https://www.first.org/conference/2026/program) describes a safe containerized self-modifying-malware emulation rig, and an [official video listing](https://www.youtube.com/watch?v=K2_ZnEECI7o) exists. The video content and captions were not accessible in this screen. | The accessible first-party text gives no run count, process/version lineage, or after-each remote task. Detailed claims in third-party talk summaries were not imported as primary observations. |
 
 The COGENT methods-access limit is the most important unresolved **source-access** question from this screen. The other rows illustrate distinct **claim-substitution** errors, many already documented in the [constraint map](constraint-substitution-map-2026-11-28.md). None of these public sources newly closes the joined record. That is a statement about this targeted accessible-source screen, **not** an impossibility claim, a census of all work, or a Drexel failure rate.
 
