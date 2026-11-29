@@ -5282,6 +5282,14 @@
     "title": "DeepSeek Harness Cordis Host Runner",
     "published": "2026",
     "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/extensions/cordis-host-runner/README.md",
-    "note": "At pinned upstream commit, programmatic lifecycle supports process-local immutable plugin packages and in-host version switching. Current package/tool docs say shipped model tools cannot create/update dynamic definitions; broader subsystem introduction is less precise, and historical UI cards are not current tool evidence. No published model-to-two-accepted-active-version same-process remote-task chain, endpoint-local model budget, or defender result. See docs/deepseek-harness-versioned-plugin-boundary-2026-11-28.md."
+    "note": "At pinned upstream commit, programmatic lifecycle supports process-local immutable plugin packages and in-host version switching. Current Cordis model tool is read-only and cannot create/update that dynamic registry; separate Plugin Manager can conditionally recompose installed bundles with HMR. No published model-to-two-accepted-active-version same-process remote-task chain, endpoint-local model budget, or defender result. See docs/deepseek-harness-versioned-plugin-boundary-2026-11-28.md."
+  },
+  {
+    "id": "DEEPSEEK-HARNESS-PLUGIN-MANAGER-2026",
+    "publisher": "DeepSeek AI, pinned first-party repository documentation",
+    "title": "DeepSeek Harness Plugin Manager",
+    "published": "2026",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/boot/plugin-manager/README.md",
+    "note": "Agent-facing management of persistent bundles is permission-gated. With configured HMR, running host composition can update; without it, changes can require restart. A replacement stops old plugin before new installs, and failed activation may leave old plugin stopped. Saved selection differs from active code. No published two model-authored active revisions with version-bound remote tasks. See docs/deepseek-harness-versioned-plugin-boundary-2026-11-28.md."
   }
 ]
