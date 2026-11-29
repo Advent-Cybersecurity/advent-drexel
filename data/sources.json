@@ -5147,5 +5147,13 @@
     "published": "2026-04-10",
     "url": "https://arxiv.org/html/2604.09952v1",
     "note": "Fine-tuned Mistral-7B serves a bounded workflow DSL, with 1,000 distribution-based test cases and reported production deployment. Median latency uses multi-GPU serving; action similarity and parse rate are not executable semantic correctness. No endpoint-embedded model or serial resident revision. See docs/custom-small-model-domain-boundary-2026-11-28.md."
+  },
+  {
+    "id": "SUN-EXECUTABLE-FSM-2026",
+    "publisher": "Yutao Sun et al., arXiv preprint",
+    "title": "Keeping LLM Agents on Procedure: Executable Finite-State Control for Long-Horizon Instruction Fidelity",
+    "published": "2026-11-07",
+    "url": "https://arxiv.org/html/2611.10884v1",
+    "note": "Pre-registered 200-account benign task: external workflow-state enforcement improved procedural fidelity across eight paired seeds, with higher cost and an unclosed specification route in three sessions. Separate software-repair subsets do not measure resident code revision or endpoint fit. See docs/long-horizon-procedure-control-boundary-2026-11-28.md."
   }
 ]
