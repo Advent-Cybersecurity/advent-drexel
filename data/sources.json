@@ -4066,7 +4066,7 @@
     "title": "When Malware Changed Its Mind: An Empirical Study of Variable Program Behaviors in the Real World",
     "published": "2021",
     "url": "https://www.usenix.org/conference/usenixsecurity21/presentation/avllazagaj",
-    "note": "Analyzes 7.6 million execution traces across 5.4 million hosts to study environment and time variation plus behavioral invariants. Existing behavior variability predates LLM-directed code revision; population and data collection differ from the Project Drexel hypothesis."
+    "note": "Analyzes 7.6 million execution traces across 5.4 million hosts to study environment and time variation plus behavioral invariants. Normally terminating, repeated-hash Windows programs; no network events, and single-observation polymorphic hashes excluded. Same original endpoint data later reused by Kaya et al.; see docs/sandbox-to-endpoint-behavioral-detector-boundary-2026-11-28.md."
   },
   {
     "id": "ESET-PROMPTLOCK-ANNOUNCEMENT-2025",
@@ -4411,5 +4411,37 @@
     "published": "2026-05-07",
     "url": "https://arxiv.org/html/2605.05531v1",
     "note": "Fifty selected Linux container scenarios; reported 10/50 complete indicator availability is manual log-schema coverage, not EDR alerts. Table IV phase denominators sum to 742 versus total 743. See docs/log-schema-versus-defender-outcome-2026-11-28.md."
+  },
+  {
+    "id": "KAYA-BEHAVIORAL-ENDPOINT-SATML-2025",
+    "publisher": "Kaya et al.; IEEE SaTML 2025, author-hosted paper",
+    "title": "ML-Based Behavioral Malware Detection Is Far From a Solved Problem",
+    "published": "2025",
+    "url": "https://fabio.pierazzi.com/assets/pdf/kaya-satml-2025.pdf",
+    "note": "Historical Windows endpoint-trace study of selected behavioral ML classifiers at 1% FPR, conditional on samples reaching a product's later behavioral stage. Sandbox-trained to endpoint TPR fell sharply; not an end-to-end product alert or Drexel non-detection rate. See docs/sandbox-to-endpoint-behavioral-detector-boundary-2026-11-28.md."
+  },
+  {
+    "id": "CAMPOS-GENERALIZABLE-APR-2025",
+    "publisher": "Campos et al.; arXiv version 1",
+    "title": "Empirical Evaluation of Generalizable Automated Program Repair with Large Language Models",
+    "published": "2025-06-03",
+    "url": "https://arxiv.org/html/2506.03283v1",
+    "note": "13-model four-language single-prompt repair study. In a 100-bug Java subset, automated top-three localization included the actual fix in 28; plausible@1 dropped versus oracle localization. Test plausibility does not establish semantic correctness or live revision. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "DAI-APR-SETTING-SCHEMA-2026",
+    "publisher": "Dai et al.; arXiv version 1",
+    "title": "Experimental Settings in LLM-Based Program Repair: A Study of Inputs, Tool Access, Feedback, and Validation",
+    "published": "2026-09-16",
+    "url": "https://arxiv.org/html/2609.17993v1",
+    "note": "Ten purposively selected APR settings from seven studies show why stored artifacts, model-visible input, repair-time feedback, evaluator-only oracle, and budget must be reported separately. Counts are not field prevalence. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "LI-MOBILE-AI-FACTORY-2026",
+    "publisher": "Li et al.; University of Washington author PDF",
+    "title": "Mobile AI Factory: Building Specialized Language Models for Your Mobile Device",
+    "published": "2026-10",
+    "url": "https://homes.cs.washington.edu/~gshyam/Papers/mobileaifactory.pdf",
+    "note": "Four Android phones, 364 attempted model/runtime/backend configurations and 288 completed; 15/18 multi-phone deployments chose different configurations. Specialization used hosted orchestration and server GPUs, with phone-side inference only. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
   }
 ]
