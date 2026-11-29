@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-11-28",
+  "population": "31 purposively selected closest component cases; not a prevalence sample",
+  "ledger": "closest-case-claim-ledger-2026-11-26.json",
+  "extractions": [
+    "selected-case-extraction-2026-11-27.json",
+    "live-update-case-extraction-2026-11-27.json",
+    "revision-placement-case-extraction-2026-11-27.json",
+    "remaining-case-extraction-2026-11-28.json"
+  ],
+  "case_count": 31,
+  "additional_extracted_cases_excluded": [
+    "GTIG_EXPLOIT_AGENT_2026_NOV",
+    "PROMPTLOCK"
+  ],
+  "field_status_counts": {
+    "model_placement": {
+      "documented": 9,
+      "reported": 14,
+      "mechanism": 0,
+      "not_reported": 6,
+      "outside_scope": 2
+    },
+    "model_to_code_authorship": {
+      "documented": 6,
+      "reported": 11,
+      "mechanism": 5,
+      "not_reported": 5,
+      "outside_scope": 4
+    },
+    "response_to_artifact_lineage": {
+      "documented": 1,
+      "reported": 3,
+      "mechanism": 0,
+      "not_reported": 23,
+      "outside_scope": 4
+    },
+    "code_activation": {
+      "documented": 10,
+      "reported": 6,
+      "mechanism": 8,
+      "not_reported": 0,
+      "outside_scope": 7
+    },
+    "process_continuity": {
+      "documented": 1,
+      "reported": 7,
+      "mechanism": 7,
+      "not_reported": 8,
+      "outside_scope": 8
+    },
+    "two_distinct_active_revisions": {
+      "documented": 2,
+      "reported": 1,
+      "mechanism": 1,
+      "not_reported": 15,
+      "outside_scope": 12
+    },
+    "remote_result_after_each_revision": {
+      "documented": 0,
+      "reported": 0,
+      "mechanism": 0,
+      "not_reported": 9,
+      "outside_scope": 22
+    },
+    "defender_telemetry": {
+      "documented": 8,
+      "reported": 4,
+      "mechanism": 0,
+      "not_reported": 5,
+      "outside_scope": 14
+    }
+  },
+  "interpretation": "A status in one field does not establish a joined per-case chain. Not reported means no inspected public evidence, not that an event did not happen."
+}

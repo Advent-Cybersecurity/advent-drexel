@@ -14,5 +14,6 @@ These scripts support the [documented studies](../docs/README.md). They are expe
 - [run_generated_multistep_quality.py](run_generated_multistep_quality.py), [run_gsm8k_pair_diagnostic.py](run_gsm8k_pair_diagnostic.py), and [plan_paired_quality_sample.py](plan_paired_quality_sample.py): public calibration, diagnostic scoring, and sample planning.
 - `calibrate_reference_structural_quality*.py` and `audit_reference_*.py`: versioned public structural-task calibration and independent audits. The version suffixes preserve earlier protocols and are not interchangeable.
 - [run_same_source_chain_assay.py](run_same_source_chain_assay.py), [run_qwen3_structural_assay.py](run_qwen3_structural_assay.py), and [audit_qwen3_structural_manifest.py](audit_qwen3_structural_manifest.py): the November 21 same-source study and its frozen manifest check. That held-out evaluation was interrupted before candidate testing.
+- [summarize_case_field_coverage.py](summarize_case_field_coverage.py): read-only status aggregation of the 31-case purposive source ledger; runs no model, malware, or endpoint product.
 
 Run commands, hardware assumptions, and result admission criteria are in the study notes. No script should be treated as evidence of a successful four-measure result without its paired records and review.

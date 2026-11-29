@@ -4379,5 +4379,37 @@
     "published": "2026-07-09",
     "url": "https://www.mdpi.com/1999-5903/18/7/356",
     "note": "Offline genetic search, not resident LLM revision. Internal Table 8 zero-alert rows sum to 57 versus overall 53, with other run/engine/functionality denominator mismatches. Do not import headline aggregate rates; see docs/transforge-denominator-audit-2026-11-28.md."
+  },
+  {
+    "id": "GROENINGER-CHANGEGUARD-FSE-2025",
+    "publisher": "Gröninger, Souza, and Pradel; PACMSE/FSE 2025, arXiv version 2",
+    "title": "ChangeGuard: Validating Code Changes via Pairwise Learning-Guided Execution",
+    "published": "2025-02-22",
+    "url": "https://arxiv.org/html/2410.16092v2",
+    "note": "224 manually labeled Python code changes; 91/131 semantics-changing detected, 12 missed, 28 inconclusive, and 27 false positives. Existing regression-test comparison had 92/131 changing cases inconclusive. Single-function/deterministic scope; see docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "BELLAM-STRUCTURAL-TOOLS-SCALE-2026",
+    "publisher": "Bellam; arXiv version 2",
+    "title": "How Much Do Structural Tools Help Small Coding Agents? A Pre-Registered Scale Study of Code Localization",
+    "published": "2026-11-09",
+    "url": "https://arxiv.org/html/2610.33958v2",
+    "note": "Nine open-weight models, 500 held-out Python localization tasks, five seeds, placebo arm; 4B with tools did not meet prespecified non-inferiority to 32B with grep alone. GPU serving and localization-only outcome; see docs/small-model-tool-information-boundary-2026-11-28.md."
+  },
+  {
+    "id": "WANG-WOISETCHLAGER-EDGE-AGENT-2026",
+    "publisher": "Wang and Woisetschläger; MobiSys Workshop 2026 / arXiv version 1",
+    "title": "Agentic Performance at the Edge: Insights from Benchmarking",
+    "published": "2026-05-11",
+    "url": "https://arxiv.org/html/2605.10384v1",
+    "note": "60 IT operations diagnosis tasks, three seeds, 12-step tool budget, models served locally on RTX Pro 6000 as an edge proxy. Strong FinOps/SRE gap; no actual low-resource endpoint or code-revision result. See docs/local-agent-concurrency-boundary-2026-11-28.md."
+  },
+  {
+    "id": "HOLEMAN-LOGGING-STANDARDS-2026",
+    "publisher": "Holeman, Hastings, and Vaidyan; arXiv version 1",
+    "title": "Beyond Collection: Measuring the Detection Efficacy of Modern Security Logging Standards",
+    "published": "2026-05-07",
+    "url": "https://arxiv.org/html/2605.05531v1",
+    "note": "Fifty selected Linux container scenarios; reported 10/50 complete indicator availability is manual log-schema coverage, not EDR alerts. Table IV phase denominators sum to 742 versus total 743. See docs/log-schema-versus-defender-outcome-2026-11-28.md."
   }
 ]

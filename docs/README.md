@@ -21,6 +21,9 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [28 November FreeForm mobile extensions](freeform-mobile-extension-boundary-2026-11-28.md) | Separates commissioned candidate revisions and device admission from two active changes in one resident process. |
 | [28 November static detector drift](static-detector-drift-operating-point-2026-11-28.md) | Separates retrospectively recalibrated static-file results from fixed-threshold deployment outcomes. |
 | [28 November TransForge denominator audit](transforge-denominator-audit-2026-11-28.md) | Records internal aggregate and evaluation-unit inconsistencies before using a transformation study's headline rates. |
+| [28 November claim-chain coverage](claim-chain-coverage-and-bottlenecks-2026-11-28.md) | Counts eight evidence fields across the 31 purposive case-ledger entries and identifies the unjoined links. |
+| [28 November small-model tool-information boundary](small-model-tool-information-boundary-2026-11-28.md) | Audits a placebo-controlled localization study without equating tool gain with on-device program-revision success. |
+| [28 November log-schema outcome boundary](log-schema-versus-defender-outcome-2026-11-28.md) | Separates retained log indicators from actual endpoint alerts, noting a source denominator mismatch. |
 | [28 November RSIBOX complete-run audit](rsibox-complete-run-audit-2026-11-28.md) | Corrects the earlier 82-iteration snapshot using the pinned source's 206-iteration final tally. |
 | [28 November recoverability and device-budget audit](recoverability-and-device-budget-audit-2026-11-28.md) | Adds primary evidence on update rollback, host interference, and endpoint agent observability. |
 | [28 November code-revision validation limits](code-revision-validation-limits-2026-11-28.md) | Reviews dependency portability, structural regression, and compile-rate validity for future benign study design. |
