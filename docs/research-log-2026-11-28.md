@@ -82,6 +82,8 @@ Time zone: America/New_York. This log records the source-only review requested f
 
 | 21:10–21:11 | Read [Santos et al.'s revised 2026 software-aging study](https://arxiv.org/html/2608.26391), including subject selection, 48-hour workload, result tables, and stated validity limits. | Four benign services × three coupled language/framework/generator setups passed functional selection before sustained runs; 11/12 show significant upward **whole-server** memory trends. Failed initial generations were discarded, generation denominator is not given, and human-written comparisons are exploratory. No model-driven serial live revision occurred. See [aging boundary](generated-service-aging-2026-11-28.md). |
 
+| 21:12–21:14 | Read [García-Carrasco et al.'s local-agent preprint](https://arxiv.org/html/2611.06257v1), including hardware, selected tasks, denominator, run caps, and limitations. | Its 12 configurations ran on one 96-GB RTX PRO 6000, not a constrained endpoint. The 211/360 pooled input-reproduction result includes two tasks accepting an empty input; the four discriminating tasks yielded 27/144. No executable-code revisions were generated or activated. Added a [placement audit section](local-coding-agent-placement-audit-2026-11-28.md#a-local-security-agent-task-is-not-a-resident-update). |
+
 ## Source-selection guardrails
 
 - Do not treat search snippets, syndicated summaries, or a title such as “agentic RAT” as a function trace. Use original methods and per-version evidence where available.

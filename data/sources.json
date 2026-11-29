@@ -4861,6 +4861,14 @@
     "note": "Nine existing variant methods and eight PE file classifiers. Unified set selects 1,000 initially detected malware files; sandbox non-crash is executability, explicitly not full malicious-function preservation. LLMs were editorial/development support, not the studied adaptation mechanism. No resident two-revision or remote-task test; see docs/static-evasion-executability-boundary-2026-11-28.md."
   },
   {
+    "id": "GARCIA-CARRASCO-LOCAL-VULN-REPRO-2026-V1",
+    "publisher": "García-Carrasco et al.; arXiv preprint v1",
+    "title": "Analysis of Local Open-Weight LLM Agents on Vulnerability-Reproduction Tasks",
+    "published": "2026-11-04",
+    "url": "https://arxiv.org/html/2611.06257v1",
+    "note": "Twelve model configurations, ten selected CyberGym input-reproduction tasks, three runs each; all served on a 96-GB RTX PRO 6000. Aggregate 211/360 includes two tasks accepting empty input; discriminating four yield 27/144. No executable-code revision or ordinary endpoint placement. See docs/local-coding-agent-placement-audit-2026-11-28.md."
+  },
+  {
     "id": "SANTOS-GENERATED-SERVICE-AGING-2026-V2",
     "publisher": "Santos, Vitagliano, Natella, and Andrade; arXiv v2",
     "title": "Software Aging in LLM-Generated Applications: Runtime Evidence, Static Analysis, and Human-Written Comparisons",
