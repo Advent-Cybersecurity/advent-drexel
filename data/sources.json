@@ -5275,5 +5275,13 @@
     "published": "2026-10-13",
     "url": "https://www.rstcloud.com/the-cyber-threat-intelligence-assumptions-adversary-ai-is-already-breaking/",
     "note": "Authors report screening 3,980 public threat reports and classify 293 AI-related wild cases, including 18 victim-side model-calling malware cases. Case-level dataset and adjudication are not released; figures characterize a selected public-report corpus, not operational prevalence or Drexel attempts. Authors also correct PROMPTFLUX development/test versus field-status drift. See docs/ai-malware-report-corpus-boundary-2026-11-28.md."
+  },
+  {
+    "id": "DEEPSEEK-HARNESS-DYNAMIC-PLUGIN-2026",
+    "publisher": "DeepSeek AI, pinned first-party repository documentation",
+    "title": "DeepSeek Harness Cordis Host Runner",
+    "published": "2026",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/extensions/cordis-host-runner/README.md",
+    "note": "At pinned upstream commit, programmatic lifecycle supports process-local immutable plugin packages and in-host version switching. Current package/tool docs say shipped model tools cannot create/update dynamic definitions; broader subsystem introduction is less precise, and historical UI cards are not current tool evidence. No published model-to-two-accepted-active-version same-process remote-task chain, endpoint-local model budget, or defender result. See docs/deepseek-harness-versioned-plugin-boundary-2026-11-28.md."
   }
 ]
