@@ -5027,5 +5027,13 @@
     "published": "2026-10",
     "url": "https://aclanthology.org/2026.emnlp-industry.154.pdf",
     "note": "One production alarm-triage system compiles validated/versioned tools before deployment. Tools-versus-runtime-code comparison reports 42% lower production p50; two agents' relative error reductions are 36% and 53% on 1,500 historical alarms (three seeds). Inference used eight H100s and absolute production latency is undisclosed. This shifts generation work offline; no model-authored resident serial update or remote-access result. See docs/feasibility-constraint-synthesis-2026-11-28.md."
+  },
+  {
+    "id": "ZHU-AOS-BENCH-2026-V2",
+    "publisher": "Zhu et al.; arXiv v2",
+    "title": "AOS-Bench: Can LLM Agents Manage Dynamic Workloads?",
+    "published": "2026-10-27",
+    "url": "https://arxiv.org/html/2610.33178v2",
+    "note": "Five model-harness pairs on selected individual versus shared-stream CLI workloads; all lost 13.0-22.7 percentage points on heavy stream tasks. Four CPUs/8 GiB refer to a task container with unenforced memory allocation, while model requests route to external services. No local model footprint, resident executable revision, or remote-access result. See docs/agent-workload-resource-boundary-2026-11-28.md."
   }
 ]
