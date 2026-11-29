@@ -20,3 +20,5 @@ Targeted web searches combined the exact COGENT title/DOI and author with `pdf`,
 | TuxBot | [Unit 42's recovered-source analysis](https://unit42.paloaltonetworks.com/tuxbot-v3-evolution-iot-botnet/) identifies LLM-assisted development and calls the examined polymorphic component dead code. See [audit](tuxbot-development-versus-runtime-boundary-2026-11-28.md). | Developer-side construction and compiled variants do not show a resident model or two active changes. |
 
 The COGENT methods-access limit is the most important unresolved **source-access** question from this screen. The other rows illustrate distinct **claim-substitution** errors, many already documented in the [constraint map](constraint-substitution-map-2026-11-28.md). None of these public sources newly closes the joined record. That is a statement about this targeted accessible-source screen, **not** an impossibility claim, a census of all work, or a Drexel failure rate.
+
+The Kitsune **MCP** tool named in this table is unrelated to the classical **Kitsune** dynamic-software-update study in the [31-case coverage audit](claim-chain-coverage-and-bottlenecks-2026-11-28.md).
