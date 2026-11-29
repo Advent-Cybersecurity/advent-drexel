@@ -5035,5 +5035,13 @@
     "published": "2026-10-27",
     "url": "https://arxiv.org/html/2610.33178v2",
     "note": "Five model-harness pairs on selected individual versus shared-stream CLI workloads; all lost 13.0-22.7 percentage points on heavy stream tasks. Four CPUs/8 GiB refer to a task container with unenforced memory allocation, while model requests route to external services. No local model footprint, resident executable revision, or remote-access result. See docs/agent-workload-resource-boundary-2026-11-28.md."
+  },
+  {
+    "id": "GOOGLE-AGENT-PLATFORM-THREAT-DETECTION-OVERVIEW-2026",
+    "publisher": "Google Cloud documentation",
+    "title": "Agent Platform Threat Detection overview",
+    "published": "accessed 2026-11-28",
+    "url": "https://docs.cloud.google.com/security-command-center/docs/agent-platform-threat-detection-overview",
+    "note": "Preview hosted Agent Runtime service. Watcher may take up to one minute to start; events not identified as incidents are not retained. Catalog describes modified-malicious-artifact and remote-command detection categories, not a sensitivity rate or general endpoint coverage. See docs/agent-runtime-telemetry-boundary-2026-11-28.md."
   }
 ]
