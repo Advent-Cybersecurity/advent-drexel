@@ -5019,5 +5019,13 @@
     "published": "2026-10-23",
     "url": "https://arxiv.org/html/2610.32429v1",
     "note": "200 constructed tasks, eight single-target-event scenarios, nine agents, three repeats per task/mode. Mean selected-task success 26.0% asynchronous versus 29.7% batched under controlled delivery; event-response score separate. No resident code revision or remote-access measurement. See docs/serial-revision-estimand-2026-11-26.md."
+  },
+  {
+    "id": "KUJANPAA-TOOL-MAKING-EMNLP-2026",
+    "publisher": "Kujanpää et al.; EMNLP 2026 Industry Track",
+    "title": "Tool-Making and Self-Evolving LLM Agents in Low-Latency Systems",
+    "published": "2026-10",
+    "url": "https://aclanthology.org/2026.emnlp-industry.154.pdf",
+    "note": "One production alarm-triage system compiles validated/versioned tools before deployment. Tools-versus-runtime-code comparison reports 42% lower production p50; two agents' relative error reductions are 36% and 53% on 1,500 historical alarms (three seeds). Inference used eight H100s and absolute production latency is undisclosed. This shifts generation work offline; no model-authored resident serial update or remote-access result. See docs/feasibility-constraint-synthesis-2026-11-28.md."
   }
 ]
