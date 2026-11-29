@@ -5251,5 +5251,13 @@
     "published": "2026",
     "url": "https://ijcai.org/proceedings/2026/0684.pdf",
     "note": "Bounded scheduling simulation separates submillisecond symbolic-rule decisions from 77–114-second model rule updates on selected conditions, with separate H100 model serving/API access. Benchmarking execution is serialized for reproducibility; no public two-accepted-version process/remote-task chain or physical-plant/defender result. See docs/asynchronous-policy-evolution-boundary-2026-11-28.md."
+  },
+  {
+    "id": "UNIT42-TUXBOT-2026",
+    "publisher": "Palo Alto Networks Unit 42, original sample analysis",
+    "title": "TuxBot v3: Inside an IoT Botnet Framework With LLM-Assisted Development",
+    "published": "2026-07",
+    "url": "https://unit42.paloaltonetworks.com/tuxbot-v3-evolution-iot-botnet/",
+    "note": "Recovered developer source and compiled variants show LLM-assisted botnet construction and mixed function; Unit 42 labels the examined polymorphic engine dead code. Researcher repairs and inferred unseen corrected builds are not operator-side or resident-version evidence. No local model, two accepted same-process revisions, after-each remote results, or matched defender trial. See docs/tuxbot-development-versus-runtime-boundary-2026-11-28.md."
   }
 ]
