@@ -5235,5 +5235,13 @@
     "published": "2026-10-11",
     "url": "https://arxiv.org/html/2610.15372v1",
     "note": "Benign independent code generation: small/compressed models can recover selected one-shot benchmark accuracy through finite verified retry under named B200 and 64-GiB Apple hardware conditions. Generated-test discrimination, candidate coverage, and full verifier cost limit transfer. No serial active revision, one-process remote result, or defender outcome. See docs/local-model-retry-verifier-boundary-2026-11-28.md."
+  },
+  {
+    "id": "CUI-PCODETRANS-2026",
+    "publisher": "Cui et al., arXiv preprint",
+    "title": "PCodeTrans: Translate Decompiled Pseudocode to Compilable and Executable Equivalent",
+    "published": "2026-03-16",
+    "url": "https://arxiv.org/html/2603.14855v1",
+    "note": "API-model-assisted repair of decompiled C functions assessed through isolated in-situ substitution on selected Linux Coreutils/Binutils official tests. File-level behavioral-equivalence metric aggregates constituent isolated function checks; it is not a published simultaneous or serial live-update trace. No local target model, two accepted versions with after-each remote tasks, or defender outcome. See docs/pseudocode-repair-in-situ-oracle-boundary-2026-11-28.md."
   }
 ]

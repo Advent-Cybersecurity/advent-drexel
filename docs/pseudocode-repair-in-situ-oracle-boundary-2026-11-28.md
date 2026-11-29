@@ -1,0 +1,17 @@
+# PCodeTrans: in-situ function checks are not a serial resident update
+
+28 November 2026, Advent Cybersecurity. Source-only assessment of Cui et al., [*PCodeTrans: Translate Decompiled Pseudocode to Compilable and Executable Equivalent*, arXiv:2603.14855v1](https://arxiv.org/html/2603.14855v1), posted 16 March 2026. This note reports a benign reverse-engineering study at the claim level; it is not a construction procedure. No model, binary, malware, endpoint, or defender was tested for this audit.
+
+## What the source demonstrates
+
+PCodeTrans reconstructs compilation context for functions recovered from GNU Coreutils 9.5 and Binutils 2.45, uses API-hosted language models to repair compilation and behavior differences, and checks a substitute function in the original program's execution context. Its evaluation is Linux x86-64 on Ubuntu 22.04, using a 96-core server and V100 GPU; the three repair models were accessed by API. This is a context-rich way to compare a candidate with a reference on available tests, rather than a small model running on a target endpoint.
+
+Table I reports 99.55% and 99.89% function-level test-defined behavioral equivalence for unstripped Coreutils and Binutils. The corresponding stripped figures are 96.84% and 98.38%. The file-level percentages are substantially lower: 81.48% and 75.00% unstripped, 25.92% and 25.00% stripped. These are the paper's task-set results, not portable success probabilities.
+
+**Metric boundary:** The methods define file-level behavioral equivalence as every constituent translated function individually passing its associated official tests during *isolated* substitution. The paper acknowledges that functions not exercised by the test harness evade runtime validation. Therefore its file-level statistic is an aggregate of local test outcomes, not published evidence that all changed functions were active together in a continuing service or that their combined behavior passed an independent end-to-end task. This is a measurement inference from the authors' metric definition, not a claim that their recovered programs necessarily fail.
+
+The model iterates to repair an individual candidate when compilation or runtime checks fail. The paper caps compilation repair at five iterations and runtime repair at three per function. Those attempts are **candidate repairs**, not two admitted revisions of an already functioning resident program with independent function checks after each. The runtime evaluations may involve separate original and substituted executions, and the public paper does not provide a time-ordered same-process chain across two accepted versions. Its discussion says the implementation targets Linux ELF and that other binary formats would need substantial platform work; cross-platform generalization is proposed, not measured.
+
+## Drexel implication
+
+The study strengthens a narrow proposition: with extensive external context, a strong external model, and a reference behavior oracle, candidate code can sometimes be assessed in a representative execution context. It also exposes the transfer limit. A live adaptive program may lack a complete reference oracle, complete test coverage, recovered signatures, or the same host conditions. A first candidate passing an isolated test does not show a safe second activation or retained remote function. This source sits outside the fixed 31-case ledger and leaves the strict two-version, one-process Drexel chain unobserved.
