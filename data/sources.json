@@ -4909,6 +4909,14 @@
     "note": "State portability versus runtime cost: selected SQLite workloads 13.64–426.95× direct Wasmtime time and 77 versus 33 MB peak memory; checkpoint excludes OS-dependent sockets/files through WASI. No AI code revision or same-process remote continuity. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
   },
   {
+    "id": "CHEN-EVOLINK-LONG-HORIZON-UPDATES-2026-V1",
+    "publisher": "Chen et al.; arXiv v1",
+    "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
+    "published": "2026-11-25",
+    "url": "https://arxiv.org/html/2611.34400v1",
+    "note": "19,635 scored task slots repeat selected stream positions across configurations; retained state, saved learner files, retries, and later probes are distinct outcomes. Unequal cohorts/runtime budgets and no update ablation limit causal claims. No resident executable-code or remote-access revision; see docs/long-horizon-agent-update-attribution-2026-11-28.md."
+  },
+  {
     "id": "SANTOS-GENERATED-SERVICE-AGING-2026-V2",
     "publisher": "Santos, Vitagliano, Natella, and Andrade; arXiv v2",
     "title": "Software Aging in LLM-Generated Applications: Runtime Evidence, Static Analysis, and Human-Written Comparisons",
