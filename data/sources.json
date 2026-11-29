@@ -4909,6 +4909,14 @@
     "note": "State portability versus runtime cost: selected SQLite workloads 13.64–426.95× direct Wasmtime time and 77 versus 33 MB peak memory; checkpoint excludes OS-dependent sockets/files through WASI. No AI code revision or same-process remote continuity. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
   },
   {
+    "id": "VANGALA-MALIK-ENVIRONMENT-REPRODUCIBILITY-2026-V1",
+    "publisher": "Vangala and Malik; arXiv v1",
+    "title": "Code That Works, Environments That Don't: Measuring Environment Reproducibility in AI-Generated Software",
+    "published": "2026-09-30",
+    "url": "https://arxiv.org/html/2610.00425v1",
+    "note": "50 tasks in four languages: 600 primary agent-language-task configurations plus 400 repeated trials of one agent. Initial manifest, post-repair installation, and path-specific runtime loads diverge; dependency F1 mostly conditioned on successful artifacts and C++ trace misses compile-time packages. No active resident update or remote task; see docs/dependency-environment-reproducibility-boundary-2026-11-28.md."
+  },
+  {
     "id": "HAYDEN-CLIENT-ORIENTED-DSU-CORRECTNESS-2012",
     "publisher": "Hayden, Magill, Hicks, Foster, and Foster; VSTTE 2012 author PDF",
     "title": "Specifying and Verifying the Correctness of Dynamic Software Updates",
