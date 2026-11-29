@@ -4995,5 +4995,21 @@
     "published": "2021-10",
     "url": "https://www.cs.purdue.edu/homes/yonglezh/pub/upgrade-sosp21.pdf",
     "note": "Original paper studies 123 already reported upgrade failures across eight distributed systems; roughly two thirds involve old/new-version interaction through data or messages. These are selected failures, not all upgrade attempts. Separate DUPTester/DUPChecker findings must not be pooled. POPL 2026 cites 120, but the original reports 123. See docs/serial-revision-estimand-2026-11-26.md."
+  },
+  {
+    "id": "SUBRAMANIAN-JVOLVE-PLDI-2009",
+    "publisher": "Subramanian, Hicks, and McKinley; PLDI 2009",
+    "title": "Dynamic Software Updates: A VM-centric Approach",
+    "published": "2009-06",
+    "url": "https://suriya.github.io/papers/jvolve-pldi.pdf",
+    "note": "Modified research Java VM with developer-prepared versions, safe points, and object transformers. Applied 20/22 selected release changes across three benign servers; two unsupported updates involved always-active methods. Selected compatibility is not a model-authored serial-access rate. See docs/live-revision-feasibility-2026-11-26.md."
+  },
+  {
+    "id": "SUBRAMANIAN-JVOLVE-DISSERTATION-2010",
+    "publisher": "Suriya Subramanian; University of Texas at Austin dissertation",
+    "title": "Dynamic Software Updates: A VM-Centric Approach",
+    "published": "2010-05",
+    "url": "https://www.cs.utexas.edu/~mckinley/papers/suriya-2010.pdf",
+    "note": "Detailed CrossFTP case: its changed long-lived client-handler method remained active under many sessions, so the 1.07-to-1.08 update could apply only while relatively idle. Three selected CrossFTP updates applied, but no published Drexel-specific model/provenance/after-each-task trace. Same underlying Jvolve study as the PLDI paper; do not double-count. See docs/live-revision-feasibility-2026-11-26.md."
   }
 ]
