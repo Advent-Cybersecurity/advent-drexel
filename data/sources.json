@@ -5155,5 +5155,13 @@
     "published": "2026-11-07",
     "url": "https://arxiv.org/html/2611.10884v1",
     "note": "Pre-registered 200-account benign task: external workflow-state enforcement improved procedural fidelity across eight paired seeds, with higher cost and an unclosed specification route in three sessions. Separate software-repair subsets do not measure resident code revision or endpoint fit. See docs/long-horizon-procedure-control-boundary-2026-11-28.md."
+  },
+  {
+    "id": "LUO-DEPBENCH-2026",
+    "publisher": "Zijian Luo et al., arXiv preprint",
+    "title": "Update from Hell: Can Coding Agents Survive Hidden Breakage in Dependency Upgrades?",
+    "published": "2026-08-31",
+    "url": "https://arxiv.org/html/2608.30300v1",
+    "note": "203 selected real dependency-upgrade repairs across five ecosystems with a four-state causal test oracle; best configuration passes 104/203 offline tasks under a large hosted/containerized budget. The source's 'failed majority' prose conflicts with its 104-pass table. No same-process serial revision or endpoint model. See docs/dependency-upgrade-causal-repair-boundary-2026-11-28.md."
   }
 ]
