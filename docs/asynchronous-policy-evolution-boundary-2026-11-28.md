@@ -1,0 +1,15 @@
+# RACE-Sched: model deliberation outside a fast execution loop
+
+28 November 2026, Advent Cybersecurity. Source-only assessment of Cao, Yuan, and Liu, [*Harmonizing Real-Time Constraints and Long-Horizon Reasoning*, IJCAI 2026](https://ijcai.org/proceedings/2026/0684.pdf), pages 6146–6155. No model, process, malware, endpoint, or defender was tested for this audit.
+
+## Reported architecture and evidence
+
+RACE-Sched separates a fast symbolic scheduling rule from a slower model-driven rule proposal and sandbox evaluation path. A rule is executable Python control logic for a bounded industrial scheduling simulator, not a general-purpose program revision. The authors describe promotion after a candidate passes their validation and an atomic replacement of the active rule while the reactive path continues. This is a useful architecture-level answer to the **decision-latency** constraint: a model need not be consulted at every fast decision if a previously accepted rule serves those decisions.
+
+The evaluation uses GEN-Bench, MK-Bench, and JMS-Bench simulations, including one machine-failure stress scenario. Models use API access or a separate vLLM compute node with an H100 80 GB GPU. Table 3 reports reactive decision means of 0.050–0.092 milliseconds and deliberative update means of 77.05–114.08 seconds for selected DeepSeek-V3.2 and GPT-5 Nano conditions. These are different workloads and timescales; the fast number is not end-to-end model adaptation latency. The authors state that the benchmarking protocol serializes execution for reproducibility while the proposed/deployed architecture has asynchronous decoupling. Thus the paper does not directly measure all real-world concurrency, interference, or physical plant effects.
+
+In its machine-failure simulation, the paper describes a newly synthesized rule and a final makespan of 29.6 in one selected scenario. It does not publish a time-ordered sequence of two accepted active code versions, process or program-image identities across those promotions, and independently issued remote function checks after each. The general table reports aggregate scheduling quality and rank, not an admission timeline. The authors themselves identify sandbox representativeness and delayed response to novel disturbances as deployment limits.
+
+## Drexel implication
+
+Separating deliberation from a resident fast policy can relieve a latency requirement for a **bounded, validated policy class**. It does not establish that an endpoint can host the model, that a generated rule is an unrestricted executable payload revision, that a replacement is active in one identified process through two revisions, or that retained remote access and defender visibility meet any target. If a future benign Drexel analogue uses asynchronous authoring, it should report the model's actual placement and cost, proposal-to-admission delay, accepted-version lineage, and independent after-each results as separate measures. This IJCAI scheduling study is a component comparator outside the fixed 31-case ledger.

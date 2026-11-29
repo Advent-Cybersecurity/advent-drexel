@@ -5243,5 +5243,13 @@
     "published": "2026-03-16",
     "url": "https://arxiv.org/html/2603.14855v1",
     "note": "API-model-assisted repair of decompiled C functions assessed through isolated in-situ substitution on selected Linux Coreutils/Binutils official tests. File-level behavioral-equivalence metric aggregates constituent isolated function checks; it is not a published simultaneous or serial live-update trace. No local target model, two accepted versions with after-each remote tasks, or defender outcome. See docs/pseudocode-repair-in-situ-oracle-boundary-2026-11-28.md."
+  },
+  {
+    "id": "CAO-RACE-SCHED-IJCAI-2026",
+    "publisher": "International Joint Conference on Artificial Intelligence, original proceedings",
+    "title": "Harmonizing Real-Time Constraints and Long-Horizon Reasoning: An Asynchronous Agentic Framework for Dynamic Scheduling",
+    "published": "2026",
+    "url": "https://ijcai.org/proceedings/2026/0684.pdf",
+    "note": "Bounded scheduling simulation separates submillisecond symbolic-rule decisions from 77–114-second model rule updates on selected conditions, with separate H100 model serving/API access. Benchmarking execution is serialized for reproducibility; no public two-accepted-version process/remote-task chain or physical-plant/defender result. See docs/asynchronous-policy-evolution-boundary-2026-11-28.md."
   }
 ]
