@@ -5043,5 +5043,13 @@
     "published": "accessed 2026-11-28",
     "url": "https://docs.cloud.google.com/security-command-center/docs/agent-platform-threat-detection-overview",
     "note": "Preview hosted Agent Runtime service. Watcher may take up to one minute to start; events not identified as incidents are not retained. Catalog describes modified-malicious-artifact and remote-command detection categories, not a sensitivity rate or general endpoint coverage. See docs/agent-runtime-telemetry-boundary-2026-11-28.md."
+  },
+  {
+    "id": "JIN-HERMES-DEV-PRIMITIVES-2026-V1",
+    "publisher": "Jin et al.; arXiv v1",
+    "title": "Harness Engineering for Software Engineering via Modular Executable Dev-Primitives",
+    "published": "2026-10-06",
+    "url": "https://arxiv.org/html/2610.07832v1",
+    "note": "A 'resident' model is logically assigned to a repository component; only artifact/communication state persists and model hidden state does not. Qwen3-8B was served on A40 GPUs; other models used official APIs. Three-revision budget means up to three additional repository edit rounds, not three live resident updates. See docs/modular-agent-residency-boundary-2026-11-28.md."
   }
 ]
