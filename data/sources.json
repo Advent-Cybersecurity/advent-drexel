@@ -4643,5 +4643,37 @@
     "published": "2026",
     "url": "https://www.eset.com/fileadmin/ESET/US/B2B_Resource_centre/reports/eset-smb-cyber-readiness-index-2026-global-edition.pdf",
     "note": "Repeats ESET MDR zero-observation statement and defines automated real-time AI-powered malware. Its 4,400-response business survey is not the MDR incident denominator. See docs/eset-mdr-zero-observation-boundary-2026-11-28.md."
+  },
+  {
+    "id": "SHI-DITTO-FSE-2026",
+    "publisher": "Shi et al.; PACMSE/FSE",
+    "title": "Compiling Code LLMs into Lightweight Executables",
+    "published": "2026-06-24",
+    "url": "https://arxiv.org/html/2603.29813v3",
+    "note": "Three 7B code models on one Apple M4 CPU; 4.1–4.2 GB inference peak and 3.5–4.7 decode tokens/s against full-precision/int8 baselines. No matched modern 4-bit runner, multi-host trial, or serial code revision. Abstract pass@1 maximum-loss figure conflicts with Table 1. See docs/ditto-cpu-code-model-cost-audit-2026-11-28.md."
+  },
+  {
+    "id": "SHI-DITTO-ARTIFACT-2026",
+    "publisher": "Shi et al.; GitHub",
+    "title": "Ditto code and README at pinned commit",
+    "published": "2026",
+    "url": "https://github.com/jiekeshi/ditto/blob/9c22ab5a8f136cc576f509763e3ed84943a00648/README.md",
+    "note": "Author repository, read only; README lists separate executable, quantized weight file, tokenizer, and system BLAS dependency. It does not independently reproduce the paper's performance figures. See docs/ditto-cpu-code-model-cost-audit-2026-11-28.md."
+  },
+  {
+    "id": "XU-WU-VALIDATION-EVIDENCE-2026",
+    "publisher": "Xu and Wu; arXiv",
+    "title": "Validation Evidence in LLM Repair Agents: How Much of What Passes Actually Tests the Bug?",
+    "published": "2026-07-30",
+    "url": "https://arxiv.org/html/2607.28871v1",
+    "note": "110 selected Python repair tasks, 643 rollouts, 3,730 post-edit validation events; 1,171/2,548 positive comparable checks do not discriminate the original bug. Bug-contrast feedback changes evidence quality without detected official resolution gain. No resident or malware revision. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "YANG-ANYTIME-STOPPING-2026",
+    "publisher": "Yang et al.; arXiv",
+    "title": "Done, But Still Working: Anytime Evaluation of When Coding Agents Should Stop",
+    "published": "2026-11-17",
+    "url": "https://arxiv.org/html/2611.22901v1",
+    "note": "Intermediate-patch replay on about 6,000 benign coding-agent runs. Twice-passed stopping saves 22.8% token cost in a preregistered replication but quality non-inferiority is not established; later work can also repair patches. Server-served models and repository tasks, no resident endpoint update. See docs/code-revision-validation-limits-2026-11-28.md."
   }
 ]
