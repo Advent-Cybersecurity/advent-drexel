@@ -90,6 +90,8 @@ Time zone: America/New_York. This log records the source-only review requested f
 
 | 21:20–21:21 | Read [Zheng et al.'s primary eBPF verifier paper](https://arxiv.org/html/2607.02748v1) and its [workshop abstract](https://ebpf.github.io/2026/papers), checking selected rejection reports, the separate 75-task repair benchmark, stage-specific outcomes, and model/feedback comparisons. | 235 of 936 candidate reports reproduced as verifier rejections on one stack; 44/235 required non-source remedies. The localized diagnostic improved one-shot 27B results from 22/75 to 38/75, but a hosted model's one-retry comparison reversed direction. No live serial code update or endpoint model budget. See [verifier-feedback audit](ebpf-verifier-feedback-boundary-2026-11-28.md). |
 
+| 21:22–21:24 | Read [Nakata and Matsubara's Wasm checkpoint paper](https://arxiv.org/html/2611.27225v1), its architecture, host/workload, state-size table, direct-runtime baseline, and stated OS-resource limit. | A state-portable self-hosted runtime showed 13.64–426.95× direct Wasmtime time and about 77 versus 33 MB peak memory on selected SQLite workloads; managed-state checkpoint was 1,076 KB across four compared runtimes. Current C/R excludes OS-dependent sockets/files, and migration enters another process. It is neither AI code revision nor remote-function continuity. Added a [portability boundary](local-learning-and-portability-boundaries-2026-11-28.md#portable-bytecode-does-not-make-live-state-portable-for-free). |
+
 ## Source-selection guardrails
 
 - Do not treat search snippets, syndicated summaries, or a title such as “agentic RAT” as a function trace. Use original methods and per-version evidence where available.

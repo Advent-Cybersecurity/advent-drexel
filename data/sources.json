@@ -4901,6 +4901,14 @@
     "note": "235 of 936 candidate reports reproduced as rejections on one Linux/Clang stack; 191 source bugs and 44 non-source causes. Separate 75-task repair benchmark: 27B one-shot 22 raw-log versus 38 enriched-diagnostic successes; 3B 0 versus 8. No resident AI update or endpoint fit. See docs/ebpf-verifier-feedback-boundary-2026-11-28.md."
   },
   {
+    "id": "NAKATA-WASM-RUNTIME-NEUTRAL-CHECKPOINT-2026-V1",
+    "publisher": "Nakata and Matsubara; arXiv v1 / ACM Mid4CC 2025",
+    "title": "Self-Hosted WebAssembly Runtime for Runtime-Neutral Checkpoint/Restore in Edge-Cloud Continuum",
+    "published": "2026-11-20 arXiv posting; accepted ACM Mid4CC 2025",
+    "url": "https://arxiv.org/html/2611.27225v1",
+    "note": "State portability versus runtime cost: selected SQLite workloads 13.64–426.95× direct Wasmtime time and 77 versus 33 MB peak memory; checkpoint excludes OS-dependent sockets/files through WASI. No AI code revision or same-process remote continuity. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
+  },
+  {
     "id": "SANTOS-GENERATED-SERVICE-AGING-2026-V2",
     "publisher": "Santos, Vitagliano, Natella, and Andrade; arXiv v2",
     "title": "Software Aging in LLM-Generated Applications: Runtime Evidence, Static Analysis, and Human-Written Comparisons",
