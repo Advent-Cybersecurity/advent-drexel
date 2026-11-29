@@ -4523,5 +4523,13 @@
     "published": "2025-01-28",
     "url": "https://go.recordedfuture.com/hubfs/reports/cta-2025-0128.pdf",
     "note": "Later annual report describes in-memory STEELHOOK code updates but supplies no version/process/task method; original 2024 report is narrower. See docs/steelhook-source-chronology-2026-11-28.md."
+  },
+  {
+    "id": "RAJENDRAN-GX10-CODING-2026",
+    "publisher": "Adithya Rajendran; pinned first-party study repository",
+    "title": "Local coding agents on a DGX Spark-class box: study report",
+    "published": "2026-10-25 snapshot",
+    "url": "https://raw.githubusercontent.com/Adithya-Rajendran/dgx-spark-benchmarks/f69a046e4b43c5f477f42e59debdbe3aca20edd7/report/REPORT.md",
+    "note": "One 128-GB GB10 host, 18 fresh PR and 11 SWE-bench Pro tasks, mostly one attempt; task success, time, and GPU-only energy are configuration-specific and not live revision. See docs/local-agent-concurrency-boundary-2026-11-28.md."
   }
 ]
