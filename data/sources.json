@@ -5067,5 +5067,21 @@
     "published": "2026-11-17",
     "url": "https://arxiv.org/html/2610.02001v2",
     "note": "288 one-run cells on 18 author tasks, four models and four harnesses; 0.886 is partial artifact score, not full success rate. Separate 162-cell completion-control ablation reports +0.152 score effect on later build and different machine. Local 32GB shared-memory matrix; no live resident code revision or remote access. See docs/local-harness-completion-boundary-2026-11-28.md."
+  },
+  {
+    "id": "MANAGEMENT-SOLUTIONS-TRENDS-AI-2026-SOURCE-DRIFT",
+    "publisher": "Management Solutions",
+    "title": "Trends in Artificial Intelligence",
+    "published": "2026",
+    "url": "https://www.managementsolutions.com/sites/default/files/minisite/static/6f61f742-1d11-4f14-8057-c7d608fadd1a/explosion-ia/pdf/trends-in-ai.pdf",
+    "note": "Secondary prevalence claim that 76% of 2025 malware had AI-powered polymorphic characteristics cites WatchGuard 2025, whose original figure instead describes zero-day malware's share of Q2 detections. The cited source also does not support a 15-second variant interval or resident embedded model. Excluded from Drexel prevalence inference; see docs/ai-polymorphism-prevalence-source-drift-2026-11-28.md."
+  },
+  {
+    "id": "WATCHGUARD-Q2-2025-EVASIVE-MALWARE-SUMMARY",
+    "publisher": "WatchGuard Threat Lab",
+    "title": "Evasive Malware Surges 40% in WatchGuard's Latest Internet Security Report",
+    "published": "2025-10-21",
+    "url": "https://www.watchguard.com/es/wgrd-news/blog/evasive-malware-surges-40-watchguards-latest-internet-security-report",
+    "note": "Q2 2025 summary reports zero-day malware as over 76% of detections and a separate 26% increase in polymorphic and packed malware; neither figure measures AI-powered polymorphic prevalence or resident model-caused serial revisions. See docs/ai-polymorphism-prevalence-source-drift-2026-11-28.md."
   }
 ]
