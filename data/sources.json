@@ -5187,5 +5187,13 @@
     "published": "2019-04-13",
     "url": "https://www.cs.umd.edu/~mwh/papers/mvedsua.pdf",
     "note": "Forked follower receives an update while old leader serves clients; promotion and rollback can preserve service, but the active serving process changes and dual-version comparison has throughput overhead. No model-authored serial revision or defender result. See docs/multiversion-rollback-process-boundary-2026-11-28.md."
+  },
+  {
+    "id": "CHEN-POLUS-2007",
+    "publisher": "Haibo Chen, Jie Yu, Rong Chen, Binyu Zang, and Pen-Chung Yew, ICSE 2007",
+    "title": "POLUS: A POwerful Live Updating System",
+    "published": "2007",
+    "url": "https://ipads.sjtu.edu.cn/_media/publications/chen-polus.pdf",
+    "note": "Prepared live updater changes code/data in a running server process and retains old versions for rollback; selected vsftpd, sshd, and Apache releases and timing tests do not establish a model-authored two-revision remote task chain. Later TSE 2011 article is an expansion of the same lineage. See docs/polus-inprocess-rollback-boundary-2026-11-28.md."
   }
 ]
