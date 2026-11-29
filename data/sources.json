@@ -4675,5 +4675,37 @@
     "published": "2026-11-17",
     "url": "https://arxiv.org/html/2611.22901v1",
     "note": "Intermediate-patch replay on about 6,000 benign coding-agent runs. Twice-passed stopping saves 22.8% token cost in a preregistered replication but quality non-inferiority is not established; later work can also repair patches. Server-served models and repository tasks, no resident endpoint update. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-FOUNDRY-LOCAL-CODING-2026",
+    "publisher": "Microsoft Foundry",
+    "title": "Bring Agentic Coding On-Device with Foundry Local",
+    "published": "2026-11-05",
+    "url": "https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/",
+    "note": "Qwen3.8-27B 4-bit model about 18 GB; stated 24-GB GPU/64K-context floor, comparative generation-speed plots on RTX 5090 32 GB and DGX Spark 128 GB. Model-card benchmark table is not deployment task completion. See docs/local-coding-agent-placement-audit-2026-11-28.md."
+  },
+  {
+    "id": "WENG-LOCAL-LAPTOP-AGENT-2026",
+    "publisher": "Wuyi Weng; Microsoft Community Hub",
+    "title": "Qwen3.8-27B on a Lenovo laptop: run it on RTX Spark, watch it in Azure Monitor",
+    "published": "2026-10-26",
+    "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/qwen3-8-27b-on-a-lenovo-laptop-run-it-on-rtx-spark-watch-it-in-azure-monitor/4567828",
+    "note": "Pre-release 64-GB unified-memory laptop; three-hour OpenCode review traffic at about 27 decode tokens/s per request and 41 W average GPU power, without independent task-correctness or resident-update oracle. See docs/local-coding-agent-placement-audit-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-MAI-CODE-LOCAL-2026",
+    "publisher": "Microsoft Foundry on Windows",
+    "title": "Advancing the Quality-Efficiency Frontier for Coding AI on Windows PCs",
+    "published": "2026-11-04",
+    "url": "https://devblogs.microsoft.com/foundry-on-windows/coding-ai-on-windows-pcs-quality-efficiency/",
+    "note": "MAI-Code-1.1-Flash released 53.0-GiB quantized weights on 128-GB RTX Spark PC with 64-GB GPU allocation; at 120K input/8192 output, 382.41-second median single-request latency and 63.50-GB peak GPU memory. No complete agent task or resident revision. See docs/local-coding-agent-placement-audit-2026-11-28.md."
+  },
+  {
+    "id": "LI-LIMBO-EXACTLY-ONCE-2026",
+    "publisher": "Jiapeng Li; arXiv/Microsoft Research",
+    "title": "Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents",
+    "published": "2026-09-24",
+    "url": "https://arxiv.org/html/2609.29095v1",
+    "note": "25,930 simulated benign tool-agent episodes with independent effect ledger; lost acknowledgement, late commit, and redelivery yield different duplicate rates, and agents often report success despite duplicates. Methodological warning for assigning post-revision remote effects to active versions, not malware evidence. See docs/code-revision-validation-limits-2026-11-28.md."
   }
 ]
