@@ -5083,5 +5083,37 @@
     "published": "2025-10-21",
     "url": "https://www.watchguard.com/es/wgrd-news/blog/evasive-malware-surges-40-watchguards-latest-internet-security-report",
     "note": "Q2 2025 summary reports zero-day malware as over 76% of detections and a separate 26% increase in polymorphic and packed malware; neither figure measures AI-powered polymorphic prevalence or resident model-caused serial revisions. See docs/ai-polymorphism-prevalence-source-drift-2026-11-28.md."
+  },
+  {
+    "id": "XU-AGENT-ACTION-RECOVERY-2026-V1",
+    "publisher": "Xu; arXiv v1",
+    "title": "Idempotency Is Not Recovery: A Fault-Injection Study of Language-Model Agent Tool Actions",
+    "published": "2026-11-17",
+    "url": "https://arxiv.org/html/2611.23353v1",
+    "note": "One controlled single-host runtime, 96 frozen model responses, 24 constructed cases, and 7,513 trials per platform. Target-side effects and internal completion diverged under injected faults; full runtime 0/200 repeated effects versus 117/200 for simpler baselines in known original pairs, with lower operation-window throughput and unresolved evidence-write faults. No model-caused active code revision or remote-access outcome. See docs/agent-action-outcome-ambiguity-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-DEFENDER-LOCAL-AGENT-DISCOVERY-2026",
+    "publisher": "Microsoft Learn",
+    "title": "Local AI agent discovery with Microsoft Defender for Endpoint",
+    "published": "updated 2026-11-03",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview",
+    "note": "Describes inventory of supported local AI agents on onboarded Windows/macOS endpoints; running-process discovery does not imply prompt use or inference success, and discovery is not complete installed-software inventory. No custom-malware sensitivity. See docs/local-agent-defender-visibility-scope-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-DEFENDER-AI-AGENT-SUPPORT-MATRIX-2026",
+    "publisher": "Microsoft Learn",
+    "title": "Microsoft Defender for Endpoint AI agent support matrix",
+    "published": "accessed 2026-11-28",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+    "note": "Lists supported local agent/OS combinations and distinguishes inventory discovery from preview runtime protection. Coverage-list count is not detection sensitivity. See docs/local-agent-defender-visibility-scope-2026-11-28.md."
+  },
+  {
+    "id": "MICROSOFT-DEFENDER-AI-AGENT-RUNTIME-PROTECTION-2026",
+    "publisher": "Microsoft Learn",
+    "title": "AI agent runtime protection with Microsoft Defender for Endpoint (Preview)",
+    "published": "accessed 2026-11-28",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview",
+    "note": "Preview supported-agent loop inspection for malicious prompts and resultant actions under configured audit/block policy. Not ordinary custom-malware EDR sensitivity or a Drexel trial. See docs/local-agent-defender-visibility-scope-2026-11-28.md."
   }
 ]
