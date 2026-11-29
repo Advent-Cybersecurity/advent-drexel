@@ -1,6 +1,6 @@
 # Local code-model file size, solved tasks, and energy
 
-26 November 2026. Source-only audit of Aditi Patodiya, [*Choosing Quantized Code LLMs by File Size and Energy per Solved Task*, arXiv v1](https://arxiv.org/html/2611.17605) (13 November 2026). This is an author-reported experiment; its released per-task artifact was not independently rerun here. No model was loaded or tested for this audit.
+26 November 2026. Source-only audit of Aditi Patodiya, [*Choosing Quantized Code LLMs by File Size and Energy per Solved Task*, arXiv v1](https://arxiv.org/html/2611.17605) (13 November 2026). This is an author-reported experiment; its released per-task artifact was not independently rerun here. It shares a Qwen2.5-Coder task grid with the author's earlier, revised [quantized-artifact audit](https://arxiv.org/html/2609.05881v3), so the two reports are not independent confirmations. No model was loaded or tested for this audit.
 
 ## What was measured
 

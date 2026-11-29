@@ -4531,5 +4531,29 @@
     "published": "2026-10-25 snapshot",
     "url": "https://raw.githubusercontent.com/Adithya-Rajendran/dgx-spark-benchmarks/f69a046e4b43c5f477f42e59debdbe3aca20edd7/report/REPORT.md",
     "note": "One 128-GB GB10 host, 18 fresh PR and 11 SWE-bench Pro tasks, mostly one attempt; task success, time, and GPU-only energy are configuration-specific and not live revision. See docs/local-agent-concurrency-boundary-2026-11-28.md."
+  },
+  {
+    "id": "LOCAL-EMBEDDED-CODE-ENERGY-JSPS-2026",
+    "publisher": "Journal of Signal Processing Systems; Springer Nature",
+    "title": "Software Generation for Embedded Systems with Low-Cost LLMs: An Energy Evaluation Discussion",
+    "published": "2026",
+    "url": "https://link.springer.com/article/10.1007/s11265-026-02000-0",
+    "note": "Selected 8B local coding pipeline on four desktop GPUs and two software challenges; energy from GPU sensor telemetry, not whole host, with no live resident revision. See docs/state-migration-and-embedded-agent-boundaries-2026-11-28.md."
+  },
+  {
+    "id": "HPE-GENAI-MALWARE-DETECTION-2026",
+    "publisher": "Omar Alrawi; HPE Threat Labs Community",
+    "title": "Impact of GenAI on Malware Behavior and Detection",
+    "published": "2026",
+    "url": "https://community.hpe.com/t5/hpe-threat-labs/impact-of-genai-on-malware-behavior-and-detection/ba-p/7274260",
+    "note": "33 purposively selected historical/current hashes; preexisting VirusTotal file verdict and sandbox technique records, no new sample execution. APT36 AI authorship unverified; file type and era confound comparisons; static ratios are not endpoint protection. See docs/hpe-2026-detection-cohort-and-model-location-audit.md."
+  },
+  {
+    "id": "ESET-THREAT-REPORT-H2-2025-PROMPTLOCK",
+    "publisher": "ESET Research",
+    "title": "ESET Threat Report H2 2025",
+    "published": "2025-12",
+    "url": "https://web-assets.eset.com/fileadmin/ESET/DACH/Press_Releases/Pressemitteilungen/2025/12/H2-2025_Threat-Report.pdf",
+    "note": "Pages 6–7 describe PromptLock's static Go main module, server-running model, generated Lua task scripts, and failure-triggered log feedback; not two independently successful accepted resident-code revisions. See docs/hpe-2026-detection-cohort-and-model-location-audit.md."
   }
 ]
