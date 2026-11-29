@@ -4595,5 +4595,53 @@
     "published": "2026-02-13",
     "url": "https://trepo.tuni.fi/bitstream/handle/10024/235025/Assessing_small_language_models_for_code_generation.pdf?isAllowed=y&sequence=-1",
     "note": "Twenty open-source models, five code-related benchmarks, BF16 on two 24-GB GPUs. Table 10 contradicts nearby prose for Qwen 3B memory and 1.5B/3B times; static pass@1 cannot imply endpoint fit or serial live-edit success. See docs/small-code-model-journal-table-audit-2026-11-28.md."
+  },
+  {
+    "id": "HASAN-SMALL-CODE-MODELS-RESULTS-2025",
+    "publisher": "Hasan et al.; GPT Laboratory",
+    "title": "Assessing Small Language Models for Code Generation — author result artifacts",
+    "published": "2025",
+    "url": "https://github.com/GPT-Laboratory/Assessing-Small-Language-Models-SLMs-for-Code-Generation/tree/570df6797723a5a33edb7e20c57ccf66e04487ca/results",
+    "note": "Pinned author-generated JSON result files, read only. Qwen 3B and 1.5B per-benchmark resource figures support discrepancy with the published Figure 3 prose; not independent replication. See docs/small-code-model-journal-table-audit-2026-11-28.md."
+  },
+  {
+    "id": "ROMMEL-WFPATCH-OSDI-2020",
+    "publisher": "Rommel et al.; USENIX OSDI",
+    "title": "From Global to Local Quiescence: Wait-Free Code Patching of Multi-Threaded Processes",
+    "published": "2020-11",
+    "url": "https://www.usenix.org/system/files/osdi20-rommel.pdf",
+    "note": "Prepared same-process address-space generations; sequential real patches in OpenLDAP, Apache, Samba. 33 reported live patches versus Table 1 cells summing to 35; latency experiment skipped text modification. No model or version-bound remote-access checks. See docs/wfpatch-serial-service-and-measurement-audit-2026-11-28.md."
+  },
+  {
+    "id": "WANG-DEPLOYBENCH-2026",
+    "publisher": "Wang et al.; arXiv",
+    "title": "DeployBench: Benchmarking LLM Agents for Research Artifact Deployment",
+    "published": "2026-08-30",
+    "url": "https://arxiv.org/html/2606.05238",
+    "note": "Version 2: 51 selected research artifacts on fresh Linux VMs with independent task-specific verifier; five hosted frontier models pass 7.8–51.0% and 60 failed agent self-stops self-report success. No local model, live resident revision, or endpoint result. See docs/deploybench-environment-and-completion-audit-2026-11-28.md."
+  },
+  {
+    "id": "ESET-MDR-Q1-2026",
+    "publisher": "ESET",
+    "title": "ESET MDR Threat Report Q1 2026",
+    "published": "2026-05",
+    "url": "https://www.eset.com/us/business/resource-center/reports/eset-mdr-threat-report-q1-2026/",
+    "note": "Quarterly summary reports no observed MDR incidents with significant generative-AI role; no incident denominator or classification protocol supplied. Same-publisher Q2 statement is not an independent sensor replication. See docs/eset-mdr-zero-observation-boundary-2026-11-28.md."
+  },
+  {
+    "id": "ESET-MDR-Q2-2026",
+    "publisher": "ESET",
+    "title": "ESET MDR Threat Report Q2 2026",
+    "published": "2026-09",
+    "url": "https://www.eset.com/us/business/resource-center/reports/eset-mdr-threat-report-q2-2026/",
+    "note": "Quarterly summary repeats no observed MDR incidents with significant generative-AI role; no MDR incident denominator or classification protocol. This does not measure undetected activity. See docs/eset-mdr-zero-observation-boundary-2026-11-28.md."
+  },
+  {
+    "id": "ESET-SMB-READINESS-2026",
+    "publisher": "ESET",
+    "title": "SMB Cyber Readiness Index 2026, global edition",
+    "published": "2026",
+    "url": "https://www.eset.com/fileadmin/ESET/US/B2B_Resource_centre/reports/eset-smb-cyber-readiness-index-2026-global-edition.pdf",
+    "note": "Repeats ESET MDR zero-observation statement and defines automated real-time AI-powered malware. Its 4,400-response business survey is not the MDR incident denominator. See docs/eset-mdr-zero-observation-boundary-2026-11-28.md."
   }
 ]
