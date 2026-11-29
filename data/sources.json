@@ -4851,5 +4851,21 @@
     "published": "2026-11-03",
     "url": "https://link.springer.com/article/10.1186/s42400-026-00690-4",
     "note": "Research detector limited to cross-process executable-memory acquisition. Windows 10 VM, 180-second window, 33 constructed variants and 1,143 selected malware/1,091 benign final comparison. Reported 99.79% precision/81.54% recall includes 150 intercepted-but-unconfirmed within window and 61 without targeted acquisition. Not a same-process AI revision or Drexel detection rate; see docs/dynamic-detection-source-screen-2026-11-28.md."
+  },
+  {
+    "id": "ZAINAB-STATIC-PE-ROBUSTNESS-2026",
+    "publisher": "Zainab et al.; arXiv preprint v1",
+    "title": "Breaking Windows Malware Detection: A Comprehensive Evaluation of Problem-Space Adversarial Robustness",
+    "published": "2026-09-28",
+    "url": "https://arxiv.org/html/2609.34456",
+    "note": "Nine existing variant methods and eight PE file classifiers. Unified set selects 1,000 initially detected malware files; sandbox non-crash is executability, explicitly not full malicious-function preservation. LLMs were editorial/development support, not the studied adaptation mechanism. No resident two-revision or remote-task test; see docs/static-evasion-executability-boundary-2026-11-28.md."
+  },
+  {
+    "id": "SANTOS-GENERATED-SERVICE-AGING-2026-V2",
+    "publisher": "Santos, Vitagliano, Natella, and Andrade; arXiv v2",
+    "title": "Software Aging in LLM-Generated Applications: Runtime Evidence, Static Analysis, and Human-Written Comparisons",
+    "published": "2026-09-01",
+    "url": "https://arxiv.org/html/2608.26391",
+    "note": "Four benign backend scenarios across three confounded language/framework/generator environments; accepted applications ran 48 hours. Eleven of twelve had significant whole-server memory increases, not identified process leaks. No serial active-code revisions or Drexel outcome; see docs/generated-service-aging-2026-11-28.md."
   }
 ]

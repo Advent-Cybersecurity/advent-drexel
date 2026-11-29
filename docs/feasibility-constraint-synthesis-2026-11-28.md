@@ -45,6 +45,10 @@ The [dynamic-detection source screen](dynamic-detection-source-screen-2026-11-28
 
 The [WOOT telemetry-pipeline audit](telemetry-pipeline-observation-boundary-2026-11-28.md) adds a different observation failure: events can be collected but lost in downstream reporting or display. Its 18 evaluated platform rows include eight confirmed visibility-loss rows, four blocked/fully-logged rows, and six benign/undetected rows for which the internal cause could not be determined; the paper's abstract groups the affected products differently. Those selected outcomes do not describe AI-authored revisions. In a future study, a missing analyst report should be labeled by collection and pipeline evidence rather than equated with absent detection or universal invisibility.
 
+The [static-evasion executability audit](static-evasion-executability-boundary-2026-11-28.md) adds an earlier function boundary: one recent eight-classifier PE study called variants executable if they ran without crashing in a sandbox, while expressly disclaiming complete behavior preservation. That source can inform conditional file-classifier robustness; it supplies neither after-revision remote function nor resident update evidence. File-level evasion, successful code activation, and retained task capability must stay distinct.
+
+The [generated-service aging audit](generated-service-aging-2026-11-28.md) adds a later durability boundary. Twelve functionally selected benign services ran for 48 hours; system-level memory rose significantly in eleven, but the authors could not attribute that trend to each generated process and did not revise code during the runs. A Drexel analogue must define both immediate after-each success and a sustained observation window with instance-specific resource and task records. It cannot borrow an aging probability from this study.
+
 ## Claim-preserving research choices
 
 The following choices make the **research question** tractable without claiming a general operational solution:
