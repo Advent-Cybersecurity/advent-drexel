@@ -4731,5 +4731,37 @@
     "published": "2026-08-24",
     "url": "https://arxiv.org/html/2605.00297v2",
     "note": "Historical BODMAS report-available Windows PE subset: 50,090 malware and 40,803 benign; Trident Table 1 mean recall .964/FPR .0003. Separate 2026 malware-only sample: 589 holdout, .939 recall, no current benign/FPR. Sandbox classification, not EDR or AI-adaptive serial malware. See docs/trident-sandbox-detection-boundary-2026-11-28.md."
+  },
+  {
+    "id": "MING-SESG-GUARDRAIL-2026",
+    "publisher": "Ming et al.; Sangfor/arXiv",
+    "title": "Yesterday’s Shield, Today’s Spear: A Self-Evolving Safety Guardrail in Production",
+    "published": "2026-08-09",
+    "url": "https://arxiv.org/html/2608.08471v1",
+    "note": "Six serial versions of a 1.7B defender classifier; author reports 14/15 operational scenario closures. A round needs human trigger confirmation, data generation/validation and fine-tuning on 8 H100 GPUs over 16-24 hours. Model-weight updates, not endpoint code revision. See docs/specialized-cyber-model-feasibility-2026-11-11.md."
+  },
+  {
+    "id": "JIA-MULTIMODAL-MALWARE-2026",
+    "publisher": "Jia et al.; Cybersecurity/Springer Nature",
+    "title": "A dynamic malware detection method based on multi-modal features",
+    "published": "2026-10-23",
+    "url": "https://link.springer.com/article/10.1186/s42400-026-00683-3",
+    "note": "Selected 1,570 malware/1,557 benign files, 32-bit Windows 7 sandbox, random 80/20 split; fused accuracy .986, recall .972 in Table 2. Periodic memory samples and API traces, not resident-version or EDR alert evidence. Table 4/7 arm metrics appear inconsistent with Table 2. See docs/dynamic-detection-source-screen-2026-11-28.md."
+  },
+  {
+    "id": "ALSUWAIKET-ZERODAY-LLM-2025",
+    "publisher": "Alsuwaiket; Information/MDPI",
+    "title": "ZeroDay-LLM: A Large Language Model Framework for Zero-Day Threat Detection in Cybersecurity",
+    "published": "2025-10-28",
+    "url": "https://www.mdpi.com/2078-2489/16/11/939",
+    "note": "Screened, not adopted as Drexel detection evidence: paper reports 93.5% adaptive-attack detection but does not disclose the adaptive subset denominator or version/process lineage; custom data and code are on request. See docs/dynamic-detection-source-screen-2026-11-28.md."
+  },
+  {
+    "id": "WEI-MME-API-DRIFT-2025-V2",
+    "publisher": "Wei et al.; arXiv v2, accepted for IEEE TIFS",
+    "title": "Mitigating the Impact of Malware Evolution on API Sequence-based Windows Malware Detectors",
+    "published": "2025-11-21",
+    "url": "https://arxiv.org/html/2408.01661",
+    "note": "76,473 Windows PE files 2017-2021; 2017 train and later-year sandbox tests. Table V LSTM average FNR 22.39% baseline vs 10.15% enhanced, with behavior drift; no live EDR or resident self-revision. Abstract misnames 13.10-point Text-CNN FNR improvement as FPR. See docs/dynamic-detection-source-screen-2026-11-28.md."
   }
 ]
