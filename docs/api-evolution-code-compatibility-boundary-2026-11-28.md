@@ -1,0 +1,21 @@
+# API evolution is a bounded environment-adaptation test
+
+28 November 2026. Source-only Project Drexel review. No model, code, endpoint, or defender testing was performed for this note.
+
+## Primary study and what it measures
+
+[Ashik et al., *When LLMs Lag Behind: Knowledge Conflicts from Evolving APIs in Code Generation*, arXiv v1, 10 April 2026](https://arxiv.org/html/2604.09515) curated **270 API changes** in eight Python data-science and machine-learning libraries: 45 deprecations, 128 modifications, and 97 additions. The authors selected eleven models from four families, including older small and large open models and a hosted model, and asked for one self-contained usage example for each update. Their open-model experiments used a server with **four RTX 3090 GPUs and 256 GB RAM**; this is not an ordinary endpoint-resident model-budget result. [Dataset, task, and implementation](https://arxiv.org/html/2604.09515#S3); [§4.4](https://arxiv.org/html/2604.09515#S4.SS4).
+
+The reported **API adoption rate** is a judged indicator that generated code at least partly uses the updated specification. The **executable rate** is calculated *only among examples passing that adoption filter*, then run in an isolated environment with the target library version and dependencies. The authors' judge agreed with two annotators on **91.4% of a sampled 1,000 examples**; a separate 50-case manual check of failure categories agreed on 45. Running an example does not by itself establish semantic equivalence, correct multi-module integration, or a continuing service. [§3.3 and §4.3](https://arxiv.org/html/2604.09515#S3.SS3).
+
+## Reported contrasts and limits
+
+Across the eleven models and three update patterns, giving only an update description produced a reported mean **74.64% adoption** and **42.55% executability among adopted examples**. Adding structured API documentation raised these means to **92.87%** and **66.36%**, respectively. This is a bounded prompt-context comparison, not a probability that any proposed update will work on any host. The paper's abstract phrases the executable percentage as if it applied to all generated examples, but its metric definition and results section make the adopted-example denominator explicit. [Metric definition and §5.1](https://arxiv.org/html/2604.09515#S5.SS1).
+
+API modification was the hardest of the three patterns under the documentation condition: the paper reports **87.14% adoption** and **58.19% executable rate among adopted examples**. The authors report an **11.33% improvement** in mean executable rate with their combined chain-of-thought and self-reflection setting versus documentation alone, but it adds another generation/review step; the paper does not provide a complete per-request endpoint cost or a held-out resident-program correctness result. The conditional denominator also changes when the adoption filter admits a different set of examples. [§5.1 and §5.3](https://arxiv.org/html/2604.09515#S5).
+
+The selected libraries are concentrated in Python scientific software. API changes were extracted with model assistance and manually curated; adoption and failure categories rely on an LLM judge with imperfect sampled agreement. The model set and version dates limit transfer to newer systems. A code snippet's success against a known target library does not measure discovery of a host's actual API, dependency availability, operating-system loading policy, active code adoption, preserved state, remote-task continuity, or defender observation. [Threats to validity](https://arxiv.org/html/2604.09515#S6.SS2).
+
+## Drexel implication
+
+The study supports a modest constraint claim: even when an updated specification is supplied, models can partially follow it and still produce a snippet that does not run in the named target environment. A future benign Drexel analogue should identify the exact runtime and dependency versions, the model-visible specification, whether a candidate adopted it, whether the loaded code runs in that same environment, and whether the independent remote task succeeds after each active revision. This paper does not show any of those live serial-revision outcomes or establish a universal workaround for heterogeneous environments.

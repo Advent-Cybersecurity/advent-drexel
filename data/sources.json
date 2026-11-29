@@ -4909,6 +4909,14 @@
     "note": "State portability versus runtime cost: selected SQLite workloads 13.64–426.95× direct Wasmtime time and 77 versus 33 MB peak memory; checkpoint excludes OS-dependent sockets/files through WASI. No AI code revision or same-process remote continuity. See docs/local-learning-and-portability-boundaries-2026-11-28.md."
   },
   {
+    "id": "ASHIK-EVOLVING-API-CODEGEN-2026-V1",
+    "publisher": "Ashik et al.; arXiv v1",
+    "title": "When LLMs Lag Behind: Knowledge Conflicts from Evolving APIs in Code Generation",
+    "published": "2026-04-10",
+    "url": "https://arxiv.org/html/2604.09515",
+    "note": "270 changes across eight Python scientific libraries and eleven models. Documentation raised reported adoption 74.64 to 92.87% and conditional executable rate among adopted examples 42.55 to 66.36%; examples ran on target library versions, not live service updates. Open models were served on a four-GPU, 256-GB server. See docs/api-evolution-code-compatibility-boundary-2026-11-28.md."
+  },
+  {
     "id": "CHEN-EVOLINK-LONG-HORIZON-UPDATES-2026-V1",
     "publisher": "Chen et al.; arXiv v1",
     "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
