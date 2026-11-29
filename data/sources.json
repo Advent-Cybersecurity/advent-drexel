@@ -4467,5 +4467,37 @@
     "published": "2026-10",
     "url": "https://borowiecki.dev/pdf/2610.06325",
     "note": "One-iPhone sustained benign adapter-training study, with measured battery, memory, thermal and foreground-policy limits; not executable-code revision. See docs/mobile-foreground-and-learning-costs-2026-11-28.md."
+  },
+  {
+    "id": "KASPERSKY-AI-AGENT-PRODUCT-CONTROLS-2026",
+    "publisher": "Kaspersky Securelist",
+    "title": "Deploying AI agents securely: how Kaspersky products mitigate AI threats",
+    "published": "2026-10-26",
+    "url": "https://securelist.com/tr/how-to-secure-ai-agents/121444/",
+    "note": "Vendor describes local-model artifact tagging without alerting and separate alert rules for selected agent behavior; a product capability statement, not a measured Drexel detection rate. See docs/log-schema-versus-defender-outcome-2026-11-28.md."
+  },
+  {
+    "id": "JIN-OS-BENCH-2026",
+    "publisher": "Jin et al.; Microsoft and Georgia Tech",
+    "title": "OS-Bench: Evaluating SWE Agents on Cross-OS Code Migration",
+    "published": "2026-10-14",
+    "url": "https://arxiv.org/html/2610.19368v1",
+    "note": "140 selected repository migration tasks across Windows/Linux. Best both-platform scores 24/91 and 10/49 with different hosted model/harness configurations; target-only success can lack source-platform preservation. Not resident revision. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "SILVA-PYTHON-CROSS-OS-2026",
+    "publisher": "Silva et al.; MSR 2026 author PDF",
+    "title": "An Empirical Analysis of Cross-OS Portability Issues in Python Projects",
+    "published": "2026-04",
+    "url": "https://damorim.github.io/publications/Silva_ETAL_MSR26.pdf",
+    "note": "56/500 selected Python projects had triaged OS-dependent test differences; separate issue-mining arm and 30-snippet API-model repairs use different denominators. Not an endpoint-resident serial-revision study. See docs/code-revision-validation-limits-2026-11-28.md."
+  },
+  {
+    "id": "LIANG-SECTDD-2026",
+    "publisher": "Liang et al.; arXiv preprint",
+    "title": "Security Tests as Executable Specifications for LLM Code Generation: Benefits, Trade-offs, and Coverage Limits",
+    "published": "2026-08-10",
+    "url": "https://arxiv.org/html/2608.09740v1",
+    "note": "31 Python tasks and 2,705 repeated trajectories; byte-identical initial candidates distinguish feedback repair, joint success, and collateral functional regression. Visible pass can fail hidden checks. No same-process activation. See docs/code-revision-validation-limits-2026-11-28.md."
   }
 ]
