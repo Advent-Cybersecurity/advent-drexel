@@ -5819,5 +5819,21 @@
     "published": "2026-11-26",
     "url": "https://www.cloudsek.com/pt-br/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
     "note": "Recovered seller workspace distinguishes coding-assistant development use, a panel AI-analysis option, and unverified AI marketing from dated Android RAT builds. No model-caused two-version active payload chain or defender outcome. See docs/godfather-tech-ai-role-and-build-lineage-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LANGCHAIN-UNTRUSTED-AGENT-CODE-2026",
+    "publisher": "LangChain, first-party engineering account",
+    "title": "Running Untrusted Agent Code Without a Sandbox",
+    "published": "2026-06-30",
+    "url": "https://www.langchain.com/blog/running-untrusted-agent-code-without-a-sandbox",
+    "note": "Experimental QuickJS-in-WebAssembly guest for agent-written orchestration scripts; memory snapshot can preserve guest state across host-process eviction. No joined resident payload revision/task chain. See docs/langchain-interpreter-guest-code-and-process-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LANGCHAIN-DEEPAGENTS-INTERPRETERS-2026-12-02",
+    "publisher": "LangChain, current first-party product documentation",
+    "title": "Interpreters",
+    "published": "accessed 2026-12-02",
+    "url": "https://docs.langchain.com/oss/python/deepagents/interpreters",
+    "note": "Documents thread-mode WebAssembly guest state across eval calls, checkpointed snapshots, and narrow default capabilities with opt-in bridges. A LangGraph thread is not an OS process identity; versioned remote-task evidence absent. See docs/langchain-interpreter-guest-code-and-process-boundary-2026-12-02.md."
   }
 ]
