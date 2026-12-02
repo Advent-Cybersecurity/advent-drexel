@@ -5347,5 +5347,13 @@
     "published": "2026-11-06",
     "url": "https://arxiv.org/html/2605.06898v3",
     "note": "Spell evaluates model completions as agent-orchestration programs and allows source-as-context revisions. Coding benchmark grades are task-final, not two same-process remote-access payload revisions with after-each results. Open-weight model endpoints are hosted; frequent malformed executable continuations in selected diagnostics do not estimate endpoint-local feasibility. See docs/spell-self-programmed-execution-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LOCALS-MAC-AGENT-BENCHMARKS-2026",
+    "publisher": "Generated Computers, first-party benchmark documentation, pinned Git revision",
+    "title": "Locals: Benchmarks",
+    "published": "measurements dated October 2026; accessed 2026-12-02",
+    "url": "https://github.com/Generated-Computers/Locals/blob/fb11ab988367820bec76083fe5f8d225231957fa/docs/benchmarks/README.md",
+    "note": "Author reports 18 small agent-tool/task combinations and 43/43 suite checks with a local 4B model on an M2 Pro Mac, plus concurrent throughput and GPU-memory figures. Selected suite, warm cache, Apple GPU, and aggregate throughput do not establish complete endpoint package/memory budget, serial resident code revision, or defender invisibility. See docs/locals-mac-agent-budget-boundary-2026-12-02.md."
   }
 ]
