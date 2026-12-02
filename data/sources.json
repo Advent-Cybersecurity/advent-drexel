@@ -5475,5 +5475,13 @@
     "published": "2026-11-29",
     "url": "https://huggingface.co/blog/Konark-Tesseracted-Labs-GmbH/private-ai-in-a-browser-tab-from-28kb-to-76-kb-qwe",
     "note": "Current circa-76KB Wasm inference engine is paired with Q4_K_M model downloads of 382-1225 MiB; reported speed is mostly one Apple M3 Max, with no independent coding task. Earlier 52KB headline is a different engine revision. See docs/browser-local-model-package-and-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ENISA-SECURE-UPDATE-ADVISORY-2026",
+    "publisher": "European Union Agency for Cybersecurity, original technical advisory v1.0",
+    "title": "ENISA Technical Advisory on Secure Update Mechanisms",
+    "published": "2026-11",
+    "url": "https://www.enisa.europa.eu/sites/default/files/2026-11/ENISA%20Technical%20Advisory%20-%20Update%20Mechanisms%20-%20v1.pdf",
+    "note": "Normative manufacturer guidance separates build, retrieve, verify, install/activate, and record-status stages across binary/module/model updates. Recommends authenticity, applicability, atomicity, recovery, and visibility but does not measure endpoint adoption or patch correctness. See docs/enisa-update-lifecycle-admission-boundary-2026-12-02.md."
   }
 ]
