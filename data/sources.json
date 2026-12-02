@@ -5675,5 +5675,13 @@
     "published": "2026-07-16",
     "url": "https://arxiv.org/html/2607.14434v1",
     "note": "Selected one-snapshot comparison of seven sandbox platforms and three deliberately AI-capable Windows hosts, plus a separate 214-step installation experiment. Twelve host-exclusive artifacts in the selected comparison do not imply ordinary-endpoint prevalence, field evasion, EDR alert rates, or Drexel's serial revision chain. Results prose misstates the 27-artifact classification as all-environment triggers. See docs/aiprint-sandbox-realism-generalization-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CHAWLA-KOUL-CHRONICLE-2026-ACL",
+    "publisher": "Chawla and Koul, ACL REALM 2026 original paper",
+    "title": "Chronicle: Cut-Point Replay for Regression Testing of LLM Agents",
+    "published": "2026-10-29",
+    "url": "https://aclanthology.org/2026.realm-1.71.pdf",
+    "note": "Six self-constructed three-step fixtures with simulated model boundaries; selective replay runs changed tool code against recorded inputs. 51/192 mutants killed is fixture coverage. Replay is candidate-regression evidence, not active-version identity or fresh remote task completion. No raw traces copied. See docs/chronicle-replay-versus-fresh-task-oracle-2026-12-02.md."
   }
 ]
