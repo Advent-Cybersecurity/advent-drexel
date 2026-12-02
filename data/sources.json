@@ -5579,5 +5579,29 @@
     "published": "2025-08",
     "url": "https://www.jstage.jst.go.jp/article/ipsjjip/33/0/33_471/_pdf/-char/en",
     "note": "Prepared two-class-version coexistence and debug-only compatibility checks in a Python subset. A selected case misses one structural error and warns conservatively; small-program debug overhead about 20–70×. No generation, live admission, same-process revision sequence, or remote task. See docs/vython-mixed-version-compatibility-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MOZILLA-FFLLM-BUG-2062803-2026",
+    "publisher": "Mozilla Bugzilla, developer's public issue and project discussion",
+    "title": "Ship the __ffllm kit: agents develop, debug, hot-patch and verify a running Firefox — no rebuild",
+    "published": "2026-08; accessed 2026-12-02",
+    "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2062803",
+    "note": "Author reports Claude Code/Opus 5 live browser patch-and-check run and two-patch stack. Browser-instance continuity and a final matrix do not expose two accepted payload versions, one PID, and independent after-each remote tasks. Kit is a gated development tool and issue remains open. See docs/firefox-agent-live-patch-process-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MOZILLA-FFLLM-PR-150-2026",
+    "publisher": "Mozilla firefox-devtools-mcp GitHub repository, author pull request",
+    "title": "Bug 2062803 - Ship the __ffllm kit",
+    "published": "2026-08-11; accessed 2026-12-02",
+    "url": "https://github.com/mozilla/firefox-devtools-mcp/pull/150",
+    "note": "Open PR describes the gated privileged development surface, persistent state across eval calls, and author-reported integration suite; it does not independently reproduce the bug's live patch run. See docs/firefox-agent-live-patch-process-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MOZILLA-FFLLM-D317720-2026",
+    "publisher": "Mozilla Phabricator, first-party developer review record",
+    "title": "Bug 1117079 - Refresh the scrollbar marks after a live-highlight rescan",
+    "published": "2026-08-11; accessed 2026-12-02",
+    "url": "https://phabricator.services.mozilla.com/D317720",
+    "note": "Contemporaneous author account of a failed first live timing check and revised condition; review pending. Does not expose process IDs and after-each independent remote task evidence. See docs/firefox-agent-live-patch-process-boundary-2026-12-02.md."
   }
 ]
