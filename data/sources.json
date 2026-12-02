@@ -5859,5 +5859,21 @@
     "published": "2026-10-28",
     "url": "https://arxiv.org/html/2608.05521v2",
     "note": "Trace-guided model agents repair selected known native/Wasm test discrepancies; 114 cases and three-run rates, with one model's trace localization reused across repair arms. Offline test-defined fixes are not live serial process updates. See docs/wasm-portability-and-trace-repair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "SAGEFS-HOT-RELOAD-DOC-DD09E94-2026",
+    "publisher": "SageFs maintainer, commit-pinned first-party mechanism explanation",
+    "title": "How SageFs hot reloads F#",
+    "published": "accessed 2026-12-02",
+    "url": "https://github.com/WillEhrendreich/SageFs/blob/dd09e945cc62db1b3749249f18212036b5009bf2/docs/how-hot-reload-works.md",
+    "note": "Prepared F# runtime distinguishes applied metadata delta from entry into the new body, with named restart cases. Author account, not Drexel run evidence. See docs/sagefs-patch-invocation-and-process-boundary-2026-12-02.md."
+  },
+  {
+    "id": "SAGEFS-RUNAPP-TEST-DD09E94-2026",
+    "publisher": "SageFs maintainer, commit-pinned integration-test source",
+    "title": "RunAppDeltaTests.fs",
+    "published": "accessed 2026-12-02",
+    "url": "https://github.com/WillEhrendreich/SageFs/blob/dd09e945cc62db1b3749249f18212036b5009bf2/SageFs.Tests/RunAppDeltaTests.fs",
+    "note": "Test source checks new-body response, unchanged worker PID, retained state, and three-save eligible delta chain; tests not run in this review and model authorship is not documented. See docs/sagefs-patch-invocation-and-process-boundary-2026-12-02.md."
   }
 ]
