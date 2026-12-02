@@ -344,7 +344,7 @@
     "title": "EvoCode-Bench: Evaluating Coding Agents in Multi-Turn Iterative Interactions",
     "published": "2026-05-22",
     "url": "https://arxiv.org/html/2605.24110v1",
-    "note": "Work-in-progress preprint; multi-round scores use best of four independent fail-stop attempts."
+    "note": "Work-in-progress preprint; 26 benign tasks/227 rounds retain development workspace and agent session. Best-of-four fail-stop MT@4 differs from complete-task rate and neither represents a live target process. See docs/evocodebench-persistent-agent-state-boundary-2026-12-02.md."
   },
   {
     "id": "YOU-AGENTIC-RAT-2026",
@@ -5907,5 +5907,13 @@
     "published": "2026-06-11",
     "url": "https://github.com/linjiaxiaoyue/CoreCapture/tree/c51c0fcfcabb5c1abba8f691126814478b77ac13",
     "note": "Inspected source tree offers two case archives and empty checkpoint placeholder, not the full paper's production corpus; no code or model run. See docs/telemetry-pipeline-observation-boundary-2026-11-28.md."
+  },
+  {
+    "id": "ALDEA-PRELIPCEAN-GRACEFUL-DEGRADATION-2026",
+    "publisher": "Aldea and Prelipcean, EPTCS 452 / FROM 2026 original paper",
+    "title": "Verifying Graceful Degradation in a Distributed Malware-Detection System with SPIN",
+    "published": "2026",
+    "url": "https://arxiv.org/pdf/2609.34873",
+    "note": "Formal fallback/enforcement proof assumes correct primary/legacy detector verdicts and allows reduced-local misses; no empirical detector sensitivity or AI-code revisions. See docs/telemetry-pipeline-observation-boundary-2026-11-28.md."
   }
 ]
