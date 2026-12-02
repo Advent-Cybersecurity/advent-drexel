@@ -5699,5 +5699,13 @@
     "published": "2024-06-28",
     "url": "https://arxiv.org/html/2407.00246v1",
     "note": "Prepared JVM class-load guard blocked unrecognized classes in three controlled vulnerability reproductions. Two benign applications needed coverage/build adjustments, one remained incompatible. Post-warmup low overhead differs from larger warmup-inclusive means. Not ordinary EDR or a Drexel detection rate. See docs/sbomexe-runtime-code-admission-defender-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ALI-CASE-AHMED-MEMSBOM-2026-V2",
+    "publisher": "Ali, Case, and Ahmed, original arXiv preprint, version 2",
+    "title": "What You See Is Not What You Execute: Memory-Based Runtime SBOM Generation for Supply Chain Security",
+    "published": "2026-06-26",
+    "url": "https://arxiv.org/html/2606.22827v2",
+    "note": "Selected 51-application Python memory-snapshot evaluation after initialization. Independent installed/imported-module checks are benign; later tool-comparison scores use MEM-SBOM as runtime reference. Native extensions, compromised interpreter, and longitudinal revision/defender outcomes not measured. See docs/mem-sbom-snapshot-runtime-visibility-boundary-2026-12-02.md."
   }
 ]

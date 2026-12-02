@@ -1,0 +1,17 @@
+# MEM-SBOM: Python memory visibility at an acquisition snapshot
+
+2 December 2026, Advent Cybersecurity. Source-only audit of Ali, Case, and Ahmed's [original preprint, version 2](https://arxiv.org/html/2606.22827v2). We did not run the released plugins, an application, a model, an endpoint, or a defender.
+
+## What was observed
+
+MEM-SBOM reconstructs a Python application's loaded modules and package relationships from a memory snapshot, without needing a monitor to have been attached before acquisition. The authors evaluated **51 selected open-source Python applications** from 23 categories, deployed in Ubuntu virtual machines and captured **immediately after initialization**. The evaluated applications used Python 3.6–3.12. Their independent installed-package reference was `pip freeze`; their benign runtime reference was an instrumented `sys.modules` listing captured near the memory snapshot. Table 3 displays **23 representative applications**, not all 51. The reported perfect extraction match is therefore evidence about these selected installed/imported-module sets under the paper's acquisition and filtering rules. It is not a longitudinal completeness or field detection rate.
+
+The later four-tool deployment comparison uses **MEM-SBOM's own recovered runtime set as its reference**. Its 100% MEM-SBOM coverage and graph completeness in Table 10, and its 100% vulnerability precision/recall in Table 11, are consequently self-reference results in that comparison, not independent validation of an external defender's classification. The paper's separate `pip freeze` and instrumented-module comparisons are useful checks, but the comparison scores must keep their reference definition attached.
+
+The reported **10 installed-versus-embedded-version mismatches** show why package metadata need not equal code-reported version state. Their causes include stale embedded version attributes and import-name/distribution-name aliasing; they are not ten confirmed malicious code replacements. The six-application `tornado` case study uses bytecode-level call-path analysis to narrow package-level flags to one apparent reachable routine. That is a selected reachability assessment, not six observed exploits, and it is not a detection rate for self-revising malware.
+
+## Limits for Drexel
+
+The authors explicitly exclude native extensions outside Python-managed memory, installation-only activity, unknown vulnerabilities, and a compromised Python runtime. One snapshot cannot prove that a previously loaded version remained active, that a second distinct version was invoked later in the **same process**, or that a remote task succeeded after either version. The study reports no model authoring or endpoint alert/block outcome. Its broad wording about recovery under evasive conditions should be read against the published ground truth and selected snapshot evaluation, not as measured coverage of every adversarial runtime state.
+
+This is a useful **defender-side counterexample** to the premise that memory-resident or dynamically loaded Python components are necessarily invisible when no advance instrumentation exists. It does not establish that an ordinary endpoint already captures or analyzes such snapshots, and it does not bound a Drexel detection probability. A future benign study should identify the runtime and observation time, preserve version-specific active-code evidence across both changes, and report collection, classification, alert, block, and task outcome separately.
