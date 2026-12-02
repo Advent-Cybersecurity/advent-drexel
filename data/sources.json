@@ -5915,5 +5915,37 @@
     "published": "2026",
     "url": "https://arxiv.org/pdf/2609.34873",
     "note": "Formal fallback/enforcement proof assumes correct primary/legacy detector verdicts and allows reduced-local misses; no empirical detector sensitivity or AI-code revisions. See docs/telemetry-pipeline-observation-boundary-2026-11-28.md."
+  },
+  {
+    "id": "UPADHYAY-GPUYANTRA-DEVPOST-2026",
+    "publisher": "GPUyantra creator, first-party hackathon submission",
+    "title": "GPUyantra",
+    "published": "2026-08-31",
+    "url": "https://devpost.com/software/gpuyantra",
+    "note": "Creator-reported model-authored Triton kernel and live swap; self-report, not two-version process trace or defender test. Performance baseline later corrected in repository. See docs/gpuyantra-agent-kernel-live-swap-boundary-2026-12-02.md."
+  },
+  {
+    "id": "GPUYANTRA-REPO-F4FA3C1-2026",
+    "publisher": "GPUyantra creator, pinned public source, tests, and README",
+    "title": "GPUyantra source and measured-results correction",
+    "published": "2026-10-22",
+    "url": "https://github.com/KaustubhUp025/gpuyantra/tree/f4fa3c1412e8cd2267e6f6a5d6cc637afb27d74e",
+    "note": "Source implements an agent-to-server HTTP swap and test-authored two-swap rollback with identical kernel; README corrects compiler baseline and says L4 not remeasured. See docs/gpuyantra-agent-kernel-live-swap-boundary-2026-12-02.md."
+  },
+  {
+    "id": "GPUYANTRA-TRACE-065705-2026",
+    "publisher": "GPUyantra creator, pinned JSONL agent trace",
+    "title": "GPUyantra demo trace 2026-08-31 06:57:05",
+    "published": "2026-08-31",
+    "url": "https://github.com/KaustubhUp025/gpuyantra/blob/f4fa3c1412e8cd2267e6f6a5d6cc637afb27d74e/data/traces/demo-20260831-065705-35d250.jsonl",
+    "note": "One Coder kernel draft matches submitted swap bytes; response reports one successful 57-module swap and parity, without server PID or joined after-swap client task. See docs/gpuyantra-agent-kernel-live-swap-boundary-2026-12-02.md."
+  },
+  {
+    "id": "GPUYANTRA-TRACE-094045-2026",
+    "publisher": "GPUyantra creator, pinned JSONL agent trace",
+    "title": "GPUyantra demo trace 2026-08-31 09:40:45",
+    "published": "2026-08-31",
+    "url": "https://github.com/KaustubhUp025/gpuyantra/blob/f4fa3c1412e8cd2267e6f6a5d6cc637afb27d74e/data/traces/demo-20260831-094045-1ba240.jsonl",
+    "note": "Separate run with a different Coder draft and one successful swap; not a second revision of the first run's identified process. See docs/gpuyantra-agent-kernel-live-swap-boundary-2026-12-02.md."
   }
 ]
