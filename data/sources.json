@@ -5331,5 +5331,13 @@
     "published": "2026-12-02",
     "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
     "note": "Recovered source shows hosted-model selection of existing commands, a local-model path, and a function that asks an LLM to overwrite its source file. Six build-table rows (prose says five successive builds) are separate artifacts; many listed functions are stubs. No demonstrated response-to-loaded-code, same-process two-revision remote-task chain or case-specific defender outcome. See docs/neural-override-self-write-versus-active-code-2026-12-02.md."
+  },
+  {
+    "id": "SOPHOS-ARTEX-CAMPAIGN-2026",
+    "publisher": "Sophos Counter Threat Unit, original campaign-record analysis",
+    "title": "Access granted: Backstage at an ARTEX financial campaign",
+    "published": "undated in rendered article; accessed 2026-12-02",
+    "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
+    "note": "Exposed external agent framework records: 114 of 124 goal-bearing task records self-report all goals met, but one specific finding is contradicted by its own evidence; no overall error rate is measured. A separate C2 backdoor is colocated and seen on victim systems but is absent from ARTEX task records. No model-caused resident two-version process or after-each result. See docs/artex-campaign-self-assessment-boundary-2026-12-02.md."
   }
 ]
