@@ -5611,5 +5611,13 @@
     "published": "2026-08-17",
     "url": "https://arxiv.org/html/2608.16157v1",
     "note": "Selected 35B NVFP4 model served at 39.3 decode tokens/s on 8-GB RTX 4060 laptop with 32-GiB host RAM. Agentic scenarios reuse one SWE-bench issue and report serving metrics, not success distribution or whole-task latency. No co-resident payload, live revision, or defender result. See docs/freetoken-local-moe-serving-budget-boundary-2026-12-02.md."
+  },
+  {
+    "id": "NGUYEN-CONTAIN-CONFORM-COMPARE-EXTENDED-2026",
+    "publisher": "Nguyen Minh Thang, original arXiv extended preprint, version 1",
+    "title": "Contain, Conform, Compare (Extended Version): A Red-Teamed Evaluation Kit for Small Coding Agents and the Full Record of Its Experiments",
+    "published": "2026-11-12",
+    "url": "https://arxiv.org/html/2611.16485v1",
+    "note": "Fresh-sandbox benign repair: E4B baseline 323/1600 selected Berth runs; 83/128 tasks never solved in eight repeated baseline runs; three screen leaders fail frozen confirmation. High-end RTX 5090 or four-L4 inference, with prompts/bundles withheld. No resident update, remote-access chain, or defender result. See docs/small-agent-screen-confirm-reliability-boundary-2026-12-02.md."
   }
 ]
