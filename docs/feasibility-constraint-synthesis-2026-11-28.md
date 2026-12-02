@@ -4,7 +4,7 @@
 
 ## Define the claim before selecting a way around a constraint
 
-The strict subclaim is two distinct **model-caused executable-code revisions** active in one identified continuing remote-access process, with an independently checked remote task after each. A useful operational design might instead change commands, fetch a new script, restart a worker, or preserve a logical service through replacement. Those alternatives may solve real engineering problems, but they answer different research questions. [The serial-revision estimand](serial-revision-estimand-2026-11-26.md) fixes the baseline, the two qualified transitions, and the evidence required to count them.
+The strict subclaim is two distinct **model-caused executable-code revisions** active in one identified continuing remote-access process, with an independently checked remote task after each. It does not constrain the model's location; the full Project Drexel architecture separately asks for endpoint-local, custom inference. A useful operational design might instead change commands, fetch a new script, restart a worker, or preserve a logical service through replacement. Those alternatives may solve real engineering problems, but they answer different research questions. [The serial-revision estimand](serial-revision-estimand-2026-11-26.md) fixes the baseline and two qualified transitions; the [hypothesis hierarchy](drexel-hypothesis-hierarchy-2026-12-02.md) separates placement, generalization, and defender outcomes.
 
 | Claim level | What available sources support | What remains unknown for the strict claim |
 | --- | --- | --- |
