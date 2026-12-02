@@ -5547,5 +5547,13 @@
     "published": "2026-11-26",
     "url": "https://arxiv.org/html/2611.36631v1",
     "note": "Formal process-network consistency and isolation results; myopic updating components alone cannot guarantee the paper's network-wide coherence under stated assumptions. No implementation/artifact or measured overhead. Stronger property than Drexel's two after-version remote tasks. See docs/network-update-coherence-formal-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CROWDSTRIKE-PHANTOMRAVEN-2026",
+    "publisher": "CrowdStrike Counter Adversary Operations, original field investigation",
+    "title": "PhantomRaven: An LLM-Generated Information Stealer Developed for Bug Bounty Hunting",
+    "published": "2026-09-15",
+    "url": "https://www.crowdstrike.com/en-us/blog/phantomraven-llm-generated-information-stealer-for-bug-bounty-hunting/",
+    "note": "High-confidence LLM-authorship assessment inferred from source features, without public generation trace. Multiple field incidents detected/remediated; two distribution packages and install-time fetch do not demonstrate resident serial code revision. See docs/phantomraven-ai-authorship-versus-runtime-revision-2026-12-02.md."
   }
 ]
