@@ -5739,5 +5739,13 @@
     "published": "2026-06-14",
     "url": "https://arxiv.org/html/2602.00887v2",
     "note": "13 mixed benchmarks/5,565 evaluated instances are distinct from 300-issue SWE-Bench Lite appendix: EffGen general Qwen2.5 7B 8/300 and 32B 17/300. A100/L40S server GPUs, not co-resident endpoint or live update. See docs/effgen-small-agent-aggregate-versus-repair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ZHAO-MOBILELLM-R2-2026-V1",
+    "publisher": "Zhao et al., original author preprint, version 1",
+    "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+    "published": "2026-11-29",
+    "url": "https://arxiv.org/html/2611.39870v1",
+    "note": "2.5B model reports 30.9% SWE-bench Verified mean pass@1 under four terminal-agent attempts. Separate one-request quantized M4 Max profile: 3.0 GiB at 32K context. No joined on-device benchmark, resident revision chain, or defender result. See docs/mobilellm-r2-local-footprint-versus-agent-repair-2026-12-02.md."
   }
 ]
