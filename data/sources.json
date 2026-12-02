@@ -5387,5 +5387,13 @@
     "published": "2026-08-21",
     "url": "https://arxiv.org/html/2601.19066v3",
     "note": "Offline Passerine study on 120 selected Google bugs, 20 Gemini trajectories per instruction and a held-out developer fix/test oracle. Agent-authored fix and reproduction test can agree without oracle plausibility; strongest BRT signal is unavailable in production. Human code-owner approval follows filtering in deployed pipeline. No live resident serial revision or after-each remote task. See docs/passerine-cogenerated-test-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "BANIK-AGENT-TEST-ORACLE-SIGNALS-2026",
+    "publisher": "Banik, Chowdhury, and Shamim, original arXiv preprint, version 1",
+    "title": "All Smoke, No Alarm: Oracle Signals in Agent-Authored Test Code",
+    "published": "2026-06-16",
+    "url": "https://arxiv.org/html/2606.18168v1",
+    "note": "86,156 cumulative test-file patches from 33,596 agent-authored PRs; 80.2% have weak/no explicit assertion signals under a diff-based regex taxonomy. This is not a whole-suite test-efficacy fraction; strong syntax may check a wrong property. Adjusted merge OR is observational. No resident update or remote task. See docs/agent-test-oracle-signal-boundary-2026-12-02.md."
   }
 ]
