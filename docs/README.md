@@ -28,6 +28,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [CURE automated state-mapping boundary](cure-automated-state-mapping-boundary-2026-12-02.md) | Audits known-version/test dependence and the 15-transition denominator behind a live-update success average. |
 | [Repair execution-feedback cost boundary](repair-execution-feedback-cost-boundary-2026-12-02.md) | Separates offline agent testing cost, statistical precision, and self-selected tests from an independent live-update oracle. |
 | [ShadowCloud module-versus-revision boundary](shadowcloud-module-versus-revision-boundary-2026-12-02.md) | Separates a recovered field backdoor's loaded plug-ins, return path, and process migration from model-caused same-process revision. |
+| [Browser local-model package and oracle boundary](browser-local-model-package-and-oracle-boundary-2026-12-02.md) | Compares a deployed 0.8B narrow parser's whole-model cost and silent errors with a tiny inference engine's much larger weight files. |
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |

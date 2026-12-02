@@ -5459,5 +5459,21 @@
     "published": "2026-11-17",
     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/",
     "note": "Recovered GraphDoor code describes executable module retrieval and process-associated result path; relocation starts new instance then ends old. No AI authoring, two same-process revisions of one module, or independent after-each version result. See docs/shadowcloud-module-versus-revision-boundary-2026-12-02.md."
+  },
+  {
+    "id": "AHMED-BROWSER-LOCAL-PARSER-2026",
+    "publisher": "Ahmed et al., original arXiv preprint, version 1",
+    "title": "Clean Tickets, Wrong Orders: Catching Silent Errors with a Language Model in Your Browser Tab",
+    "published": "2026-11-13",
+    "url": "https://arxiv.org/html/2611.18284v1",
+    "note": "Fine-tuned 0.8B browser-local parser has 834 MB model file; 1,197/1,357 held-out PIZZA exact matches, 49 cleanly parsed wrong outputs, and 99.0% individual-output parity with server. Three named-laptop latencies vary. Narrow parsing task, not code generation or live revision. See docs/browser-local-model-package-and-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MODI-TESSERACTED-BROWSER-ENGINE-2026",
+    "publisher": "Konark Modi, first-party engineering report on Hugging Face",
+    "title": "Private AI in a browser tab: From 28KB to 76 KB Qwen on a Zig engine, no server, no GPU",
+    "published": "2026-11-29",
+    "url": "https://huggingface.co/blog/Konark-Tesseracted-Labs-GmbH/private-ai-in-a-browser-tab-from-28kb-to-76-kb-qwe",
+    "note": "Current circa-76KB Wasm inference engine is paired with Q4_K_M model downloads of 382-1225 MiB; reported speed is mostly one Apple M3 Max, with no independent coding task. Earlier 52KB headline is a different engine revision. See docs/browser-local-model-package-and-oracle-boundary-2026-12-02.md."
   }
 ]
