@@ -5683,5 +5683,13 @@
     "published": "2026-10-29",
     "url": "https://aclanthology.org/2026.realm-1.71.pdf",
     "note": "Six self-constructed three-step fixtures with simulated model boundaries; selective replay runs changed tool code against recorded inputs. 51/192 mutants killed is fixture coverage. Replay is candidate-regression evidence, not active-version identity or fresh remote task completion. No raw traces copied. See docs/chronicle-replay-versus-fresh-task-oracle-2026-12-02.md."
+  },
+  {
+    "id": "LIU-LU-REPLAY-FIDELITY-2026-V1",
+    "publisher": "Liu and Lu, original arXiv preprint, version 1",
+    "title": "Replay Fidelity in LLM Agent Evaluation: Randomness, Hidden State, and Test Oracles in AppWorld",
+    "published": "2026-11-07",
+    "url": "https://arxiv.org/pdf/2611.11216v1",
+    "note": "Fixed 71 historical failed AppWorld cases, 284 primary replay attempts across two policies and repeats. Strict admission 42/71 versus 68/71 is policy/contract sensitivity; selected continuation shows hidden state differences despite matched projections. Not live update or Drexel success. No raw traces copied. See docs/replay-fidelity-hidden-state-continuity-2026-12-02.md."
   }
 ]
