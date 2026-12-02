@@ -5419,5 +5419,13 @@
     "published": "2026-12-01",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
     "note": "One ISP intrusion linked to a CyberStrikeAI console has defender-observed rapid tool and route adjustments, but the report cannot attribute particular actions to AI or show same-process implant code revisions. Seven further intrusions are pattern comparisons, not console-linked. Defender for Endpoint alerts occurred with variable timing; no Drexel detection rate. See docs/microsoft-cyberstrike-field-adaptation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MAKRIS-BAZZI-UPSTARE-2009",
+    "publisher": "Makris and Bazzi, original USENIX 2009 conference paper",
+    "title": "Immediate Multi-Threaded Dynamic Software Updates Using Stack Reconstruction",
+    "published": "2009",
+    "url": "https://www.usenix.org/legacy/event/usenix09/tech/full_papers/makris/makris.pdf",
+    "note": "UpStare reconstructs active C call stacks under prepared runtime and reports 13 vsFTPd release transitions plus one PostgreSQL transition. The paper does not disclose one uninterrupted process timeline or an independent client task after each transition; manual mappings/initialization and update-safety limits remain. No model authoring or defender result. See docs/upstare-active-stack-update-boundary-2026-12-02.md."
   }
 ]

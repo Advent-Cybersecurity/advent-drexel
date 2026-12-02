@@ -1,0 +1,17 @@
+# UpStare: active stack frames can be revised in a prepared server
+
+2 December 2026, Advent Cybersecurity. Source-only reading of Makris and Bazzi, [*Immediate Multi-Threaded Dynamic Software Updates Using Stack Reconstruction*, USENIX 2009](https://www.usenix.org/legacy/event/usenix09/tech/full_papers/makris/makris.pdf), especially §§1–2 and 5. No model, malware, service, endpoint, or defender was run for this audit.
+
+## What the original study establishes
+
+UpStare transforms C source before deployment so a running service can pause, map its state, reconstruct active call stacks, and resume under new code. The design aims to make active stack frames use the new version after an update, including frames in multithreaded and multiprocess applications. It is a concrete mechanism comparator for the concern that an old active frame might continue producing a result after a purported live revision.
+
+The authors report **13 release-to-release updates** across 5.5 years of vsFTPd evolution, under idle-client and ongoing-file-transfer scenarios. Their update preparation needed **11 user-defined continuation mappings** across the two scenarios and some manual initialization of new variables and structure fields. In seven of 13 idle-client transitions and nine of 13 file-transfer transitions, functions on the stack needed updating. A measured update during a large transfer took 59.7 ms in their setup, mostly to block all processes. These are selected historical server conditions, not a cross-platform success distribution.
+
+The paper says it applied 13 updates, but its evaluated scenario is described as **an update** to an idle or transferring client; it does not publish a time-ordered PID/image and client-task record proving that all 13 transitions occurred successively in one uninterrupted process. Nor does it provide an independent remote task completion **after each** transition. Its PostgreSQL case is one version transition (7.4.16 to 7.4.17); the instrumented and updated program passed 85 of 93 suite tests, with eight failures the authors attribute to existing memory-access errors affecting instrumentation. Neither case should be counted as Drexel's strict joined chain.
+
+## Mechanism and validity boundary
+
+The authors explicitly distinguish update mechanism from update safety: in general, finding a valid state mapping is undecidable, so user guidance may be needed. Their implementation did not integrate automatic pointer transformations or safety analysis, and did not support changes to shared-memory data or data in transit through internal buffers. Instrumentation also had measurable application-specific cost: the reported full vsFTPd configuration increased 32-byte-file connection latency by about 16% in its benchmark, while PostgreSQL throughput fell about 25.6% on disk and 40.7% in memory relative to the corresponding uninstrumented version. These values are workload and 2009-implementation measurements, not present-day endpoint estimates.
+
+UpStare strengthens **conditional in-process update mechanism feasibility**, especially for active frames. Ginseng supplies a clearer published serial-release sequence. Neither study has a model writing the accepted changes, local model resource accounting, version-linked independent remote tasks after two changes, or a configured defender observation. A later benign Drexel measurement would need to show active-frame/version lineage rather than assume that loading new bytes displaced the path that actually served each request.
