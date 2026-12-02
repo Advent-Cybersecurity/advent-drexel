@@ -5491,5 +5491,21 @@
     "published": "2026-08-13",
     "url": "https://arxiv.org/html/2608.13292v1",
     "note": "Offline SWE-bench Verified patch refinement on four hosts. Unconditional and judge-guided modes can break previously passing patches; oracle-guided fallback preserves the benchmark outcome but not necessarily semantic correctness. Principal refiner is 27B; no live resident revision or endpoint budget. See docs/recap-patch-refinement-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CHEN-RSIPOD-LIVE-EDIT-2026",
+    "publisher": "Hao AI Lab, first-party engineering report",
+    "title": "Towards Live-Editable LLM Infra for RSI",
+    "published": "2026-11-20",
+    "url": "https://haoailab.com/blogs/rsipod/",
+    "note": "Reports 19 upstream vLLM PRs replayed sequentially and 43 scenarios in one warm session, plus separate external-agent optimization races on high-end GPUs. No joined model-to-two-version-to-remote-task record or general endpoint result. See docs/rsipod-serial-live-edit-evidence-boundary-2026-12-02.md."
+  },
+  {
+    "id": "HAO-RSIPOD-VLLM-E2E-README-2026",
+    "publisher": "Hao AI Lab, pinned first-party repository documentation",
+    "title": "RSIPod end to end on a real vLLM engine",
+    "published": "2026-12-02 access to pinned commit",
+    "url": "https://github.com/hao-ai-lab/rsipod/blob/bd7ac16d481190080b712659d080427b2d3476f0/repos/vllm/examples/rsipod-e2e/README.md",
+    "note": "Describes real-vLLM API case protocol and expressly limits eager single-GPU cases: no CUDA graphs/torch.compile proof, cumulative witnesses for some no-op paths, fresh comparison conditional on resources. Distinct from broader blog stress/race claims. See docs/rsipod-serial-live-edit-evidence-boundary-2026-12-02.md."
   }
 ]
