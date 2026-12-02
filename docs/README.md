@@ -22,6 +22,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [Passerine cogenerated-test oracle boundary](passerine-cogenerated-test-oracle-boundary-2026-12-02.md) | Separates agent-written fix/test agreement from a held-out test oracle and human-reviewed admission. |
 | [Agent-test oracle-signal boundary](agent-test-oracle-signal-boundary-2026-12-02.md) | Interprets a large PR study's assertion-syntax measure without treating a test-file patch as a verified behavior oracle. |
 | [Building-to-test active-artifact boundary](building-to-test-active-artifact-boundary-2026-12-02.md) | Uses a controlled source-versus-demo audit to distinguish a passing behavior score from evidence that the claimed artifact actually produced it. |
+| [Local 8-GB-GPU coding-agent boundary](zagorianos-local-coding-agent-boundary-2026-12-02.md) | Audits a first-party local coding loop, its test-count denominator, hardware envelope, and published measurement correction. |
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |

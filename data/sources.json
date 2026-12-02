@@ -5403,5 +5403,13 @@
     "published": "2026-06-26",
     "url": "https://arxiv.org/html/2606.28430v1",
     "note": "18 runs on one React-to-Angular library task: some 221-222/222 demo scores coexist with unused or absent requested library functions. Static source-route audit and no-op ablations separate load-bearing artifact from scored demo. Narrow task, hand-built post-hoc consumer kits for no-oracle arm, no live resident revision. See docs/building-to-test-active-artifact-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ZAGORIANOS-LOCAL-AGENT-BENCH-2026",
+    "publisher": "Zagorianos, first-party benchmark repository pinned commit",
+    "title": "local-llm-agentic-bench",
+    "published": "2026-08-28",
+    "url": "https://github.com/alex-zagorianos/local-llm-agentic-bench/tree/572f6cf95ebf2ed88874cc7a368be021a2aa3146",
+    "note": "Locally served coding agent on Windows RTX 5060/3070 8-GB-VRAM rigs with 32-40 GB system RAM. Corrected headline 11/11 is tests on one repository task, not independent tasks; July retest retracts June reasoning conclusion and finds pre-green seed and grader errors. Published main harness remains June snapshot. No co-resident remote-access code or live serial revisions. See docs/zagorianos-local-coding-agent-boundary-2026-12-02.md."
   }
 ]
