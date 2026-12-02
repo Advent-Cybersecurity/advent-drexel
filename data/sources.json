@@ -5339,5 +5339,13 @@
     "published": "undated in rendered article; accessed 2026-12-02",
     "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
     "note": "Exposed external agent framework records: 114 of 124 goal-bearing task records self-report all goals met, but one specific finding is contradicted by its own evidence; no overall error rate is measured. A separate C2 backdoor is colocated and seen on victim systems but is absent from ARTEX task records. No model-caused resident two-version process or after-each result. See docs/artex-campaign-self-assessment-boundary-2026-12-02.md."
+  },
+  {
+    "id": "OCONNOR-SPELL-SPE-2026",
+    "publisher": "Luke J. O'Connor, original arXiv paper, version 3",
+    "title": "Self-Programmed Execution for Language Model Agents",
+    "published": "2026-11-06",
+    "url": "https://arxiv.org/html/2605.06898v3",
+    "note": "Spell evaluates model completions as agent-orchestration programs and allows source-as-context revisions. Coding benchmark grades are task-final, not two same-process remote-access payload revisions with after-each results. Open-weight model endpoints are hosted; frequent malformed executable continuations in selected diagnostics do not estimate endpoint-local feasibility. See docs/spell-self-programmed-execution-boundary-2026-12-02.md."
   }
 ]
