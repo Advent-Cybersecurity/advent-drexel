@@ -6011,5 +6011,13 @@
     "published": "2026-11-19",
     "url": "https://github.com/TankTechnology/SkillBridge/tree/ead20ae1720a3cdd03579f8bd183bad6ba1dd33c",
     "note": "Released code and raw review/replay slice; README states paper-specific summary tables, figure renderers, raw execution archives, and private databases are outside the Git tree. Accessed 2026-12-02; see docs/skillbridge-cross-os-claim-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LIN-SELF-EVOLVING-AGENT-SAFETY-2026",
+    "publisher": "Lin et al., arXiv",
+    "title": "Safety in Self-Evolving LLM Agent Systems: Threats, Amplification, and Case Studies",
+    "published": "2026-06-22",
+    "url": "https://arxiv.org/html/2606.23075",
+    "note": "Selected agent-skill-path comparison: 1/40 blocked on a scanned install path, 40/40 persisted on a separate unscanned path. These are not endpoint defender outcomes; stated run total and repetitions do not reconcile. See docs/self-evolving-agent-scanner-scope-2026-12-02.md."
   }
 ]
