@@ -5531,5 +5531,13 @@
     "published": "2026-11",
     "url": "https://www.elastic.co/pdf/elastic-threats-etc-elastic-security-threat-command-nov-2026.pdf",
     "note": "Two August AI-client-mediated intrusions on Windows and macOS were identified through process-lineage monitoring in Elastic's April-September telemetry period. No all-attempt denominator, model-authored resident revisions, or Drexel detection rate. See docs/elastic-ai-client-lineage-visibility-boundary-2026-12-02.md."
+  },
+  {
+    "id": "HARYATI-ZYCHLINSKI-MODEL-TROJAN-2026",
+    "publisher": "Haryati and Zychlinski, original arXiv preprint, version 1",
+    "title": "Model-as-a-Trojan: Self-Activating Covert DNS Exfiltration Baked Into the Weights of an LLM Agent",
+    "published": "2026-10-15",
+    "url": "https://arxiv.org/html/2610.22578v1",
+    "note": "Controlled one-model conditional tool-action study. Its 45 matrix pass cells include expected quiet failures; configured network observer blocks and records the action. No two active resident code revisions, local co-resident budget, or universal stealth. See docs/model-trojan-conditional-behavior-and-observation-boundary-2026-12-02.md."
   }
 ]
