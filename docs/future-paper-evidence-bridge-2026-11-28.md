@@ -10,6 +10,8 @@ A purpose-built runtime can apply serial executable changes to a running network
 
 [CURE](cure-automated-state-mapping-boundary-2026-12-02.md) can be used to frame partial automation of state transfer from known release pairs and tests. A future paper should identify that its 88.7% is a selected, repeated-run average over 15 validated transitions, with an explicit zero-success transition and fallback candidate points. It does not measure model authoring, the cost of an endpoint-local proposal loop, or two accepted version-linked remote tasks in one process.
 
+[Lin et al.'s repair-execution comparison](repair-execution-feedback-cost-boundary-2026-12-02.md) belongs in a future resource-and-oracle discussion. Its offline issue-resolution differences are mostly statistically unresolved, and only one cell formally meets the declared equivalence margin; selected agent-run tests often miss official issue failures. The paper should not use this as evidence that a resident update can skip independent post-activation function checks. It supports measuring the cost and information value of each feedback channel under a frozen task and model configuration.
+
 The [31-case purposive ledger](claim-chain-coverage-and-bottlenecks-2026-11-28.md) still has no documented or first-party-reported after-each remote result for that complete chain. Its row counts cannot estimate prevalence or a failure probability. Later classical comparators do not silently expand its denominator. The strongest defensible conclusion remains **component mechanism feasibility with an unmeasured conjunction**.
 
 ## Proposed placement in a later manuscript

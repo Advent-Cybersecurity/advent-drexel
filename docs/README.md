@@ -26,6 +26,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [Microsoft CyberStrikeAI field-adaptation boundary](microsoft-cyberstrike-field-adaptation-boundary-2026-12-02.md) | Separates observed intrusion-time tool adaptation, uncertain model causation, and Defender alerts from resident serial revision. |
 | [UpStare active-stack update boundary](upstare-active-stack-update-boundary-2026-12-02.md) | Checks a prepared server's active-frame reconstruction, 13 evaluated release transitions, and missing same-process serial outcome record. |
 | [CURE automated state-mapping boundary](cure-automated-state-mapping-boundary-2026-12-02.md) | Audits known-version/test dependence and the 15-transition denominator behind a live-update success average. |
+| [Repair execution-feedback cost boundary](repair-execution-feedback-cost-boundary-2026-12-02.md) | Separates offline agent testing cost, statistical precision, and self-selected tests from an independent live-update oracle. |
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |
