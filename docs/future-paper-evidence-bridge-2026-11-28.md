@@ -32,6 +32,8 @@ The [Mozilla Firefox agent live-patch audit](firefox-agent-live-patch-process-bo
 
 The [31-case purposive ledger](claim-chain-coverage-and-bottlenecks-2026-11-28.md) still has no documented or first-party-reported after-each remote result for that complete chain. Its row counts cannot estimate prevalence or a failure probability. Later classical comparators do not silently expand its denominator. The strongest defensible conclusion remains **component mechanism feasibility with an unmeasured conjunction**.
 
+The [post-ledger near-join matrix](post-ledger-joined-evidence-matrix-2026-12-02.md) is a compact check against joining the strongest later records across different units. In particular, an RSIPod stress-sequence count cannot supply model authorship to its separate agent race; Jiti's scripted version example cannot complete its illustrative model conversation; and a final browser or service result cannot serve as a task result after every earlier candidate revision. This should guide the later manuscript's evidence table without modifying the fixed ledger denominator.
+
 ## Proposed placement in a later manuscript
 
 | Existing v0.4 section | Evidence to incorporate | Claim boundary to retain |
