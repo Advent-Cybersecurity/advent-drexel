@@ -5555,5 +5555,13 @@
     "published": "2026-09-15",
     "url": "https://www.crowdstrike.com/en-us/blog/phantomraven-llm-generated-information-stealer-for-bug-bounty-hunting/",
     "note": "High-confidence LLM-authorship assessment inferred from source features, without public generation trace. Multiple field incidents detected/remediated; two distribution packages and install-time fetch do not demonstrate resident serial code revision. See docs/phantomraven-ai-authorship-versus-runtime-revision-2026-12-02.md."
+  },
+  {
+    "id": "JSBCAI-AZTEC-CODER-4B-PREVIEW-2026",
+    "publisher": "James Silberrad Brown Center for AI Research, pinned first-party model card and commit history",
+    "title": "Aztec-Coder-4B",
+    "published": "2026-09-30 pinned card; accessed 2026-12-02",
+    "url": "https://huggingface.co/jsbaicenter/Aztec-Coder-4B/blob/782366132c15364d175b87a51999faac82ee5b7e/README.md",
+    "note": "Preview 4B coding model card. Corrected 94 truly held-out and 27 overlapping cases conflict with stale 83%/121 introduction; remeasurement and full technical report pending after environment issues. Model VRAM is not full endpoint package; no live resident update. See docs/aztec-coder-local-agent-claim-status-2026-12-02.md."
   }
 ]
