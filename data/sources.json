@@ -5667,5 +5667,13 @@
     "published": "source revision accessed 2026-12-02",
     "url": "https://github.com/DrEslamimehr/CogniCrypt/blob/9fcd257e1e97b51267b04cb3c437e8bbd71bb1c5/README.md",
     "note": "README calls public code a scaffold with heuristic fallbacks and no trained transformer classifier. Pinned tree lacks the paper's AI-Gen-Malware data and fold-level predictions. Does not reproduce the published detector score. See docs/cognicrypt-metric-and-artifact-audit-2026-12-02.md."
+  },
+  {
+    "id": "SUI-AIPRINT-2026-V1",
+    "publisher": "Sui et al., original arXiv preprint, version 1",
+    "title": "A Measurement Study of AI-Environment Realism Gaps in Malware-Analysis Sandboxes",
+    "published": "2026-07-16",
+    "url": "https://arxiv.org/html/2607.14434v1",
+    "note": "Selected one-snapshot comparison of seven sandbox platforms and three deliberately AI-capable Windows hosts, plus a separate 214-step installation experiment. Twelve host-exclusive artifacts in the selected comparison do not imply ordinary-endpoint prevalence, field evasion, EDR alert rates, or Drexel's serial revision chain. Results prose misstates the 27-artifact classification as all-environment triggers. See docs/aiprint-sandbox-realism-generalization-boundary-2026-12-02.md."
   }
 ]
