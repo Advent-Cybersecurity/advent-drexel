@@ -5483,5 +5483,13 @@
     "published": "2026-11",
     "url": "https://www.enisa.europa.eu/sites/default/files/2026-11/ENISA%20Technical%20Advisory%20-%20Update%20Mechanisms%20-%20v1.pdf",
     "note": "Normative manufacturer guidance separates build, retrieve, verify, install/activate, and record-status stages across binary/module/model updates. Recommends authenticity, applicability, atomicity, recovery, and visibility but does not measure endpoint adoption or patch correctness. See docs/enisa-update-lifecycle-admission-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LUO-RECAP-PATCH-REFINEMENT-2026",
+    "publisher": "Luo et al., original arXiv preprint, version 1",
+    "title": "Refine After Generation: Toward Correct and Concise Patches in LLM-based Program Repair",
+    "published": "2026-08-13",
+    "url": "https://arxiv.org/html/2608.13292v1",
+    "note": "Offline SWE-bench Verified patch refinement on four hosts. Unconditional and judge-guided modes can break previously passing patches; oracle-guided fallback preserves the benchmark outcome but not necessarily semantic correctness. Principal refiner is 27B; no live resident revision or endpoint budget. See docs/recap-patch-refinement-oracle-boundary-2026-12-02.md."
   }
 ]
