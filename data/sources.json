@@ -5707,5 +5707,21 @@
     "published": "2026-06-26",
     "url": "https://arxiv.org/html/2606.22827v2",
     "note": "Selected 51-application Python memory-snapshot evaluation after initialization. Independent installed/imported-module checks are benign; later tool-comparison scores use MEM-SBOM as runtime reference. Native extensions, compromised interpreter, and longitudinal revision/defender outcomes not measured. See docs/mem-sbom-snapshot-runtime-visibility-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LUO-WHETSTONES-2026-V3",
+    "publisher": "Luo, original arXiv full technical report, version 3",
+    "title": "Whetstones: Measuring Coevolution Between Adaptive Malware and Behavioral Defense",
+    "published": "2026-09-11",
+    "url": "https://arxiv.org/html/2608.00745v3",
+    "note": "Isolated constructed red/blue range; deployed policy frozen and runtime variants parameterize one compiled adversary body. Selected 93% detector, stage-specific FPRs, and three-run survivor are not Drexel code revisions or field defender rates. See docs/whetstones-adaptive-defender-measurement-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LUO-SIMING-README-2026-D7D3B19",
+    "publisher": "Luo, pinned first-party defensive-release README",
+    "title": "Siming v4 Behavioral Grammar Host Anomaly Detection Engine",
+    "published": null,
+    "url": "https://github.com/dahan6/siming/blob/d7d3b19306a3715e3cce5aca05fbde695ced39da/README.md",
+    "note": "Author expressly says real-world attack TPR unverified, Ubuntu-only selected research setup, and public release is offline detector/calibration pipeline without production daemon. See docs/whetstones-adaptive-defender-measurement-boundary-2026-12-02.md."
   }
 ]
