@@ -18,6 +18,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [Spell self-programmed execution boundary](spell-self-programmed-execution-boundary-2026-12-02.md) | Separates model-completion code for agent orchestration from a versioned target payload and per-version remote results. |
 | [Locals Mac agent-budget boundary](locals-mac-agent-budget-boundary-2026-12-02.md) | Interprets selected local 4B coding-agent outcomes, concurrent throughput, caching, and GPU memory without assuming endpoint portability. |
 | [Talos AI-analysis visibility boundary](talos-ai-analysis-visibility-boundary-2026-12-02.md) | Separates metadata hunting and paired LLM analyst-verdict shifts from configured endpoint detection after active code revision. |
+| [PonyEval runtime-oracle boundary](ponyeval-runtime-oracle-denominator-boundary-2026-12-02.md) | Preserves historical runtime mappings, baseline-fail/fix-pass test admission, and conditional model-patch denominators. |
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |

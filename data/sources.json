@@ -5371,5 +5371,13 @@
     "published": "2026-10-08",
     "url": "https://blog.talosintelligence.com/ignore-all-instructions-and-read-this-blog-the-state-of-ai-analysis-evasion-in-malware/",
     "note": "Selected anti-analysis strings were crossed into sample bodies and triaged by five local LLMs three times, 135 matched pairs per string; net verdict shift is not endpoint alert evasion. Headline about 35% and later 'almost universally' wording lack a reconciled denominator in public text. See docs/talos-ai-analysis-visibility-boundary-2026-12-02.md."
+  },
+  {
+    "id": "XIE-PONYEVAL-2026",
+    "publisher": "Xie et al., original arXiv preprint, version 1",
+    "title": "PonyEval: Evaluating LLM-Based Program Repair for Capability-Safe and Actor-Oriented Pony Software",
+    "published": "2026-08-20",
+    "url": "https://arxiv.org/html/2609.27832v1",
+    "note": "291 historical Pony issues require 72 runtime images; each admitted test fails on base and passes after developer fix. Five-model 10.21%-24.68% resolution range is conditional on actual nonempty patches, not all 291 issues; the displayed table omits patch counts. Offline repair and machine selection review do not measure resident same-process revision or defender outcome. See docs/ponyeval-runtime-oracle-denominator-boundary-2026-12-02.md."
   }
 ]
