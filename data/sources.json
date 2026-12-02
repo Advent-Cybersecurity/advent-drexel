@@ -5515,5 +5515,13 @@
     "published": "2026",
     "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.51/LIPIcs.ESEM.2026.51.pdf",
     "note": "120 selected HumanEval tasks, 2,880 generations; canonical retrieval context contains the solution and inflates apparent regression under removal. Layered oracle tiers show visible-pass/extended-fail results. Bench-specific, not deployment or Drexel rate. See docs/hidden-dependencies-answer-leakage-and-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LIU-COMPACTIONBENCH-2026",
+    "publisher": "Liu et al., Microsoft Azure Research/UIUC original preprint",
+    "title": "Benchmarking Long-Horizon Agent Context Compaction with CompactionBench",
+    "published": "2026-10",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf",
+    "note": "13.5M Copilot coding-agent session metadata and a separate eight-release, 315-requirement persistent-conversation benchmark. Final test-weighted repository score is not per-version or continuing target-process evidence; main model is hosted. See docs/compactionbench-long-horizon-context-boundary-2026-12-02.md."
   }
 ]

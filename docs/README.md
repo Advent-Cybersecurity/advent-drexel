@@ -33,6 +33,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [RECAP patch-refinement oracle boundary](recap-patch-refinement-oracle-boundary-2026-12-02.md) | Separates smaller offline repair patches and benchmark-preserving fallback from independent semantic and live-version verification. |
 | [RSIPod serial live-edit boundary](rsipod-serial-live-edit-evidence-boundary-2026-12-02.md) | Separates a 19-PR warm-session replay, a high-end-GPU coding-agent race, and process-replacing recovery. |
 | [Hidden-dependency answer-leakage and oracle boundary](hidden-dependencies-answer-leakage-and-oracle-boundary-2026-12-02.md) | Separates benchmark answer-bearing context, paired task regressions, and layered-oracle escape rates. |
+| [CompactionBench long-horizon context boundary](compactionbench-long-horizon-context-boundary-2026-12-02.md) | Separates production coding-agent compaction costs and cumulative repository scoring from target-process continuity. |
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |
