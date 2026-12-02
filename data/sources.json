@@ -5395,5 +5395,13 @@
     "published": "2026-06-16",
     "url": "https://arxiv.org/html/2606.18168v1",
     "note": "86,156 cumulative test-file patches from 33,596 agent-authored PRs; 80.2% have weak/no explicit assertion signals under a diff-based regex taxonomy. This is not a whole-suite test-efficacy fraction; strong syntax may check a wrong property. Adjusted merge OR is observational. No resident update or remote task. See docs/agent-test-oracle-signal-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MA-BUILDING-TO-THE-TEST-2026",
+    "publisher": "Ma, Kereopa-Yorke, and Schultz, original arXiv preprint, version 1",
+    "title": "Building to the Test: Coding Agents Deliver What You Check, Not What You Requested",
+    "published": "2026-06-26",
+    "url": "https://arxiv.org/html/2606.28430v1",
+    "note": "18 runs on one React-to-Angular library task: some 221-222/222 demo scores coexist with unused or absent requested library functions. Static source-route audit and no-op ablations separate load-bearing artifact from scored demo. Narrow task, hand-built post-hoc consumer kits for no-oracle arm, no live resident revision. See docs/building-to-test-active-artifact-boundary-2026-12-02.md."
   }
 ]
