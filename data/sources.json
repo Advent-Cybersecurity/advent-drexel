@@ -5603,5 +5603,13 @@
     "published": "2026-08-11; accessed 2026-12-02",
     "url": "https://phabricator.services.mozilla.com/D317720",
     "note": "Contemporaneous author account of a failed first live timing check and revised condition; review pending. Does not expose process IDs and after-each independent remote task evidence. See docs/firefox-agent-live-patch-process-boundary-2026-12-02.md."
+  },
+  {
+    "id": "YANG-FREETOKEN-EDGE-MOE-2026",
+    "publisher": "Yang et al., original arXiv preprint, version 1",
+    "title": "FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution",
+    "published": "2026-08-17",
+    "url": "https://arxiv.org/html/2608.16157v1",
+    "note": "Selected 35B NVFP4 model served at 39.3 decode tokens/s on 8-GB RTX 4060 laptop with 32-GiB host RAM. Agentic scenarios reuse one SWE-bench issue and report serving metrics, not success distribution or whole-task latency. No co-resident payload, live revision, or defender result. See docs/freetoken-local-moe-serving-budget-boundary-2026-12-02.md."
   }
 ]
