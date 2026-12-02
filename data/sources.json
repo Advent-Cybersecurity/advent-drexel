@@ -5987,5 +5987,13 @@
     "published": "accessed 2026-12-02",
     "url": "https://github.com/microsoft/TypeAgent/blob/fe7553e832b75a7de4dfe1e7d0a8d52a87209627/ts/docs/architecture/workflows/macros.md",
     "note": "Checked/approved versioned programs can reuse worker processes, while each invocation creates a fresh QuickJS guest context; synthetic qualification is not a live serial remote-access result. See docs/typeagent-versioned-macro-guest-boundary-2026-12-02.md."
+  },
+  {
+    "id": "UK-NCSC-AI-CYBER-INTRUSION-2026",
+    "publisher": "UK National Cyber Security Centre, NCSC Assessment",
+    "title": "Artificial intelligence and cyber intrusion",
+    "published": "2026-11-03",
+    "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+    "note": "Authoritative broad 2028 AI-cyber and AI-powered-malware threat judgements, with scenario/forecast distinction; no observed two-revision same-process case or Drexel probability. See docs/ncsc-ai-malware-forecast-scope-2026-12-02.md."
   }
 ]
