@@ -5723,5 +5723,21 @@
     "published": null,
     "url": "https://github.com/dahan6/siming/blob/d7d3b19306a3715e3cce5aca05fbde695ced39da/README.md",
     "note": "Author expressly says real-world attack TPR unverified, Ubuntu-only selected research setup, and public release is offline detector/calibration pipeline without production daemon. See docs/whetstones-adaptive-defender-measurement-boundary-2026-12-02.md."
+  },
+  {
+    "id": "SRIVASTAVA-EFFGEN-ICML-2026",
+    "publisher": "Proceedings of Machine Learning Research, ICML 2026",
+    "title": "EffGen: Enabling Small Language Models as Capable Autonomous Agents",
+    "published": "2026-07",
+    "url": "https://proceedings.mlr.press/v306/srivastava26a.html",
+    "note": "Peer-reviewed venue record for mixed 13-benchmark small-agent study. Full methods and separate SWE-Bench Lite appendix audited at the v2 manuscript. See docs/effgen-small-agent-aggregate-versus-repair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "SRIVASTAVA-EFFGEN-2026-V2",
+    "publisher": "Srivastava et al., original full author preprint, version 2",
+    "title": "EffGen: Enabling Small Language Models as Capable Autonomous Agents",
+    "published": "2026-06-14",
+    "url": "https://arxiv.org/html/2602.00887v2",
+    "note": "13 mixed benchmarks/5,565 evaluated instances are distinct from 300-issue SWE-Bench Lite appendix: EffGen general Qwen2.5 7B 8/300 and 32B 17/300. A100/L40S server GPUs, not co-resident endpoint or live update. See docs/effgen-small-agent-aggregate-versus-repair-boundary-2026-12-02.md."
   }
 ]
