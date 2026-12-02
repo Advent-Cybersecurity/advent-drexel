@@ -5811,5 +5811,13 @@
     "published": "2026-01-18",
     "url": "https://arxiv.org/html/2601.12262v1",
     "note": "Python package-version execution benchmark and three model customization arms. Table 2 task counts total 833 while prose states 725 executable instances; task-specific denominators retained. No in-process serial updates or endpoint defenders. See docs/versibcb-package-environment-adaptation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CLOUDSEK-GODFATHER-TECH-2026",
+    "publisher": "CloudSEK Global Threat Intelligence, first-party investigation",
+    "title": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+    "published": "2026-11-26",
+    "url": "https://www.cloudsek.com/pt-br/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
+    "note": "Recovered seller workspace distinguishes coding-assistant development use, a panel AI-analysis option, and unverified AI marketing from dated Android RAT builds. No model-caused two-version active payload chain or defender outcome. See docs/godfather-tech-ai-role-and-build-lineage-boundary-2026-12-02.md."
   }
 ]
