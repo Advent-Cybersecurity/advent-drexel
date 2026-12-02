@@ -5891,5 +5891,21 @@
     "published": "2026-05-15",
     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6767054",
     "note": "Earlier conceptual preprint record; does not supply the later journal publisher's 6,000-variant and MOTIF empirical results. See docs/dynamic-detection-source-screen-2026-11-28.md."
+  },
+  {
+    "id": "SUN-CORECAPTURE-SIGOPS-ATC-2026",
+    "publisher": "Sun et al., SIGOPS ATC 2026 original author PDF",
+    "title": "CoreCapture: Anomaly-Aware System Trace Sampling for Resource-Constrained Mobile Devices",
+    "published": "2026-11",
+    "url": "https://nkcs.iops.ai/wp-content/uploads/2026/11/CoreCapture.pdf",
+    "note": "Production-mobile performance tracing with quota-driven dump and retention stages; selected event-level coverage is not cybersecurity detection. See docs/telemetry-pipeline-observation-boundary-2026-11-28.md."
+  },
+  {
+    "id": "CORECAPTURE-REPO-C51C0FC-2026",
+    "publisher": "CoreCapture authors, pinned public source and example data tree",
+    "title": "CoreCapture public source and two example cases",
+    "published": "2026-06-11",
+    "url": "https://github.com/linjiaxiaoyue/CoreCapture/tree/c51c0fcfcabb5c1abba8f691126814478b77ac13",
+    "note": "Inspected source tree offers two case archives and empty checkpoint placeholder, not the full paper's production corpus; no code or model run. See docs/telemetry-pipeline-observation-boundary-2026-11-28.md."
   }
 ]
