@@ -36,6 +36,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [CompactionBench long-horizon context boundary](compactionbench-long-horizon-context-boundary-2026-12-02.md) | Separates production coding-agent compaction costs and cumulative repository scoring from target-process continuity. |
 | [Elastic AI-client lineage visibility boundary](elastic-ai-client-lineage-visibility-boundary-2026-12-02.md) | Uses two first-party intrusion observations to bound trusted-client stealth and defender-rate claims. |
 | [Model-trojan conditional-behavior boundary](model-trojan-conditional-behavior-and-observation-boundary-2026-12-02.md) | Separates one adapted model's lab tool behavior, expected-failure cells, and configured observer outcome from live code revision. |
+| [Network update-coherence formal boundary](network-update-coherence-formal-boundary-2026-12-02.md) | Distinguishes two checked remote tasks from consistency of requests already in flight across a live update. |
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |

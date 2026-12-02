@@ -5539,5 +5539,13 @@
     "published": "2026-10-15",
     "url": "https://arxiv.org/html/2610.22578v1",
     "note": "Controlled one-model conditional tool-action study. Its 45 matrix pass cells include expected quiet failures; configured network observer blocks and records the action. No two active resident code revisions, local co-resident budget, or universal stealth. See docs/model-trojan-conditional-behavior-and-observation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CHAIT-ROTH-COMPOSING-UPDATES-2026",
+    "publisher": "Chait-Roth, Namjoshi, and Wies, original formal arXiv preprint, version 1",
+    "title": "Composing Updates in Time and Space",
+    "published": "2026-11-26",
+    "url": "https://arxiv.org/html/2611.36631v1",
+    "note": "Formal process-network consistency and isolation results; myopic updating components alone cannot guarantee the paper's network-wide coherence under stated assumptions. No implementation/artifact or measured overhead. Stronger property than Drexel's two after-version remote tasks. See docs/network-update-coherence-formal-boundary-2026-12-02.md."
   }
 ]
