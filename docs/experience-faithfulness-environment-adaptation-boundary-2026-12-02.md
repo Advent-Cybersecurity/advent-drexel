@@ -1,0 +1,15 @@
+# Experience faithfulness is an adaptation boundary
+
+2 December 2026, Advent Cybersecurity. Source-only audit of Zhao et al.'s [ICML 2026 proceedings record](https://proceedings.mlr.press/v306/zhao26aw.html) and [full author manuscript, version 3](https://arxiv.org/html/2601.22436v3). We did not run agents, models, malware, endpoints, or defenders.
+
+## What was intervened on
+
+The authors evaluate four agent frameworks with frozen model backbones and an external store of prior experience. Some frameworks update that store during task interactions, but **self-evolution here means retrieval and use of experience**, not rewriting a model or executable code. The venue abstract reports 13 backbones and nine environments; the full manuscript's methods say “10 LLMs” while enumerating model families and variants. We use the named configurations and do not resolve that count by assumption. Open-weight local arms run through vLLM on NVIDIA A800 GPUs, while larger and closed models use APIs. These are not ordinary endpoint co-residency measurements.
+
+The study distinguishes full prior trajectories from condensed lessons. It removes, shuffles, substitutes, or corrupts these inputs while keeping relevant prompt structure. In several interactive task configurations, corrupting raw trajectories reduces success much more than corrupting a condensed summary. In the condensed-only ReasoningBank configuration, removing the experience section reduces success, yet replacing its semantic content with irrelevant, corrupted, or filler text often changes success little. The authors interpret this as a gap between the *utility of a memory slot* and faithful use of its specific content. Their analysis also finds task dependence: on two selected multi-hop QA datasets of 100 items each, changes to either form of experience have little effect relative to baseline exact match. These are benchmark-level intervention results, not a universal property of every agent, task, or memory design.
+
+## Drexel boundary
+
+This source challenges an inference in the proposed environment-adaptation hypothesis: merely supplying an agent with a host summary, prior failures, or a condensed “lesson” does not establish that the resulting code change depends on those facts. A later **benign** evaluation should distinguish observations received from observations *used*, by holding the task and candidate generation policy fixed while changing the relevant host evidence and checking whether the version-linked output and independent outcome change accordingly. Its observation record should include the raw facts, any condensation step, the delivered context, and the accepted artifact. This is a causal-evidence requirement, not a recipe for evading a defender.
+
+The paper itself offers no model-authored executable revisions, one continuing remote-access process, two version-bound tasks, local endpoint resource envelope, or configured defender outcome. It cannot supply a success probability for the strict serial subclaim or establish adaptation to “any environment.”

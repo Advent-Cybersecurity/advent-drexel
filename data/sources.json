@@ -5771,5 +5771,21 @@
     "published": "2026-01-30",
     "url": "https://arxiv.org/html/2510.26852v2",
     "note": "Four-round main sandbox code-submission chains; selected regression despite execution feedback, fitted growth slope rather than all-rounds survival, and per-action fallback after interface failure. No one-process remote-access revision/task chain. See docs/catarena-iterative-code-regression-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ZHAO-EXPERIENCE-FAITHFULNESS-ICML-2026",
+    "publisher": "Proceedings of Machine Learning Research, ICML 2026",
+    "title": "Large Language Model Agents Are Not Always Faithful Self-Evolvers",
+    "published": "2026-07",
+    "url": "https://proceedings.mlr.press/v306/zhao26aw.html",
+    "note": "Peer-reviewed record for raw-versus-condensed agent-experience intervention study. Venue abstract reports 13 backbones; full manuscript methods say 10. See docs/experience-faithfulness-environment-adaptation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ZHAO-EXPERIENCE-FAITHFULNESS-2026-V3",
+    "publisher": "Zhao et al., original full author manuscript, version 3",
+    "title": "Large Language Model Agents Are Not Always Faithful Self-Evolvers",
+    "published": "2026-06-12",
+    "url": "https://arxiv.org/html/2601.22436v3",
+    "note": "Four frozen-backbone external-memory agent frameworks with controlled raw/condensed-experience interventions. Generic memory utility can coexist with weak sensitivity to its semantic content. A800/API inference, no live code revisions or resident remote tasks. See docs/experience-faithfulness-environment-adaptation-boundary-2026-12-02.md."
   }
 ]
