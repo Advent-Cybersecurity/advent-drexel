@@ -5563,5 +5563,13 @@
     "published": "2026-09-30 pinned card; accessed 2026-12-02",
     "url": "https://huggingface.co/jsbaicenter/Aztec-Coder-4B/blob/782366132c15364d175b87a51999faac82ee5b7e/README.md",
     "note": "Preview 4B coding model card. Corrected 94 truly held-out and 27 overlapping cases conflict with stale 83%/121 introduction; remeasurement and full technical report pending after environment issues. Model VRAM is not full endpoint package; no live resident update. See docs/aztec-coder-local-agent-claim-status-2026-12-02.md."
+  },
+  {
+    "id": "TOUILI-ZHANGELDINOV-LTL-SM-CODE-2025-2026",
+    "publisher": "Touili and Zhangeldinov, author-hosted full paper; 2026 journal record checked separately",
+    "title": "LTL Model Checking of Concurrent Self Modifying Code",
+    "published": "2025 author version; 2026 journal article",
+    "url": "https://www.irif.fr/~zhangeldinov/papers/ltl_mc_smdpn.pdf",
+    "note": "Single-indexed temporal-property checking of formal self-modifying process networks. Random-model algorithm timing and three selected classical malware examples; no benign-negative cohort, endpoint EDR, AI authorship, or two-version remote task chain. See docs/self-modifying-code-formal-detection-scope-2026-12-02.md."
   }
 ]
