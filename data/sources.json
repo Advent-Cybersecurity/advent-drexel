@@ -5963,5 +5963,13 @@
     "published": "accessed 2026-12-02",
     "url": "https://learn.microsoft.com/en-us/windows/win32/api/restartmanager/ns-restartmanager-rm_unique_process",
     "note": "Official Restart Manager process-identity structure pairs PID with process start time; conceptual witness for a Windows same-process claim. See docs/live-update-evidence-chain-2026-11-27.md."
+  },
+  {
+    "id": "ARINO-PAFKA-IDENTICAL-RUNS-2026",
+    "publisher": "Ariño de la Rubia and Pafka, original arXiv preprint",
+    "title": "Identical Runs, Different Results: Benchmarking AI Coding Agents on Open-Weight Models",
+    "published": "2026-09-27",
+    "url": "https://arxiv.org/html/2609.33812",
+    "note": "584 fresh benign coding-agent runs across three designs on one prediction task; intensive 52-run pairings expose score variance, rule-violating high scores, and later-year transfer. Hosted endpoints, no resident code revision or malware outcome. See docs/repeated-run-variation-and-compliance-boundary-2026-12-02.md."
   }
 ]
