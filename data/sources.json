@@ -5523,5 +5523,13 @@
     "published": "2026-10",
     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf",
     "note": "13.5M Copilot coding-agent session metadata and a separate eight-release, 315-requirement persistent-conversation benchmark. Final test-weighted repository score is not per-version or continuing target-process evidence; main model is hosted. See docs/compactionbench-long-horizon-context-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ELASTIC-THREATS-ETC-NOV-2026",
+    "publisher": "Elastic Threat Command, first-party quarterly field report",
+    "title": "threats, etc: Elastic Security Threat Command, November 2026",
+    "published": "2026-11",
+    "url": "https://www.elastic.co/pdf/elastic-threats-etc-elastic-security-threat-command-nov-2026.pdf",
+    "note": "Two August AI-client-mediated intrusions on Windows and macOS were identified through process-lineage monitoring in Elastic's April-September telemetry period. No all-attempt denominator, model-authored resident revisions, or Drexel detection rate. See docs/elastic-ai-client-lineage-visibility-boundary-2026-12-02.md."
   }
 ]
