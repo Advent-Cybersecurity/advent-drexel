@@ -5443,5 +5443,21 @@
     "published": "2026-06-25",
     "url": "https://arxiv.org/html/2606.26978v1",
     "note": "7,745 public agent traces and 3,000 controlled offline repair attempts on first-100 Lite/Verified slices. Prohibited vs unrestricted project execution yields small statistically unresolved issue-resolution differences, with formal +/-5pp equivalence in only one of six cells; agent self-validation can pass official failures. Not resident-update evidence or permission to omit independent after-revision task checks. See docs/repair-execution-feedback-cost-boundary-2026-12-02.md."
+  },
+  {
+    "id": "KASPERSKY-SHADOWCLOUD-GITDOOR-2026",
+    "publisher": "Kaspersky GReAT, original field report Part 1",
+    "title": "Operation ShadowCloud: initial infection and the GitDoor backdoor",
+    "published": "2026-11-17",
+    "url": "https://securelist.com/operation-shadowcloud-gitdoor/122004/",
+    "note": "Reports field campaign, two backdoor families, and on-demand modules. No AI model role or two same-process active code revisions. Paired with Part 2 in docs/shadowcloud-module-versus-revision-boundary-2026-12-02.md."
+  },
+  {
+    "id": "KASPERSKY-SHADOWCLOUD-GRAPHDOOR-2026",
+    "publisher": "Kaspersky GReAT, original field and reverse-engineering report Part 2",
+    "title": "Operation ShadowCloud: GraphDoor backdoor, plug-ins and attribution",
+    "published": "2026-11-17",
+    "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/",
+    "note": "Recovered GraphDoor code describes executable module retrieval and process-associated result path; relocation starts new instance then ends old. No AI authoring, two same-process revisions of one module, or independent after-each version result. See docs/shadowcloud-module-versus-revision-boundary-2026-12-02.md."
   }
 ]
