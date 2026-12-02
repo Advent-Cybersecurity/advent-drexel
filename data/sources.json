@@ -5379,5 +5379,13 @@
     "published": "2026-08-20",
     "url": "https://arxiv.org/html/2609.27832v1",
     "note": "291 historical Pony issues require 72 runtime images; each admitted test fails on base and passes after developer fix. Five-model 10.21%-24.68% resolution range is conditional on actual nonempty patches, not all 291 issues; the displayed table omits patch counts. Offline repair and machine selection review do not measure resident same-process revision or defender outcome. See docs/ponyeval-runtime-oracle-denominator-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CHENG-PASSERINE-COGENERATION-2026",
+    "publisher": "Cheng et al., original FSE Companion paper, arXiv version 3",
+    "title": "Dynamic Cogeneration of Bug Reproduction Test in Agentic Program Repair",
+    "published": "2026-08-21",
+    "url": "https://arxiv.org/html/2601.19066v3",
+    "note": "Offline Passerine study on 120 selected Google bugs, 20 Gemini trajectories per instruction and a held-out developer fix/test oracle. Agent-authored fix and reproduction test can agree without oracle plausibility; strongest BRT signal is unavailable in production. Human code-owner approval follows filtering in deployed pipeline. No live resident serial revision or after-each remote task. See docs/passerine-cogenerated-test-oracle-boundary-2026-12-02.md."
   }
 ]
