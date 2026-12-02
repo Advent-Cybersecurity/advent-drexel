@@ -5299,5 +5299,21 @@
     "published": "2026",
     "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/boot/hmr/README.md",
     "note": "HMR is profile-dependent. Source-module replacement failures may restore previous plugin implementations, but profile recomposition after module eviction can leave former code stopped when new import/start fails. These are stage-specific outcomes, not a universal rollback guarantee. No model-authored two-version remote task chain. See docs/deepseek-harness-versioned-plugin-boundary-2026-11-28.md."
+  },
+  {
+    "id": "WOOD-IOT-2023",
+    "publisher": "The Art, Science, and Engineering of Programming / original author paper",
+    "title": "Out-of-Things Debugging: A Live Debugging Approach for Internet of Things",
+    "published": "2023",
+    "url": "https://arxiv.org/pdf/2211.01679v1",
+    "note": "WOOD's prepared remote WebAssembly VM accepts a developer-compiled module update in the running application process. Its qualitative example reports one committed fix; a separate 30-interval broadcast benchmark is not a post-update oracle. No model authorship, two accepted versions with independent remote tasks, or defender result. See docs/wood-iot-live-module-update-boundary-2026-12-02.md."
+  },
+  {
+    "id": "GOOGLE-ECO-OSDI-2026",
+    "publisher": "USENIX OSDI 2026 / Google and Google DeepMind original paper",
+    "title": "ECO: An AI-Driven Code Efficiency Optimizer for Warehouse Scale Computers",
+    "published": "2026-07",
+    "url": "https://www.usenix.org/system/files/osdi26-lin-hannah.pdf",
+    "note": "Production model-authored C++ optimization uses fine-tuned Gemini Pro 1.0 via Vertex AI, tests, model self-review, human code-owner approval, rollout, and monitoring. More than 6,400 submitted commits with <0.5% rollback are post-admission outcomes, not all-candidate success. Candidate categories include substantial rejections. Deployment is via commits/binaries rather than in-process serial revision. See docs/eco-production-code-admission-boundary-2026-12-02.md."
   }
 ]

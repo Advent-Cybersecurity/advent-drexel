@@ -1,0 +1,15 @@
+# WOOD: remote live-module replacement on a constrained device
+
+2 December 2026, Advent Cybersecurity. Source-only reading of Carlos Rojas Castillo, Matteo Marra, Jim Bauwens, and Elisa Gonzalez Boix, [*Out-of-Things Debugging: A Live Debugging Approach for Internet of Things*](https://arxiv.org/pdf/2211.01679v1), *The Art, Science, and Engineering of Programming* 7(2), article 5 (2023), DOI [10.22152/programming-journal.org/2023/7/5](https://doi.org/10.22152/programming-journal.org/2023/7/5). No device, debugger, model, payload, or defender was run for this review.
+
+## What the original study shows
+
+The authors extend the WARDuino WebAssembly virtual machine with WOOD, a debugger that copies a remote debug session to a developer machine while the device application can resume. Its [Section 3.4](https://arxiv.org/pdf/2211.01679v1#page=12) says the developer-side Changes Handler compiles edited source into Wasm bytecode and sends it over the network to an updater running in the application process. [Section 4.3](https://arxiv.org/pdf/2211.01679v1#page=15) says the updater replaces the remote module, frees associated application memory, and lets the VM process the new module. The source also distinguishes this module-level mechanism from WARDuino's narrower function replacement; it does not publish a process-identity trace for a sequence of changes.
+
+The [Section 5.5 qualitative case](https://arxiv.org/pdf/2211.01679v1#page=22) investigates a temperature-monitoring fault, checks a proposed repair in a local VM, then commits one fix to the remote VM. The paper does not report a second distinct accepted revision or an independent remote task after each accepted version. Its separate [30-interval broadcast measurement](https://arxiv.org/pdf/2211.01679v1#page=20) compares a running application's output with and without proxy interrupts, not before and after the reported code fix. The two experiments must not be joined into an invented version-specific result.
+
+The resource result is also conditional: the reported boards are ESP32-class devices with 520 KiB SRAM/4 MiB flash or 8 MiB SRAM/16 MiB flash, while compilation and detailed debugging occur on a separate MacBook Pro. This is an off-device authoring and restricted-runtime architecture, not evidence that a capable custom model fits or writes code on the device.
+
+## Drexel claim boundary
+
+WOOD supports the **component** proposition that a prepared small-device runtime can receive a remotely compiled executable module without reflashing the device. Its one developer-authored repair is not a model-caused serial revision chain. Neither the qualitative case nor the broadcast benchmark identifies two active versions in one continuing remote-access process, independent remote tasks under both versions, or defender observations. It therefore stays outside the fixed 31-case Drexel ledger and cannot change the joined-evidence conclusion. A later benign comparison could use it to separate off-device compiler cost, module replacement, VM/process continuity, and post-update function checks.

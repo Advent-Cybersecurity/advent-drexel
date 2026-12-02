@@ -1,0 +1,10 @@
+# Project Drexel source review log, 2 December 2026
+
+Time zone: America/New_York. This log covers the requested approximately 15:51–23:51 EST eight-hour research window. Times identify source-review windows rather than measured reading duration. The work is source-only: no model, malware, endpoint, or defender testing. Biological topics are excluded at the user's request. Original papers and first-party reports support claims; search snippets are leads.
+
+The fixed [31-case ledger](claim-chain-coverage-and-bottlenecks-2026-11-28.md) remains a purposive comparison. The strict Drexel subclaim requires two distinct model-caused executable revisions active in one continuing remote-access process, with an independently completed remote task after each revision. Missing accessible evidence is not evidence of impossibility or a measured failure rate.
+
+| EST window | Source question and action | Supported finding and limit |
+| --- | --- | --- |
+| 15:51–15:53 | Reopened the project handoff, source registry, and claim synthesis; searched for newly disclosed joined cases, COGENT full methods, and live-update comparators. Followed the original [WOOD paper](https://arxiv.org/pdf/2211.01679v1), especially Sections 3.4, 4.3, and 5.5. | WOOD sends developer-compiled Wasm to a prepared IoT VM and illustrates one remote repair. Its independent broadcast benchmark does not check function after that update. No local model, two-version task chain, or defender result. See the [bounded audit](wood-iot-live-module-update-boundary-2026-12-02.md). |
+| 15:53–15:55 | Read the [original OSDI 2026 ECO paper](https://www.usenix.org/system/files/osdi26-lin-hannah.pdf), following its model placement, admission pipeline, generated-commit categories, and production rollback denominator. | More than 6,400 commits and under 0.5% rollback describe submitted survivors after automated and human review. Table 5 exposes many earlier rejections; code rolls out through binaries, not two model-written in-process revisions. See the [admission audit](eco-production-code-admission-boundary-2026-12-02.md). |
