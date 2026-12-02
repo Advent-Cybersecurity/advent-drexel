@@ -5691,5 +5691,13 @@
     "published": "2026-11-07",
     "url": "https://arxiv.org/pdf/2611.11216v1",
     "note": "Fixed 71 historical failed AppWorld cases, 284 primary replay attempts across two policies and repeats. Strict admission 42/71 versus 68/71 is policy/contract sensitivity; selected continuation shows hidden state differences despite matched projections. Not live update or Drexel success. No raw traces copied. See docs/replay-fidelity-hidden-state-continuity-2026-12-02.md."
+  },
+  {
+    "id": "SHARMA-SBOMEXE-2024-V1",
+    "publisher": "Sharma et al., original arXiv preprint, version 1",
+    "title": "SBOM.exe: Countering Dynamic Code Injection based on Software Bill of Materials in Java",
+    "published": "2024-06-28",
+    "url": "https://arxiv.org/html/2407.00246v1",
+    "note": "Prepared JVM class-load guard blocked unrecognized classes in three controlled vulnerability reproductions. Two benign applications needed coverage/build adjustments, one remained incompatible. Post-warmup low overhead differs from larger warmup-inclusive means. Not ordinary EDR or a Drexel detection rate. See docs/sbomexe-runtime-code-admission-defender-boundary-2026-12-02.md."
   }
 ]
