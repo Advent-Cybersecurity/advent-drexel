@@ -5619,5 +5619,13 @@
     "published": "2026-11-12",
     "url": "https://arxiv.org/html/2611.16485v1",
     "note": "Fresh-sandbox benign repair: E4B baseline 323/1600 selected Berth runs; 83/128 tasks never solved in eight repeated baseline runs; three screen leaders fail frozen confirmation. High-end RTX 5090 or four-L4 inference, with prompts/bundles withheld. No resident update, remote-access chain, or defender result. See docs/small-agent-screen-confirm-reliability-boundary-2026-12-02.md."
+  },
+  {
+    "id": "BUEHLER-AGENTSPY-2026-V1",
+    "publisher": "Bühler et al., original arXiv preprint, version 1",
+    "title": "AgentSpy: Making AI Agent Behavior Observable",
+    "published": "2026-10-05",
+    "url": "https://arxiv.org/html/2610.06001v1",
+    "note": "External agent/child-process system-event observation on 77 selected SkillsBench tasks. 92.2% is same-versus-mixed task-trace separation, not sensor completeness. Configured rules flag 14/18 executed injected behaviors in a separate selected exercise. Resource summary cannot prove model-to-accepted-artifact lineage or in-memory active version for a remote task. See docs/agentspy-external-trace-and-version-attribution-2026-12-02.md."
   }
 ]
