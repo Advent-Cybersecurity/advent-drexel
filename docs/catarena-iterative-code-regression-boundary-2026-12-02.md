@@ -1,0 +1,15 @@
+# CATArena: repeated code improvement can regress between rounds
+
+2 December 2026, Advent Cybersecurity. Source-only audit of Fu et al.'s [ICML 2026 proceedings record](https://proceedings.mlr.press/v306/fu26a.html) and [full author preprint, version 2](https://arxiv.org/html/2510.26852v2). We did not run agents, code submissions, games, services, or defenders.
+
+## Unit of analysis
+
+CATArena asks coding agents to submit an initial solution, receive sandbox execution feedback and peer solutions, and write a new **code submission** for the next round. Four main rounds span four competition tasks and two objective optimization tasks. The tasks include game strategies, algorithm efficiency, and repository performance. The main evolution chain is **one run per agent/task**, with four independent repetitions only for the first two rounds as a ranking-stability check. The paper's evolutionary score is a **fitted slope over round performance**, not a probability that every intermediate revision remains correct.
+
+The round sequence demonstrates why an initial score cannot represent later behavior. The main table gives the minimal Qwen3-Coder agent a **0.85 initial Gomoku score** and a **−0.196 evolutionary slope**; minimal Claude has **0.90 initial Chess** and **−0.061 slope**. The authors describe intermediate drops and code versions discarded despite being better. Their Chess population trend is negative under the chosen metric, while other tasks have positive trends of varying size. The numbers are relative benchmark scores and slopes, not pass/fail rates for a resident service. Main study backbones include large hosted or API-served models; even the open-weight Qwen3-Coder arm is 480B in the supplied configuration. No ordinary-endpoint inference budget is measured.
+
+The execution feedback also contains a separate validity signal. The authors state that submitted files could exist while interface or action errors caused failed calls; the arena executed a default action to keep the match going. Their HTTP-error table reports **per-action** error percentages in selected first-round game configurations, which must not be read as per-version failure probabilities. A preserved tournament or client session can therefore conceal a failing submitted program when a fallback acts for it.
+
+## Drexel boundary
+
+This source supports an **iterative-code reliability** concern: feedback and revision opportunities do not guarantee monotone quality, and an aggregate slope can hide a bad intermediate version. It cannot establish Drexel's strict serial chain. Each round evaluates a sandboxed code submission in the arena; the paper gives no model-output-to-accepted-byte lineage in one identified continuing remote-access process, no two active in-image revisions, no independent remote-access task after each, and no endpoint defender record. A later benign study should preserve per-revision outcomes, rejected candidates, and whether a fallback rather than the new code supplied the observed result.

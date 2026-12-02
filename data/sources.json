@@ -5755,5 +5755,21 @@
     "published": "2026-11-27",
     "url": "https://arxiv.org/html/2611.36820v1",
     "note": "Defensive Android function-call-graph training augmentation; no compiled or executed variant. 163/372,576 parser-invalid functions but only 61/100 manually sampled parser-valid functions equivalent/near-equivalent. Selected Phi/Gemma graph-classifier accuracies are generator-sensitive, not endpoint rates. See docs/fcga-android-graph-rewrite-fidelity-boundary-2026-12-02.md."
+  },
+  {
+    "id": "FU-CATARENA-ICML-2026",
+    "publisher": "Proceedings of Machine Learning Research, ICML 2026",
+    "title": "CATArena: Evaluating Evolutionary Capabilities of Code Agents via Iterative Tournaments",
+    "published": "2026-07",
+    "url": "https://proceedings.mlr.press/v306/fu26a.html",
+    "note": "Peer-reviewed record for sandboxed iterative code-submission study. Full round, slope, fallback, and repetition methods audited at author v2 preprint. See docs/catarena-iterative-code-regression-boundary-2026-12-02.md."
+  },
+  {
+    "id": "FU-CATARENA-2026-V2",
+    "publisher": "Fu et al., original full author preprint, version 2",
+    "title": "CATArena: Evaluating Evolutionary Capabilities of Code Agents via Iterative Tournaments",
+    "published": "2026-01-30",
+    "url": "https://arxiv.org/html/2510.26852v2",
+    "note": "Four-round main sandbox code-submission chains; selected regression despite execution feedback, fitted growth slope rather than all-rounds survival, and per-action fallback after interface failure. No one-process remote-access revision/task chain. See docs/catarena-iterative-code-regression-boundary-2026-12-02.md."
   }
 ]
