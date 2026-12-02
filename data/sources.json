@@ -5995,5 +5995,21 @@
     "published": "2026-11-03",
     "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
     "note": "Authoritative broad 2028 AI-cyber and AI-powered-malware threat judgements, with scenario/forecast distinction; no observed two-revision same-process case or Drexel probability. See docs/ncsc-ai-malware-forecast-scope-2026-12-02.md."
+  },
+  {
+    "id": "XU-SKILLBRIDGE-2026",
+    "publisher": "Xu et al., arXiv",
+    "title": "SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects in Agent Skills",
+    "published": "2026-11-19",
+    "url": "https://arxiv.org/html/2611.26256",
+    "note": "Public agent-skill OS-contract study: 3,270 static screens, 175 selected comparable target-OS issue replays, 1,298 Linux/macOS budget candidates. Target-only reviewer-judged pass change does not establish cross-OS preservation or Drexel. See docs/skillbridge-cross-os-claim-boundary-2026-12-02.md."
+  },
+  {
+    "id": "XU-SKILLBRIDGE-ARTIFACT-2026",
+    "publisher": "TankTechnology / SkillBridge authors",
+    "title": "SkillBridge public research artifact, pinned commit ead20ae",
+    "published": "2026-11-19",
+    "url": "https://github.com/TankTechnology/SkillBridge/tree/ead20ae1720a3cdd03579f8bd183bad6ba1dd33c",
+    "note": "Released code and raw review/replay slice; README states paper-specific summary tables, figure renderers, raw execution archives, and private databases are outside the Git tree. Accessed 2026-12-02; see docs/skillbridge-cross-os-claim-boundary-2026-12-02.md."
   }
 ]

@@ -1,0 +1,19 @@
+# Agent skill portability: target-OS repair is not general adaptation
+
+2 December 2026, Advent Cybersecurity. Source-only audit of Xu et al.'s [original SkillBridge preprint](https://arxiv.org/html/2611.26256) and its [public artifact at commit `ead20ae`](https://github.com/TankTechnology/SkillBridge/tree/ead20ae1720a3cdd03579f8bd183bad6ba1dd33c). This is a benign agent-skill compatibility study, not a malware, endpoint-local inference, or live code-revision trial. No model, runner, benchmark, or defender was tested for this audit.
+
+## Population and outcome
+
+The authors collected **1,090** public agent skills represented across Linux, macOS, and Windows, yielding **3,270 skill–target-OS cases for static screening**. The result does not mean that 3,270 cases had comparable executed outcomes. Static analysis inspected instructions, package files, metadata, dependencies, and OS assumptions. Dynamic runs and agent-implemented root-cause review distinguished OS-caused failures from credentials, service, benchmark, and planning failures. The main before/after cohort is **175 selected, reviewed skill–OS issue pairs** with comparable target-task replays; **205** root-cause annotations reflect multiple causes for some cases.
+
+On that cohort, the authors report a reviewer-judged **target-task** pass rate of **30.6% before** and **38.4% after** repair, a **7.8 percentage-point** difference. At the **case** level, 44 improve, 111 are unchanged, and 20 have lower target-task pass counts after repair. The rate's task denominator must not be treated as 175 independent binary successes. These are selected, preidentified compatibility issues, and the reviewer is agent-implemented rather than a maintainer acceptance authority. The paper expressly does **not** consistently rerun previously passing OSes after repair, so it cannot establish package-wide cross-OS preservation. A direct-agent ablation on the same 175 packets reaches 37.4% after repair, limiting attribution of the aggregate improvement to the full workflow.
+
+The separate budget analysis uses **1,298 audited Linux/macOS validation candidates**, not the three-OS cohort. Static-guided selection finds 38 confirmed OS issues in 185 validations; the authors estimate that uniform random selection from the same reviewed-label universe would need about 865 validations for the same expected yield. Its cost/time estimates use a Linux runner proxy and model prices, excluding human review and machine rental. This is a retrospective triage comparison, not a universal search-cost ratio.
+
+The [pinned public repository](https://github.com/TankTechnology/SkillBridge/tree/ead20ae1720a3cdd03579f8bd183bad6ba1dd33c) contains pipeline code and raw review/replay directories, but its README says paper-specific summary tables, figure renderers, raw execution archives, and private databases are outside the Git working tree. The artifact therefore supports inspection of a released slice, not complete independent reconstruction of every reported outcome from this audit. We did not execute the code or recalculate the results.
+
+## Relevance to Drexel
+
+The transferable insight is a **measurement boundary**: a host label or a failed task is not by itself an OS root cause, and a target-OS repair can coincide with failures on other cases. A finite future environment matrix should record the actual OS/runtime, package and dependency contract, missing-service or credential exclusions, task-level verdict, and prior-environment preservation. It should keep target-only improvement separate from full cross-environment reliability.
+
+This study does not measure any Drexel clause: no custom model resident on an endpoint, no two model-caused executable revisions activated in one continuing remote-access process, no independent remote task after each activation, and no defender detection outcome. It supplies no probability for adaptation to arbitrary environments or universal invisibility.
