@@ -5651,5 +5651,21 @@
     "published": "source revision accessed 2026-12-02",
     "url": "https://github.com/neomjs/neo/blob/8dab77abc20d01de7988430291120c99aadaa1f0/test/playwright/e2e/grid/HeaderInlineProjectionNL.spec.mjs",
     "note": "Static test source binds to a page worker ID, issues multiple test-authored method patches, and checks UI/application state. It was not run for this audit. No model-authored serial remote-access revision trace. See docs/neo-neural-link-live-worker-patch-boundary-2026-12-02.md."
+  },
+  {
+    "id": "COGNICRYPT-PREPRINT-2026-V1",
+    "publisher": "Edwards and Eslamimehr, original arXiv preprint, version 1",
+    "title": "CogniCrypt: Synergistic Directed Execution and LLM-Driven Analysis for Zero-Day AI-Generated Malware Detection",
+    "published": "2026-03-10",
+    "url": "https://arxiv.org/html/2603.09044v1",
+    "note": "Screened, excluded quantitative lead. Table 4 states 2500 malicious/0 benign AI-generated samples, while Table 7 reports unequal binary accuracy/recall, precision below 100%, and ROC AUC. A mixed cohort may be unstated. Do not use 97.5% as a defender estimate. See docs/cognicrypt-metric-and-artifact-audit-2026-12-02.md."
+  },
+  {
+    "id": "COGNICRYPT-PROTOTYPE-2026-PINNED",
+    "publisher": "CogniCrypt authors, pinned first-party public repository",
+    "title": "CogniCrypt Prototype README",
+    "published": "source revision accessed 2026-12-02",
+    "url": "https://github.com/DrEslamimehr/CogniCrypt/blob/9fcd257e1e97b51267b04cb3c437e8bbd71bb1c5/README.md",
+    "note": "README calls public code a scaffold with heuristic fallbacks and no trained transformer classifier. Pinned tree lacks the paper's AI-Gen-Malware data and fold-level predictions. Does not reproduce the published detector score. See docs/cognicrypt-metric-and-artifact-audit-2026-12-02.md."
   }
 ]

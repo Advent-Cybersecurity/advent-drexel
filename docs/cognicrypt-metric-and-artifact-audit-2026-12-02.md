@@ -1,0 +1,19 @@
+# CogniCrypt: AI-malware detection metric and artifact audit
+
+2 December 2026, Advent Cybersecurity. Source-only review of the [original March 2026 preprint, version 1](https://arxiv.org/html/2603.09044v1) and its [public prototype repository at commit `9fcd257`](https://github.com/DrEslamimehr/CogniCrypt/tree/9fcd257e1e97b51267b04cb3c437e8bbd71bb1c5). We did not run its code or any defender, model, sample, or benchmark.
+
+## Internal metric conflict
+
+[Table 4](https://arxiv.org/html/2603.09044v1#S6.SS1.SSS1) describes the AI-Gen-Malware set as **2,500 malicious and zero benign** PE samples. The same evaluation section says it uses five-fold cross-validation and reports binary accuracy, precision, recall, F1, and ROC AUC. [Table 7](https://arxiv.org/html/2603.09044v1#S6.SS2) gives CogniCrypt **97.5% accuracy, 98.2% precision, 96.8% recall, and 0.993 ROC AUC** on that named set; it also gives nontrivial precision and AUC values for the baselines. The paper does not disclose a separate benign control cohort for Table 7.
+
+Under the stated all-positive labels, binary **accuracy must equal positive-class recall**, every nonempty predicted-positive group has **100% precision**, and ROC AUC lacks a negative class from which to compute a false-positive rate. These are definitional consequences, consistent with [scikit-learn's precision definition](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_score.html) and [ROC-AUC interface](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html). Thus Table 7 cannot be interpreted as standard binary metrics on Table 4's stated cohort. An omitted mixed evaluation set or a different metric convention could explain the discrepancy, but the public methods do not identify one. The reported 97.5% figure is therefore **not usable as a quantitative defender estimate** in Project Drexel.
+
+The paper's separate [soundness and relative-completeness argument](https://arxiv.org/html/2603.09044v1#S3.SS5) conditions on classifier correctness and a malicious path already ranking within the exploration budget. It supplies no unconditional guarantee of finding arbitrary adaptive code. These formal conditions should not be converted into an endpoint detection probability.
+
+## Public artifact boundary
+
+The [pinned repository README](https://github.com/DrEslamimehr/CogniCrypt/blob/9fcd257e1e97b51267b04cb3c437e8bbd71bb1c5/README.md) calls the implementation a **prototype** and a **scaffold**. It says its fallback path uses dummy constraints, deterministic path scores, and a simple reward table; a trained transformer classifier is not included and would require user training. The pinned public tree contains code but no AI-Gen-Malware benchmark, trained model, predictions, confusion matrices, or fold assignments. This is narrower than the preprint's statement that code, trained models, and dataset *will* be made available upon publication. The repository does not let a reader reproduce Table 7 as reported. This is an artifact-availability observation as of 2 December 2026, not a claim that no private evaluation exists.
+
+## Drexel use
+
+Keep CogniCrypt as a **screened, excluded quantitative lead**. It illustrates a proposed defender-side combination of path exploration and learned prioritization but supplies neither a reliable AI-malware detection number from the stated data nor a live, version-specific endpoint alert/block result. A future paper can revisit it if a clarified mixed test set, fold-level predictions, model weights, and executable evaluation protocol become public. It does not alter the fixed 31-case Drexel ledger or the finding that no reviewed public unit joins two model-caused active revisions in one continuing remote-access process with independent after-each remote task completion.
