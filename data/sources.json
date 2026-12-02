@@ -5835,5 +5835,29 @@
     "published": "accessed 2026-12-02",
     "url": "https://docs.langchain.com/oss/python/deepagents/interpreters",
     "note": "Documents thread-mode WebAssembly guest state across eval calls, checkpointed snapshots, and narrow default capabilities with opt-in bridges. A LangGraph thread is not an OS process identity; versioned remote-task evidence absent. See docs/langchain-interpreter-guest-code-and-process-boundary-2026-12-02.md."
+  },
+  {
+    "id": "BARADARAN-WASMCHECKER-SANER-2026",
+    "publisher": "SANER 2026 Research Track conference record",
+    "title": "Reusing Legacy Code in Wasm: Key Challenges of Compilation and Code Semantics Preservation",
+    "published": "2026-03-18",
+    "url": "https://conf.researchr.org/details/saner-2026/saner-2026-papers/20/Reusing-Legacy-Code-in-Wasm-Key-Challenges-of-Compilation-and-Code-Semantics-Preserv",
+    "note": "Venue record for a selected C/C++ native-to-Wasm build and semantics study; full denominators audited in original arXiv manuscript. See docs/wasm-portability-and-trace-repair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "BARADARAN-WASMCHECKER-2024-V1",
+    "publisher": "Baradaran et al., original author manuscript",
+    "title": "Reusing Legacy Code in WebAssembly: Key Challenges of Cross-Compilation and Code Semantics Preservation",
+    "published": "2024-12-28",
+    "url": "https://arxiv.org/html/2412.20258v1",
+    "note": "WasmChecker builds 99/115 selected projects after build-setting transformations and reports 226 native/Wasm differences across 5,862 executable tests in two cohorts, with 220 manually classified true; not arbitrary-host portability. See docs/wasm-portability-and-trace-repair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "HUANG-WASMMEND-2026-V2",
+    "publisher": "Huang et al., author preprint, version 2",
+    "title": "Reasoning from Traces: Divergence-Guided Agentic Repair of WebAssembly Discrepancies",
+    "published": "2026-10-28",
+    "url": "https://arxiv.org/html/2608.05521v2",
+    "note": "Trace-guided model agents repair selected known native/Wasm test discrepancies; 114 cases and three-run rates, with one model's trace localization reused across repair arms. Offline test-defined fixes are not live serial process updates. See docs/wasm-portability-and-trace-repair-boundary-2026-12-02.md."
   }
 ]
