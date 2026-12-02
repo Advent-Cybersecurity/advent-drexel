@@ -5875,5 +5875,21 @@
     "published": "accessed 2026-12-02",
     "url": "https://github.com/WillEhrendreich/SageFs/blob/dd09e945cc62db1b3749249f18212036b5009bf2/SageFs.Tests/RunAppDeltaTests.fs",
     "note": "Test source checks new-body response, unchanged worker PID, retained state, and three-save eligible delta chain; tests not run in this review and model authorship is not documented. See docs/sagefs-patch-invocation-and-process-boundary-2026-12-02.md."
+  },
+  {
+    "id": "RAAFAY-BAYESIAN-INTENT-LATTICE-JOURNAL-2026",
+    "publisher": "Computers & Security, publisher preview and abstract",
+    "title": "Beyond Patterns: A Bayesian Intent Lattice for Metamorphic Malware Detection",
+    "published": "2026-07-31",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0167404826002683",
+    "note": "Publisher reports controlled synthetic-tier classifier results and MOTIF feature-space perturbations, not full binary-level live endpoints; full methods/results and claimed released artifact bundle were not accessible in this review. Excluded from quantitative Drexel synthesis. See docs/dynamic-detection-source-screen-2026-11-28.md."
+  },
+  {
+    "id": "RAAFAY-BAYESIAN-INTENT-LATTICE-SSRN-2026",
+    "publisher": "Raafay, earlier author-posted SSRN record",
+    "title": "Beyond Patterns: A Bayesian Intent Lattice for Metamorphic Malware Detection",
+    "published": "2026-05-15",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6767054",
+    "note": "Earlier conceptual preprint record; does not supply the later journal publisher's 6,000-variant and MOTIF empirical results. See docs/dynamic-detection-source-screen-2026-11-28.md."
   }
 ]
