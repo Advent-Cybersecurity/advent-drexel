@@ -8,6 +8,8 @@ A purpose-built runtime can apply serial executable changes to a running network
 
 [UpStare](upstare-active-stack-update-boundary-2026-12-02.md) is an additional active-stack comparator. Its reconstructed frames offer a prepared-runtime route to displacing old code, and its 13 vsFTPd release transitions expose manual state work. The article does not supply a single uninterrupted-process sequence with independent client outcomes after each transition, so a later manuscript should present it as mechanism evidence rather than a full serial-task observation.
 
+[CURE](cure-automated-state-mapping-boundary-2026-12-02.md) can be used to frame partial automation of state transfer from known release pairs and tests. A future paper should identify that its 88.7% is a selected, repeated-run average over 15 validated transitions, with an explicit zero-success transition and fallback candidate points. It does not measure model authoring, the cost of an endpoint-local proposal loop, or two accepted version-linked remote tasks in one process.
+
 The [31-case purposive ledger](claim-chain-coverage-and-bottlenecks-2026-11-28.md) still has no documented or first-party-reported after-each remote result for that complete chain. Its row counts cannot estimate prevalence or a failure probability. Later classical comparators do not silently expand its denominator. The strongest defensible conclusion remains **component mechanism feasibility with an unmeasured conjunction**.
 
 ## Proposed placement in a later manuscript

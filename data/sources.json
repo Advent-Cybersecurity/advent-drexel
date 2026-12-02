@@ -5427,5 +5427,13 @@
     "published": "2009",
     "url": "https://www.usenix.org/legacy/event/usenix09/tech/full_papers/makris/makris.pdf",
     "note": "UpStare reconstructs active C call stacks under prepared runtime and reports 13 vsFTPd release transitions plus one PostgreSQL transition. The paper does not disclose one uninterrupted process timeline or an independent client task after each transition; manual mappings/initialization and update-safety limits remain. No model authoring or defender result. See docs/upstare-active-stack-update-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ZHAO-CURE-DYNAMIC-PATCH-2016",
+    "publisher": "Zhao et al., original APSEC 2016 conference paper",
+    "title": "CURE: Automated Patch Generation for Dynamic Software Update",
+    "published": "2016",
+    "url": "https://cs.nju.edu.cn/changxu/1_publications/16/APSEC16_04.pdf",
+    "note": "Known developer versions and tests feed automatic update-point/state-transformer selection. 28 prepared release transitions but live-update success comparison validates 15 FtpServer/Empire-db transitions; 88.7% is a selected-transition repeated-run average, with a zero-success transition and candidate-point fallbacks. No model-authored code or two accepted revisions with after-each remote results in one process. See docs/cure-automated-state-mapping-boundary-2026-12-02.md."
   }
 ]
