@@ -5411,5 +5411,13 @@
     "published": "2026-08-28",
     "url": "https://github.com/alex-zagorianos/local-llm-agentic-bench/tree/572f6cf95ebf2ed88874cc7a368be021a2aa3146",
     "note": "Locally served coding agent on Windows RTX 5060/3070 8-GB-VRAM rigs with 32-40 GB system RAM. Corrected headline 11/11 is tests on one repository task, not independent tasks; July retest retracts June reasoning conclusion and finds pre-green seed and grader errors. Published main harness remains June snapshot. No co-resident remote-access code or live serial revisions. See docs/zagorianos-local-coding-agent-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MICROSOFT-CYBERSTRIKE-LINUX-2026-12",
+    "publisher": "Microsoft Security Research, original incident analysis",
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "published": "2026-12-01",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "note": "One ISP intrusion linked to a CyberStrikeAI console has defender-observed rapid tool and route adjustments, but the report cannot attribute particular actions to AI or show same-process implant code revisions. Seven further intrusions are pattern comparisons, not console-linked. Defender for Endpoint alerts occurred with variable timing; no Drexel detection rate. See docs/microsoft-cyberstrike-field-adaptation-boundary-2026-12-02.md."
   }
 ]
