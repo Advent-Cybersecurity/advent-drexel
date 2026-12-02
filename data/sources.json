@@ -5787,5 +5787,13 @@
     "published": "2026-06-12",
     "url": "https://arxiv.org/html/2601.22436v3",
     "note": "Four frozen-backbone external-memory agent frameworks with controlled raw/condensed-experience interventions. Generic memory utility can coexist with weak sensitivity to its semantic content. A800/API inference, no live code revisions or resident remote tasks. See docs/experience-faithfulness-environment-adaptation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LYU-BRA-REPAIR-2026-V1",
+    "publisher": "Lyu et al., original author preprint, version 1",
+    "title": "Where Should a Stuck Agent Spend Its Next Tokens? Causal Attribution of Inference-Time Resources",
+    "published": "2026-10-20",
+    "url": "https://arxiv.org/html/2610.28834v1",
+    "note": "Factorial one-revision repairs at 194 function and 126 repository failed checkpoints. Reference-derived specification improves held-out pass fraction more than retrieved code or public-test feedback in selected arms, but oracle information is not a deployable acquisition method; no serial live revisions. See docs/fixed-failure-repair-information-boundary-2026-12-02.md."
   }
 ]
