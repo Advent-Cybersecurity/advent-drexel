@@ -10,6 +10,8 @@ The public case study does not identify an actor, malware family, affected incid
 
 The same [Mandiant report's case study 2](https://cloud.google.com/security/resources/ai-risk-and-resilience-2026) describes a different arrangement: an attacker used LLMs on a compromised cloud VM to iteratively debug and improve offensive tooling during an intrusion. That is live, AI-assisted operator development in attacker-controlled infrastructure. The report does not present it as an autonomous model loop inside a deployed implant.
 
+**2 December 2026 recheck.** Case study 4 additionally asserts that certain static signatures and standard behavioral alerts were avoided. The public text gives no named product or policy, event/alert record, observation window, or all-attempt denominator. This is a reported outcome in an undisclosed campaign, not a quantified defender miss rate. It also gives no identified continuing process or two independent tasks tied to active executable-code versions. The separate case study 2 must not be used to fill those fields. See the [post-ledger near-join matrix](post-ledger-joined-evidence-matrix-2026-12-02.md).
+
 ## Two checks on terminology
 
 | Original investigation | What it establishes | What it does not establish |

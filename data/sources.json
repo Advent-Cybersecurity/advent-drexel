@@ -237,7 +237,7 @@
     "published": null,
     "publication_month": "2026-09",
     "url": "https://cloud.google.com/security/resources/ai-risk-and-resilience-2026",
-    "note": "The report labels itself September 2026 but does not give an exact publication day. Case study 4 asserts local AI-driven malware changes in campaigns without publishing a sample or trace."
+    "note": "The report labels itself September 2026 but does not give an exact publication day. Case 4 asserts embedded-model, host-conditioned command-string changes in campaigns without publishing a sample, model trace, executable-version/process/task chain, or named defender denominator; case 2 is a separate live-cloud co-debugging incident. See docs/local-model-claim-audit.md."
   },
   {
     "id": "GTIG-AUTONOMY-2026",
