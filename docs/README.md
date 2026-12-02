@@ -17,6 +17,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [ARTEX campaign self-assessment boundary](artex-campaign-self-assessment-boundary-2026-12-02.md) | Separates external-agent task status, a contradicted success finding, and a colocated backdoor from model-caused resident revision. |
 | [Spell self-programmed execution boundary](spell-self-programmed-execution-boundary-2026-12-02.md) | Separates model-completion code for agent orchestration from a versioned target payload and per-version remote results. |
 | [Locals Mac agent-budget boundary](locals-mac-agent-budget-boundary-2026-12-02.md) | Interprets selected local 4B coding-agent outcomes, concurrent throughput, caching, and GPU memory without assuming endpoint portability. |
+| [Talos AI-analysis visibility boundary](talos-ai-analysis-visibility-boundary-2026-12-02.md) | Separates metadata hunting and paired LLM analyst-verdict shifts from configured endpoint detection after active code revision. |
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |

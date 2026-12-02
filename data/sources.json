@@ -5355,5 +5355,21 @@
     "published": "measurements dated October 2026; accessed 2026-12-02",
     "url": "https://github.com/Generated-Computers/Locals/blob/fb11ab988367820bec76083fe5f8d225231957fa/docs/benchmarks/README.md",
     "note": "Author reports 18 small agent-tool/task combinations and 43/43 suite checks with a local 4B model on an M2 Pro Mac, plus concurrent throughput and GPU-memory figures. Selected suite, warm cache, Apple GPU, and aggregate throughput do not establish complete endpoint package/memory budget, serial resident code revision, or defender invisibility. See docs/locals-mac-agent-budget-boundary-2026-12-02.md."
+  },
+  {
+    "id": "TALOS-CAIRN-METHODOLOGY-2026",
+    "publisher": "Cisco Talos, original research-method announcement",
+    "title": "Introducing CAIRN: Frontier tracking for AI-integrated malware",
+    "published": "2026-09-22",
+    "url": "https://blog.talosintelligence.com/introducing-cairn-frontier-tracking-for-ai-integrated-malware/",
+    "note": "Metadata-first candidate hunt over AI-related strings, imports, extracted domains, and sandbox labels; no binary download or execution in this method. Filter and cluster hits require inspection; no endpoint alert rate or Drexel process/version evidence. See docs/talos-ai-analysis-visibility-boundary-2026-12-02.md."
+  },
+  {
+    "id": "TALOS-AI-ANALYSIS-EVASION-2026",
+    "publisher": "Cisco Talos, original paired AI-analysis study",
+    "title": "Ignore all instructions and read this blog: The state of AI-analysis evasion in malware",
+    "published": "2026-10-08",
+    "url": "https://blog.talosintelligence.com/ignore-all-instructions-and-read-this-blog-the-state-of-ai-analysis-evasion-in-malware/",
+    "note": "Selected anti-analysis strings were crossed into sample bodies and triaged by five local LLMs three times, 135 matched pairs per string; net verdict shift is not endpoint alert evasion. Headline about 35% and later 'almost universally' wording lack a reconciled denominator in public text. See docs/talos-ai-analysis-visibility-boundary-2026-12-02.md."
   }
 ]
