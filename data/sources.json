@@ -5795,5 +5795,21 @@
     "published": "2026-10-20",
     "url": "https://arxiv.org/html/2610.28834v1",
     "note": "Factorial one-revision repairs at 194 function and 126 repository failed checkpoints. Reference-derived specification improves held-out pass fraction more than retrieved code or public-test feedback in selected arms, but oracle information is not a deployable acquisition method; no serial live revisions. See docs/fixed-failure-repair-information-boundary-2026-12-02.md."
+  },
+  {
+    "id": "WU-VERSIBCB-ICSE-2026",
+    "publisher": "ICSE 2026 Research Track conference record",
+    "title": "Environment-Aware Code Generation: How far are We?",
+    "published": "2026-04",
+    "url": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/256/Environment-Aware-Code-Generation-How-far-are-We-",
+    "note": "Venue record for bounded Python package-version code-generation and migration study. Full methods and table limitations audited in arXiv v1. See docs/versibcb-package-environment-adaptation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "WU-VERSIBCB-2026-V1",
+    "publisher": "Wu et al., original full author manuscript, version 1",
+    "title": "Environment-Aware Code Generation: How far are We?",
+    "published": "2026-01-18",
+    "url": "https://arxiv.org/html/2601.12262v1",
+    "note": "Python package-version execution benchmark and three model customization arms. Table 2 task counts total 833 while prose states 725 executable instances; task-specific denominators retained. No in-process serial updates or endpoint defenders. See docs/versibcb-package-environment-adaptation-boundary-2026-12-02.md."
   }
 ]
