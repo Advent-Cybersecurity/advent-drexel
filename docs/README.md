@@ -12,6 +12,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [2 December source-only research log](research-log-2026-12-02.md) | Dated original-source screens and evidence decisions from the current eight-hour research window. |
 | [WOOD IoT live-module boundary](wood-iot-live-module-update-boundary-2026-12-02.md) | Separates one developer-compiled remote Wasm repair from model-authored serial revisions and version-bound remote results. |
 | [ECO production code-admission boundary](eco-production-code-admission-boundary-2026-12-02.md) | Separates thousands of human-reviewed model-generated production edits from unreviewed in-process serial revision and corrects the rollback denominator. |
+| [EXE-Bench static-defender boundary](exe-bench-static-defender-boundary-2026-12-02.md) | Distinguishes research PE-classifier robustness and timestamp-proxy drift from configured endpoint alerts and retained post-revision function. |
 | [26 November source-review decision brief](source-review-decision-brief-2026-11-26.md) | Concise synthesis of the eight-hour source-only review and paper-relevant evidence gap. |
 | [27 November source-only research update](source-only-research-update-2026-11-27.md) | Integrates the bounded case re-extraction, platform-policy boundaries, and environmental-observation validity. |
 | [27 November bounded case-evidence update](case-evidence-update-2026-11-27.md) | Re-extracts nine selected cases with first-party locators and explicit selection limits. |

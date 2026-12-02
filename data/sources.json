@@ -5315,5 +5315,13 @@
     "published": "2026-07",
     "url": "https://www.usenix.org/system/files/osdi26-lin-hannah.pdf",
     "note": "Production model-authored C++ optimization uses fine-tuned Gemini Pro 1.0 via Vertex AI, tests, model self-review, human code-owner approval, rollout, and monitoring. More than 6,400 submitted commits with <0.5% rollback are post-admission outcomes, not all-candidate success. Candidate categories include substantial rejections. Deployment is via commits/binaries rather than in-process serial revision. See docs/eco-production-code-admission-boundary-2026-12-02.md."
+  },
+  {
+    "id": "EXE-BENCH-2026",
+    "publisher": "Original author preprint, arXiv:2607.24177v1",
+    "title": "EXE-Bench: Ranking the Tradeoffs of AI-based Windows Malware Detectors for Real-World Usability",
+    "published": "2026-07-27",
+    "url": "https://arxiv.org/pdf/2607.24177v1",
+    "note": "Compares 30 static Windows PE research classifiers across same-study performance, timestamp-proxy temporal analysis, selected file perturbations, and CPU inference cost. Not a configured EDR alert/block outcome or live two-revision process result. Sparse first-seen metadata forces alterable PE timestamps; no independent per-variant function check disclosed. See docs/exe-bench-static-defender-boundary-2026-12-02.md."
   }
 ]
