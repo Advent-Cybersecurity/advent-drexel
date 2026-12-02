@@ -5971,5 +5971,21 @@
     "published": "2026-09-27",
     "url": "https://arxiv.org/html/2609.33812",
     "note": "584 fresh benign coding-agent runs across three designs on one prediction task; intensive 52-run pairings expose score variance, rule-violating high scores, and later-year transfer. Hosted endpoints, no resident code revision or malware outcome. See docs/repeated-run-variation-and-compliance-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MICROSOFT-TYPEAGENT-WORKFLOWS-FE7553E-2026",
+    "publisher": "Microsoft TypeAgent, pinned first-party architecture documentation",
+    "title": "Provider-owned workflows",
+    "published": "accessed 2026-12-02",
+    "url": "https://github.com/microsoft/TypeAgent/blob/fe7553e832b75a7de4dfe1e7d0a8d52a87209627/ts/docs/architecture/workflows/workflows.md",
+    "note": "Saved model-written provider scripts and in-place repair are distinct from fresh trusted authorization and a trace of two live model-caused versions. See docs/typeagent-versioned-macro-guest-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MICROSOFT-TYPEAGENT-MACROS-FE7553E-2026",
+    "publisher": "Microsoft TypeAgent, pinned first-party architecture documentation",
+    "title": "Checked program macros",
+    "published": "accessed 2026-12-02",
+    "url": "https://github.com/microsoft/TypeAgent/blob/fe7553e832b75a7de4dfe1e7d0a8d52a87209627/ts/docs/architecture/workflows/macros.md",
+    "note": "Checked/approved versioned programs can reuse worker processes, while each invocation creates a fresh QuickJS guest context; synthetic qualification is not a live serial remote-access result. See docs/typeagent-versioned-macro-guest-boundary-2026-12-02.md."
   }
 ]
