@@ -5323,5 +5323,13 @@
     "published": "2026-07-27",
     "url": "https://arxiv.org/pdf/2607.24177v1",
     "note": "Compares 30 static Windows PE research classifiers across same-study performance, timestamp-proxy temporal analysis, selected file perturbations, and CPU inference cost. Not a configured EDR alert/block outcome or live two-revision process result. Sparse first-seen metadata forces alterable PE timestamps; no independent per-variant function check disclosed. See docs/exe-bench-static-defender-boundary-2026-12-02.md."
+  },
+  {
+    "id": "UNIT42-NEURAL-OVERRIDE-2026",
+    "publisher": "Palo Alto Networks Unit 42, original recovered-sample analysis",
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "published": "2026-12-02",
+    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+    "note": "Recovered source shows hosted-model selection of existing commands, a local-model path, and a function that asks an LLM to overwrite its source file. Six build-table rows (prose says five successive builds) are separate artifacts; many listed functions are stubs. No demonstrated response-to-loaded-code, same-process two-revision remote-task chain or case-specific defender outcome. See docs/neural-override-self-write-versus-active-code-2026-12-02.md."
   }
 ]

@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-02",
+  "case_id": "NEURAL_OVERRIDE_UNIT42_2026",
+  "source_ids": ["UNIT42-NEURAL-OVERRIDE-2026"],
+  "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+  "selection": "New close first-party field-source case after the fixed 31-case November ledger. Do not add this row to that prior denominator.",
+  "claim_tested": "Two distinct model-caused executable revisions active in one identified continuing remote-access process, with an independent remote task result after each.",
+  "field_order": [
+    "model_placement",
+    "model_to_code_authorship",
+    "response_to_artifact_lineage",
+    "code_activation",
+    "process_continuity",
+    "two_distinct_active_revisions",
+    "remote_result_after_each_revision",
+    "defender_telemetry"
+  ],
+  "field_status": [
+    "reported",
+    "mechanism",
+    "not_reported",
+    "not_reported",
+    "not_reported",
+    "not_reported",
+    "not_reported",
+    "not_reported"
+  ],
+  "status_reference": "Use the definitions in data/remaining-case-extraction-2026-11-28.json; not_reported describes accessible evidence, not observed failure.",
+  "basis": "Unit 42 reports an OpenRouter-backed fixed-command planner, a source-level local-model fallback, a function that asks an LLM to overwrite its own source file, and a table of separate recovered build artifacts. No specific model response, new-file hash, active-code reload, same-process lineage, or per-version independent remote task is published. Six table rows coexist with prose calling them five successive builds; last row reverts to v3-labelled code.",
+  "decisive_limit": "A source-file self-write mechanism and separate operator builds do not document two model-authored active revisions in one live remote-access process. See docs/neural-override-self-write-versus-active-code-2026-12-02.md."
+}
