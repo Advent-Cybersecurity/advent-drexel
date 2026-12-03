@@ -6699,5 +6699,13 @@
     "published": "2026-09",
     "url": "https://ipads.sjtu.edu.cn/zh/publications/sosp26-chen.pdf",
     "note": "Capability-profiled skill compilation, feedback-guided skill-variant revisions, and code-template promotion across selected benign tasks. Final evaluation compares ten models and four harnesses, mostly on one provisioned Mac Mini; environment binding varies two document skills. No two executable payload revisions in one identified remote-access process or after-each remote task. See docs/skillvm-target-aware-optimization-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LYU-COAGENT-ONLINE-TOOL-GROWTH-2026",
+    "publisher": "Lyu et al., arXiv preprint v1",
+    "title": "CoAgent: Concurrency Control for Multi-Agent Systems",
+    "published": "2026-06-13",
+    "url": "https://arxiv.org/html/2606.15376",
+    "note": "Prepared ToolSmith/Worker middleware grows 25 constrained tools over 71 selected AIOpsLab tasks and reports 63/71 versus 45/71 passes; a separate 100-trial contention evaluation has five missed conflict judgments. Hosted models and 125-GiB server, no OS-process or active-payload revision witness. See docs/coagent-online-tool-and-state-boundary-2026-12-02.md."
   }
 ]
