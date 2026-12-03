@@ -1,0 +1,13 @@
+# Agent recovery in public reports: exercised mechanisms are not measured success rates
+
+2 December 2026, Advent Cybersecurity. Source-only reading of Hapuarachchi's [original arXiv study](https://arxiv.org/html/2611.27090v1) and its stated [replication deposit](https://doi.org/10.5281/zenodo.24122560). This is a systematic review of agent harness and runtime **recovery**, not a model-generated code update, malware, remote-access, or endpoint-defender experiment. We did not run its scripts or re-code its cases.
+
+## Denominators and evidence ladder
+
+The author froze a protocol before searching, then selected 12 persistent agent runtimes, 26 coding-agent harnesses, and 12 research runtimes. The cutoff was 9 November 2026. A mechanism's levels run from not found through documented, demonstrated, evaluated, and exercised in an attributable real run. Production evidence has a separate six-level ladder; vendor claims and self-descriptions have caps. Two model-based coding passes agreed on 298/400 mechanism labels, and 131 disagreements were adjudicated. The author reports later verification of 87 required high-stakes/disputed items plus 30 sampled agreements, with 10 labels changed; the final author check is not an independent second human coder. A missing label means no public evidence found under the bounded search, not that the mechanism was absent.
+
+For 128 selected real-use reports of recovery mechanisms, **19 describe full recovery, 54 partial recovery, 45 failure, and 10 unclear outcomes**. The study says checkpoint/resume had 1 full recovery among 27 reports and rollback/undo 1 among 15. These counts are public incident/report descriptions, **not prospective success or failure probabilities**: 98/128 real-use labels rely only on operator GitHub issues, which preferentially surface problems. The reports span different mechanisms and systems rather than 128 independent trials of one defined update protocol.
+
+## Drexel relevance
+
+The study supports a methodological caution: a published rollback feature, a passing benchmark, a retained actor state, and an operator's complete restoration are different claims. In a future benign serial-update study, a failed candidate must have a recorded prior active version, an explicit rollback event, independent subsequent function, and process-instance lineage. A returned success flag or surviving session is insufficient. The paper does not provide a Drexel reliability estimate, validate any local-model resource envelope, or establish a defender outcome. Its strongest transferable contribution is the evidence ladder and the refusal to convert biased reports into an operational rate.

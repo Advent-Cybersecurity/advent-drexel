@@ -6227,5 +6227,13 @@
     "published": "accessed 2026-12-02; original file date not verified",
     "url": "https://github.com/ninjahawk/hollow-agentOS/blob/2711e198db1cc7f5d16322ac7a741f66e1979673/agents/daemon.py",
     "note": "Separately imports dynamic .py callables at startup and every five daemon cycles. No published per-call active-version and process-identity lineage. See docs/hollow-local-tool-metadata-activation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "HAPUARACHCHI-AGENT-RECOVERY-2026",
+    "publisher": "Hapuarachchi, original arXiv preprint",
+    "title": "Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50 AI Agent Harnesses and Runtimes",
+    "published": "2026-11-20",
+    "url": "https://arxiv.org/html/2611.27090v1",
+    "note": "Frozen-protocol review of 50 selected agent systems and 128 public real-use recovery reports; 19 full, 54 partial, 45 failed, 10 unclear. Issue-report selection makes outcomes unsuitable as prospective failure rates. No Drexel update or defender measurement. See docs/agent-recovery-public-evidence-boundary-2026-12-02.md."
   }
 ]
