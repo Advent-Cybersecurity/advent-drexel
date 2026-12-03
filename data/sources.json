@@ -6323,5 +6323,21 @@
     "published": "available 2026-12-02; repository has one commit",
     "url": "https://github.com/v587su/Healer/tree/35e7bdcc197584d2bbc8309b73a4c37534da5035",
     "note": "Read-only source inspection: error handler executes generated snippet via Python exec and returns a state delta; tester creates a fresh Python subprocess for each case. Runner/README expose four benchmark paths but no LiveCodeBench path for manuscript's added 47-case control. No code executed. See docs/healer-runtime-state-versus-code-revision-2026-12-02.md."
+  },
+  {
+    "id": "MALSPARK-MALICIOUS-GGUF-2026",
+    "publisher": "Düzgün, Malspark, original first-party static scan and sample analysis",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
+    "published": "2026-11-27",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "note": "Original headline calls 2,428 downloads victims; body correctly says downloads are not people/infections. Static screening of 3,273,389 public repositories yielded five reviewed model repositories. Two files carried the same recovered Windows program, with separate template changes; no victim execution, local model-driven payload revision, or two-version remote-access chain documented. See docs/malicious-model-file-versus-local-adaptive-payload-2026-12-02.md."
+  },
+  {
+    "id": "ROOT0NE-GGUF-RADAR-2026",
+    "publisher": "Root0ne/Malspark, first-party research tool repository",
+    "title": "GGUF Radar",
+    "published": "accessed 2026-12-02",
+    "url": "https://github.com/Root0ne/gguf-radar/tree/df885d6df5a831d82c309687c3b2fe7e3f044b2d",
+    "note": "Repository describes static checks of model files and templates without executing them. It supports the first-party scan method, not a field infection count or any local model-authored active payload revision. Not run for this source review. See docs/malicious-model-file-versus-local-adaptive-payload-2026-12-02.md."
   }
 ]
