@@ -640,6 +640,8 @@ A [two-precision error-routing preprint](https://arxiv.org/abs/2611.16478) teste
 
 ## Detailed audits
 
+The [FLAWED patch-outcome audit](flawed-complex-patch-oracle-boundary-2026-12-02.md) adds a selected, offline complex-repair comparison: a reported 26.0% of classified attempts fixed the selected issue while preserving other behavior, under primarily model-based grading with sampled human checks. It motivates an independent per-version regression oracle but supplies no two-version live-process or Drexel success rate.
+
 [Joint model and CPU-runtime audit](joint-model-runtime-efficiency-audit-2026-11-11.md) · [Second architecture audit](frontier-architecture-research-2026-11-13-round2.md) · [Second CPU audit](frontier-cpu-runtime-research-2026-11-13-round2.md) · [Quality audit](frontier-quality-research-2026-11-13.md) · [Complementary breakthrough-hypothesis audit](model-efficiency-breakthrough-hypotheses-2026-11-11.md) · [Mixed-precision CPU protocol](mixed-precision-cpu-study-protocol-2026-11-11.md) · [Repeated-revision audit](repeated-revision-evidence-audit.md) · [Second source pass](repeated-revision-followup-2026-11.md) · [Feasibility ledger](feasibility-evidence-2026-11.md) · [Guan paper audit](guan-2026-paper-audit.md) · [PROMPTFLUX case file](promptflux-case-file.md) · [Runtime-AI audit](runtime-ai-evidence-audit.md) · [Local-model claim audit](local-model-claim-audit.md) · [Two-hour source audit](agent-research-notes-2026-11-10.md)
 
 ## Update log

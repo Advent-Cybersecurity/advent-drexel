@@ -6771,5 +6771,21 @@
     "published": "2026-11-03",
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents",
     "note": "Describes supported local-agent and MCP inventory on eligible onboarded endpoints. A process-based inventory entry does not prove prompt use or AI-service access; no sensitivity denominator for arbitrary custom runtimes or Drexel. See docs/local-model-observability-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MIERCZUK-MICHAELS-HOODLET-FLAWED-2026",
+    "publisher": "Mierczuk, Michaels, and Hoodlet; 1Password Off-by-1 Labs original research paper, October revision",
+    "title": "LLM-Generated Patches for Complex, Novel Vulnerabilities are Often F.L.A.W.E.D.",
+    "published": "2026-10-26",
+    "url": "https://1password.com/files/resources/frontier-models-vulnerability-patches-flawed.pdf",
+    "note": "Six selected complex vulnerability/codebase pairs, two remotely served frontier agents, 6,480 candidate patch attempts, 400 lookup-flagged exclusions, and 6,080 classified attempts. Equal-weight S1 clean-fix 26.0%, S2 behavior-changing fix 20.1%, primarily model-judged with sampled human review and 65.9% exact five-way agreement. No live same-process revision or Drexel success denominator. See docs/flawed-complex-patch-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ONEPASSWORD-FLAWED-PINNED-RELEASE-2026",
+    "publisher": "1Password Off-by-1 Labs first-party repository",
+    "title": "FLAWED harness and dataset manifest at pinned commit",
+    "published": "2026-08-04",
+    "url": "https://github.com/1P-Security-Research/FLAWED/tree/2d3d15693b155873709bcf0daa247c2f0221d694",
+    "note": "Public harness tree and linked large per-campaign archives were inventoried read-only; archives and executable harness were not downloaded or run. See docs/flawed-complex-patch-oracle-boundary-2026-12-02.md."
   }
 ]
