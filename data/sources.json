@@ -6931,5 +6931,13 @@
     "published": "2026-04-08",
     "url": "https://arxiv.org/html/2604.06599v1",
     "note": "Static Windows PE classifier over five monthly windows and three FPR points; ASR is conditional on the intersection of clean malware detected by every compared model (Table 2 cells 54-541). Matched feature and binary robustness do not transfer across tested challenge classes; no live EDR, model-authored serial payload code, or after-each remote task. See docs/drift-adaptive-static-detector-threat-pair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "YU-SELF-IMPROVEMENT-MEMORY-2026-V2",
+    "publisher": "Yu et al.; original arXiv preprint",
+    "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+    "published": "2026-11-29 (v2); checked 2026-12-02",
+    "url": "https://arxiv.org/html/2611.18856",
+    "note": "Executable agent-harness optimization across selected compatible benchmark/model interfaces. An Opus-evolved harness initially scores below Gemini's seed in all four tested domains; ten paired coding source runs show a 2.36-point mean SIM continuation advantage. Separate episodes, fixed policy weights, no local custom model, same-process remote-access lineage, or defender outcome. See docs/self-improvement-memory-model-and-task-transfer-2026-12-02.md."
   }
 ]
