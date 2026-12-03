@@ -6643,5 +6643,21 @@
     "published": "2026-09-27",
     "url": "https://arxiv.org/html/2609.33870",
     "note": "Paired base/novel terminal tasks preserve instruction and grader, but are fresh runs on curated solvable changes. Seven-model average base-to-novel gaps and Qwen3-8B novelty-training gains are not arbitrary-host, resident-code, or remote-access results. See docs/agni-environmental-novelty-and-adaptation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "JIA-ORACLE-STATE-AGENT-FAILURE-2026",
+    "publisher": "Jia et al., ACL REALM 2026 workshop proceedings",
+    "title": "Causal Decomposition of LLM Agent Failure via Oracle-State Intervention",
+    "published": "2026-10-29",
+    "url": "https://aclanthology.org/2026.realm-1.6.pdf",
+    "note": "Post-failure oracle-state intervention and continuously managed state on WebArena. Main Qwen recovery N=120; matched self-generated versus external-oracle success N=210. Privileged remote oracle and mixed cohort sizes limit transfer; ACL metadata abstract and PDF differ on headline range. See docs/jia-oracle-state-and-recovery-boundary-2026-12-02.md."
+  },
+  {
+    "id": "RONG-ADAPTAGENT-REPOSITORY-ADAPTATION-2026",
+    "publisher": "Rong et al., Proceedings of the ACM on Software Engineering, ISSTA 2026",
+    "title": "AdaptAgent: A Multi-agent, Domain-Guided Reasoning Framework for Code Adaptation",
+    "published": "2026-10",
+    "url": "https://dl.acm.org/doi/pdf/10.1145/3832284",
+    "note": "GPT-4o framework produces one repository adaptation patch. Test oracle N=259/65.2% and separate manual oracle N=693/62.3%; combined 63.1% is mixed-oracle. No live same-process serial revisions or endpoint-local inference. See docs/adaptagent-repository-code-adaptation-boundary-2026-12-02.md."
   }
 ]
