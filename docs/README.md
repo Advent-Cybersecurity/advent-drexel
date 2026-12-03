@@ -11,6 +11,7 @@ The model-efficiency work uses four joint checks: complete deployable bytes, pea
 | [Master feasibility evidence](master-feasibility-evidence.md) | Central synthesis, evidence thresholds, and model-efficiency assessment. |
 | [2 December source-only research log](research-log-2026-12-02.md) | Dated original-source screens and evidence decisions from the current eight-hour research window. |
 | [2 December source-only decision brief](drexel-source-only-decision-brief-2026-12-02.md) | Consolidates the current component-feasibility verdict, joined-evidence gap, and ranked source and measurement priorities. |
+| [MemScope serial provider repair boundary](memscope-serial-provider-repair-boundary-2026-12-02.md) | Separates installed, serial model-guided memory-provider edits from process identity and per-version remote-access outcomes. |
 | [Oracle-state and recovery boundary](jia-oracle-state-and-recovery-boundary-2026-12-02.md) | Separates post-failure context rescue from continuous state maintenance and records the study's matched denominator and abstract discrepancy. |
 | [AdaptAgent repository adaptation boundary](adaptagent-repository-code-adaptation-boundary-2026-12-02.md) | Separates one model-generated patch and mixed test/manual correctness oracles from serial live revision. |
 | [Jetson local-agent session boundary](jetson-local-agent-session-boundary-2026-12-02.md) | Bounds an 8 GB local coding-agent session by its swap, cumulative checkpoint oracle, restart record, and unresolved holdout isolation. |
