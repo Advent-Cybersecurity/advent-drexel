@@ -6411,5 +6411,13 @@
     "published": "2026-11-26",
     "url": "https://arxiv.org/html/2611.21129v2",
     "note": "Process-scale debugger can execute inspection tools in incident process; source repair and prompt-level reproduction request do not activate loaded code. Runtime patch activation/recovery unimplemented; mechanism checks scripted and model-driven repair rows zero. See docs/linglong-process-inspection-versus-activation-2026-12-02.md."
+  },
+  {
+    "id": "QI-ABCAGENT-PROGRAM-REUSE-2026",
+    "publisher": "Qi et al., original arXiv v1 preprint",
+    "title": "Agent Behavior as Code: Efficient and Robust LLM Agents with Programmatic Specifications",
+    "published": "2026-10-04",
+    "url": "https://arxiv.org/html/2610.04824v1",
+    "note": "Model Designer may revise symbolic executable program, but reported 92.6% GSM-Symbolic and 20.1% augmented GAIA reuse avoids new authoring; transfer executions have no model call. Claude Sonnet 4.6; no two accepted live versions in one resident remote-access process or after-each task. See docs/abcagent-program-reuse-versus-serial-active-revision-2026-12-02.md."
   }
 ]
