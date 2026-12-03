@@ -6963,5 +6963,13 @@
     "published": "2025; checked 2026-12-02",
     "url": "https://www.elastic.co/pdf/elastic-security-labs-2025-state-of-detection-engineering-at-elastic.pdf",
     "note": "Section 2.2 describes versioned Windows memory-operation, macOS dylib-load and Linux audit/file collection, with a same-process rule for selected in-memory script behavior. Qualitative tool testing has no disclosed rule-specific sensitivity or false-positive denominator; no model-guided active-revision trial. See docs/elastic-runtime-telemetry-versus-detection-outcome-2026-12-02.md."
+  },
+  {
+    "id": "KHAN-KUMAR-SOEI-2026-V1-2",
+    "publisher": "Khan and Kumar; original arXiv preprint",
+    "title": "Soei: Structured Observability of Evidence and Intent for Multi-Agent AI Software Engineering",
+    "published": "2026-10-29 (v1.2); checked 2026-12-02",
+    "url": "https://arxiv.org/pdf/2610.39468",
+    "note": "One developer's 45 VS Code Copilot sessions: 893 code-editing episodes, 322 completed edit-backed to-dos, and 40/3548 edit requests not acknowledged successful. Corrected 23.4% no-after-edit-check estimate is corpus/classifier-specific; a check is not correctness. Private raw corpus and path-level lineage; no same-process remote-access revision. See docs/soei-acknowledgement-and-proof-boundary-2026-12-02.md."
   }
 ]
