@@ -6315,5 +6315,13 @@
     "published": "2026-05-02; arXiv ID first submitted 2024",
     "url": "https://arxiv.org/html/2408.01055",
     "note": "Model-generated one-off Python recovery code changes execution state, not the original program body. Printed Table 1 totals 1,232 selected error cases and gives GPT-4 about 73.0% proceed/38.7% correct; abstract's 1,185 and 72.8%/39.6% exclude a 47-case LiveCodeBench control. CodeNet fine-tuning is a separate 228-case holdout. No local co-resident or serial remote-access result. See docs/healer-runtime-state-versus-code-revision-2026-12-02.md."
+  },
+  {
+    "id": "SUN-HEALER-PINNED-ARTIFACT-2026",
+    "publisher": "Sun et al., first-party pinned research artifact",
+    "title": "Healer source repository at 35e7bdc",
+    "published": "available 2026-12-02; repository has one commit",
+    "url": "https://github.com/v587su/Healer/tree/35e7bdcc197584d2bbc8309b73a4c37534da5035",
+    "note": "Read-only source inspection: error handler executes generated snippet via Python exec and returns a state delta; tester creates a fresh Python subprocess for each case. Runner/README expose four benchmark paths but no LiveCodeBench path for manuscript's added 47-case control. No code executed. See docs/healer-runtime-state-versus-code-revision-2026-12-02.md."
   }
 ]
