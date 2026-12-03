@@ -6723,5 +6723,13 @@
     "published": "2026-09",
     "url": "https://superviz.inria.fr/assets/pdf/anubis26/ESORICS_2026_paper_1019.pdf",
     "note": "Four-way DET/DET*/TEL/NONE outcome separates alert, technique mapping, and telemetry in one Elastic lab. Headline final 71.6% uses executed-only denominator versus full earlier denominator; full-denominator final is 66.4%. Same-scenario targeted rules and inaccessible cited artifact limit transfer. No Drexel trial. See docs/anubis-detection-outcome-and-denominator-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ADNAN-KUHN-TRACE-FEEDBACK-REPAIR-2026",
+    "publisher": "Adnan and Kuhn, arXiv preprint v1 and author artifact",
+    "title": "On the Limits of Execution Traces for Repairing Assertion Failures in LLM-Generated Code",
+    "published": "2026-11-06",
+    "url": "https://arxiv.org/abs/2611.09212",
+    "note": "Selected residual short-code failures are rerun with trace feedback versus budget-matched fresh samples. One trace repairs 299 versus 227 BigCodeBench records, but 22 versus 29 LiveCodeBench records; the 7B BigCodeBench release shows 36/93 added passes precede any trace. Changed submissions are not completed repair or resident active versions. See docs/trace-feedback-versus-repair-outcome-2026-12-02.md."
   }
 ]
