@@ -6291,5 +6291,13 @@
     "published": "2026-09-26",
     "url": "https://arxiv.org/html/2609.33023",
     "note": "Three live microservice applications, about 60 overlapping faults per 90-minute main run, persistent agent workspace and sealed fault/action/service ledger. Best 41.3/100 is ordered correlation/localization/repair composite; repair rare under chosen stress schedule. Workspace/service continuity is not a same-process serial update. See docs/sre-marathon-persistent-agent-versus-active-repair-2026-12-02.md."
+  },
+  {
+    "id": "VAN-NIELEN-WINDOWS-PERSISTENCE-SOK-2026",
+    "publisher": "van Nielen et al., ASIA CCS 2026, original author-hosted paper",
+    "title": "SoK: Systematization, Detection, and Hunting of Windows Malware Persistence Techniques",
+    "published": "2026-06",
+    "url": "https://www.s3.eurecom.fr/docs/jorik_asiaccs26.pdf",
+    "note": "72-technique Windows systematization and 48,873 selected active CAPE samples. Section 4.5 assigns 55.2% technique adoption to Dataset I and 41.3% to Dataset II despite broader abstract wording; 200-second API/artifact observation is not per-sample reboot survival. Tool comparisons use pipeline reference and re-expressed snapshot rules. OS persistence after termination differs from Drexel's same-process active revision. See docs/windows-persistence-versus-resident-continuity-2026-12-02.md."
   }
 ]
