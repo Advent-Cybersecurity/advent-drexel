@@ -64,4 +64,6 @@ The frozen purposive 31-case ledger has **zero documented or reported after-each
 
 The [ANUBIS workshop study](anubis-detection-outcome-and-denominator-boundary-2026-12-02.md) formalizes why a quiet technique dashboard does not imply no alert or no telemetry. Its reported 71.6% final strict coverage excludes failed emulations while earlier 41.4% uses all technique entries; the authors' full-denominator final figure is 66.4%. The cited artifact repository was inaccessible during this audit, and the tuned rules are tested on the same selected scenarios. These are method and disclosure boundaries, not Drexel defender outcomes.
 
+[Marchetto's VirusTotal study](virustotal-delay-versus-endpoint-outcome-2026-12-02.md) illustrates a second denominator error to avoid: an undetected file verdict lasting 23 days is not 23 days of active process survival. Its 54% sandbox-rule non-trigger group includes possible execution and environment failures, not just successful evasion. Neither result establishes a named endpoint's alert, prevention, or post-revision task outcome.
+
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.

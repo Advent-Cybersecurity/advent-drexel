@@ -6731,5 +6731,13 @@
     "published": "2026-11-06",
     "url": "https://arxiv.org/abs/2611.09212",
     "note": "Selected residual short-code failures are rerun with trace feedback versus budget-matched fresh samples. One trace repairs 299 versus 227 BigCodeBench records, but 22 versus 29 LiveCodeBench records; the 7B BigCodeBench release shows 36/93 added passes precede any trace. Changed submissions are not completed repair or resident active versions. See docs/trace-feedback-versus-repair-outcome-2026-12-02.md."
+  },
+  {
+    "id": "MARCHETTO-VT-DETECTION-DELAY-2026",
+    "publisher": "Marchetto; Journal of Computer Virology and Hacking Techniques",
+    "title": "On the antivirus detection delay and malware defense evasion techniques: a VirusTotal-based evaluation",
+    "published": "2026-08-28",
+    "url": "https://link.springer.com/article/10.1007/s11416-026-00663-8",
+    "note": "Small installed-AV file-scan arm and distinct VirusTotal arms (7,623 initial; 1,298 longitudinal). About 5% lacking selected engine verdict after 23 days is not active endpoint survival. No sandbox IDS rule for 54% of 7,623 files has multiple possible causes, including failed execution and absent infrastructure. No Drexel version/process/task/defender trial. See docs/virustotal-delay-versus-endpoint-outcome-2026-12-02.md."
   }
 ]
