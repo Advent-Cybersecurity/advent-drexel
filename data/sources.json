@@ -6547,5 +6547,21 @@
     "published": "2025",
     "url": "https://github.com/JetBrains-Research/PIPer/tree/ccc280536d3dfaecdf16acf20acf65aacadd7c8d",
     "note": "Pinned first-party repository linked from the paper; inspected as source material only. No training, inference, or evaluation run. See docs/piper-specialized-environment-model-transfer-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LAU-AGENTPERFBENCH-2026",
+    "publisher": "Lau et al., arXiv preprint",
+    "title": "AgentPerfBench: A Benchmarking and Evaluation Suite for Inference Performance of Agentic LLMs",
+    "published": "2026-09-28",
+    "url": "https://arxiv.org/html/2609.34683v1",
+    "note": "Measured GPU-server serving under selected benign agent traces and synthetic profiles; long multi-turn requests and cache behavior make short warm-decode proxies weak. No endpoint-local co-resident process, task-correctness, or active-revision result. See docs/agentperfbench-agentic-serving-versus-endpoint-footprint-2026-12-02.md."
+  },
+  {
+    "id": "AGENTPERFBENCH-DATASET-2026",
+    "publisher": "AgentPerfBench first-party dataset card",
+    "title": "AgentPerfBench Released Dataset Card",
+    "published": "2026",
+    "url": "https://huggingface.co/datasets/agent-perf-bench/AgentPerfBench/raw/722f2b9d8a6acd222811f4e210a96865f774f6ee/README.md",
+    "note": "Pinned card records 3,197 serving-sweep rows, successful-request filtering, three-request warmup, fitted synthetic-profile limits and closed-loop concurrency. Paper artifact URL is an anonymized placeholder; title/counts support identification. See docs/agentperfbench-agentic-serving-versus-endpoint-footprint-2026-12-02.md."
   }
 ]

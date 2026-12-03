@@ -1,0 +1,20 @@
+# AgentPerfBench: agentic serving cost is not an endpoint co-residence result
+
+2 December 2026, Advent Cybersecurity. Source-only review of Lau et al., [*AgentPerfBench*, arXiv:2609.34683v1](https://arxiv.org/html/2609.34683v1), and the authors' [released dataset card at revision 722f2b9](https://huggingface.co/datasets/agent-perf-bench/AgentPerfBench/raw/722f2b9d8a6acd222811f4e210a96865f774f6ee/README.md). No benchmark, model, endpoint, or analysis script was run here.
+
+## What was measured
+
+The paper reports 3,197 serving-sweep rows and 148,077 kernel-profile records over nine served models, 14 GPU configurations, and two inference engines. It derives single- and multi-turn length profiles from chat and benign coding, terminal, and computer-use agent traces. The serving harness replays recorded input/output lengths or samples fitted distributions, sends OpenAI-compatible requests, and sweeps closed-loop concurrency. Its measured outcomes are time to first token, time per output token, request throughput, and hardware-level counters. This is an **inference-serving study**, not a test of whether an agent completes the underlying coding or computer task.
+
+The source profiles give coding sessions a median **85 turns, 9,995 input tokens, and 32 output tokens per request**, and terminal sessions **61 turns, 7,811 input tokens, and 31 output tokens** (Table 2). These are selected benchmark traces, not a required length for Drexel. A matched, single-turn comparison of 40 released trace-replay groups at concurrency 80 reports median coding/chat time-to-first-token ratio **2.8×** and output-token-time ratio **1.3×** (Table 3). In one H100/vLLM medium multi-turn table, LLaMA-3.1-8B coding requests reach median **11,719 ms** time to first token versus **343 ms** for chat, while request throughput is **2.4** versus **13.5 requests/s** (Table 4). These are server measurements under the stated profiles and saturation method; they cannot be read as single-endpoint latency.
+
+## Validity and transfer limits
+
+- All measurements use single-node GPU serving, including H100, A100, RTX 3090, and RTX 2080Ti configurations. Models are 8B–120B with tensor parallelism where needed; the study does not measure a small custom model sharing CPU/RAM with a resident remote-access program on an ordinary defended endpoint.
+- The authors report that synthetic profiles needed code-like token structure and a shared-prefix configuration to match deep-turn cache behavior: one ablation reduced deep-turn end-to-end latency mean absolute percentage error from **31.1%** to **3.2%**. Thus token counts alone are an incomplete proxy for actual model-serving cost, even within this benchmark's hardware regime.
+- The dataset card says metrics include **successful requests only**, with three warmup requests, and its synthetic profiles are fitted approximations. The paper states long sessions can be truncated by context caps and that server-side KV eviction, compaction, and recomputation are not directly measured. The paper's public artifact link remains the placeholder “anonymizedforreview,” although the matching first-party Hugging Face dataset card is publicly findable; the dataset's identity/linkage is therefore supported by title and counts, not a paper-issued direct URL.
+- Request throughput at high closed-loop concurrency is an aggregate service capacity, not one model's completion time, energy, installed bytes, or peak concurrent whole-host memory. It says nothing about active executable-code revisions, process identity, independent remote-task outcomes, or defender visibility.
+
+## Drexel implication
+
+For local-model claim L, use **full dependent-turn request trajectories**, including prompt growth, cache policy, tools, and the resident program's simultaneous memory/CPU use. A warm, one-request decode rate or model file size cannot settle that co-resident budget. AgentPerfBench supports this measurement concern, but supplies no joined C, L, K, E, or D evidence for Drexel.
