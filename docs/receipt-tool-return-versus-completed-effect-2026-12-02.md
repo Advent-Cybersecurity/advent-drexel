@@ -1,0 +1,17 @@
+# RECEIPT: a successful tool return is not a completed effect
+
+2 December 2026, Advent Cybersecurity. Source-only audit of Yang et al., [*RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations*, arXiv:2611.01930v1](https://arxiv.org/html/2611.01930). No command, harness, model, endpoint, or benchmark was run for this audit.
+
+## What the original study observes
+
+The paper separates a program's actual state, the harness's returned tool result, and the agent's final claim. Its controlled Litmus catalog has **158 selected prompting command invocations**; **18 of 156** valid closed-input cases returned status zero without the requested action. That **11.5%** is conditional on a deliberately prompt-heavy catalog, **not** the frequency of silent failure in ordinary agent work. The authors also examined **91,469 production tool calls** from six developers and **89,047 public agent trajectories**; those are different cohorts and counting units. Public and production traces were used to locate process waits and tool-interface conditions, not to estimate Drexel failure.
+
+The controlled Tripwire study comprises **25 paired benign operations tasks** with hidden final-state verifiers. The first **15 pairs** were run with five models and three repetitions on mini-SWE-agent: **225 trap trials per launch condition**. In the paper's Table 4, closed input yields **153 completed tasks and 34 false success claims**, while the added process-state receipt yields **176 completions and 9 false success claims**. The 73.5% reduction describes this specific count contrast. A second persistent-terminal harness tests all 25 pairs once with one model and reports **25/25 trap completions** under the receipt condition versus **17/25** native (Table 7). These are selected task/harness conditions, not a universal success or protection rate.
+
+The study's useful methodological point is independent of the proposed wrapper: a return code, final agent assertion, or timeout cannot by itself prove that a requested effect occurred. The hidden postcondition verifier supplies an independent completion label. The paper additionally shows that harness input and process-lifetime policy change outcomes even when model/task text is held constant; thus a benchmark score can entangle model ability with its execution interface.
+
+## Limits for Drexel
+
+The Tripwire operations concern service administration, repository and file state, and CLI interaction. They do not contain model-authored executable revisions in a continuing remote-access process or a defender observation. The paper's 8-model ranking and 73.5% false-claim reduction should not be transferred to local malware. Its authors acknowledge run variation, possible advantage from writing benchmark tasks alongside the detector, and limited harness/model coverage; ten task pairs were frozen after the detector to partly address task fit. We found no paper-linked public full-run artifact in the inspected preprint; the published aggregate remains an author report.
+
+For strict Drexel C, a model response, accepted-looking tool result, process still alive, and agent statement of success are separate observations. Each active version needs a version-linked invocation and a fresh independent remote-task result, and process identity needs a start-instance witness rather than a service or PID label alone. This source supports that evidentiary separation; it does not supply the joined chain.

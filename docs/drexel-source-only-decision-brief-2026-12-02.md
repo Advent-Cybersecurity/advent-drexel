@@ -41,6 +41,8 @@ The frozen purposive 31-case ledger has **zero documented or reported after-each
 
 [MCP-GRANITE's released scorer](mcp-granite-local-tool-granularity-oracle-boundary-2026-12-02.md) makes this distinction concrete: it checks required final-answer words but does not inspect final simulator state, although the paper describes state-based completion. Its full study outputs are absent from the release, leaving the published completion oracle unresolved. A Drexel outcome must be checked from the task itself, not from a model's assertion of success.
 
+[RECEIPT](receipt-tool-return-versus-completed-effect-2026-12-02.md) supplies a second caution from benign service operations: selected commands can return status zero without their requested effect, and model success claims can differ from hidden final-state checks. It does not measure remote-access or active revision, but it motivates recording a fresh independent outcome per version rather than trusting a tool return or agent summary.
+
 **Fourth:** report defender outcomes only as bounded observations of a named collection and policy state, with the same trial/version identifiers. Static classifiers, abstract graph rewrites, altered offline API traces, and incident alerts answer different questions.
 
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.

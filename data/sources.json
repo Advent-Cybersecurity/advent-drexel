@@ -6579,5 +6579,13 @@
     "published": "2026",
     "url": "https://github.com/dpasch01/mcp-granite/tree/fbc29280813e9f091e2933b66dc0474c7f6f2cfd",
     "note": "Pinned README and evaluator source state that completion checks only final-answer substrings and does not validate final simulator state. Four sample records only; full 8,748 outputs planned separately. Read-only inspection; no artifact run. See docs/mcp-granite-local-tool-granularity-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "YANG-RECEIPT-2026",
+    "publisher": "Yang et al., arXiv preprint",
+    "title": "RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations",
+    "published": "2026-11-01",
+    "url": "https://arxiv.org/html/2611.01930",
+    "note": "Controlled benign command study: 18/156 selected prompting invocations return status zero without effect under closed input. Hidden final-state verifiers distinguish agent claims and task completion in 25 paired tasks; selected five-model/15-pair trap condition changes false claims 34 to 9 with process-state receipts. No resident code revision/remote-access or defender outcome. See docs/receipt-tool-return-versus-completed-effect-2026-12-02.md."
   }
 ]
