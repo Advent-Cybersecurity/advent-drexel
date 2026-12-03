@@ -6691,5 +6691,13 @@
     "published": "2026-10-08",
     "url": "https://arxiv.org/pdf/2610.11613",
     "note": "Eight-family versioned capability lifecycle separates admission, evaluation, keep, and later consumer. Team-reported SWE-bench Pro Public 600/731 versus 578/731 lacks raw paired task records and realized config. Selected cases show same-project reuse; logical Agent process is not witnessed same OS process. No serial resident remote-access chain. See docs/agentevolver-versioned-consumer-evidence-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CHEN-SKILLVM-TARGET-AWARE-SKILL-COMPILATION-2026",
+    "publisher": "Chen et al., ACM SOSP 2026",
+    "title": "Skill VM: Write Once, Run Everywhere Efficiently",
+    "published": "2026-09",
+    "url": "https://ipads.sjtu.edu.cn/zh/publications/sosp26-chen.pdf",
+    "note": "Capability-profiled skill compilation, feedback-guided skill-variant revisions, and code-template promotion across selected benign tasks. Final evaluation compares ten models and four harnesses, mostly on one provisioned Mac Mini; environment binding varies two document skills. No two executable payload revisions in one identified remote-access process or after-each remote task. See docs/skillvm-target-aware-optimization-boundary-2026-12-02.md."
   }
 ]
