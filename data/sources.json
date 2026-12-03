@@ -6107,5 +6107,13 @@
     "published": "2026-12-02",
     "url": "https://github.com/PKU-ASE-RISE/BackendForge/blob/9be64fd11fa24cda16d6b0c5720ae889b95d55b0/docs/EVALUATION.md",
     "note": "First-party documentation at read-only commit: each hidden HTTP test group starts a fresh service container, excluding same-process multi-version continuity. See docs/backendforge-service-oracle-and-fresh-container-boundary-2026-12-02.md."
+  },
+  {
+    "id": "SHARMA-ESOLANG-SCAFFOLD-2026",
+    "publisher": "Sharma et al., arXiv version 1",
+    "title": "Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages",
+    "published": "2026-06-09",
+    "url": "https://arxiv.org/html/2606.10933v1",
+    "note": "Original controlled unfamiliar-interface study; executable helper scaffolds improve selected agent configurations on 80-problem artificial-language sessions, without endpoint-local inference or live code update. See docs/esolang-scaffold-environment-adaptation-boundary-2026-12-02.md."
   }
 ]

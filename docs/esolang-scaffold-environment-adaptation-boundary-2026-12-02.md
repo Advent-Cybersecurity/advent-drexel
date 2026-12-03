@@ -1,0 +1,13 @@
+# Unfamiliar interface adaptation depends on working scaffolds
+
+2 December 2026, Advent Cybersecurity. Source-only reading of Sharma et al.'s [original esoteric-language coding-agent study](https://arxiv.org/html/2606.10933v1). The research is a controlled proxy for unfamiliar executable interfaces, not a test of malware, operating-system portability, or endpoint-local inference. We did not run any agent or interpreter.
+
+## Controlled result
+
+Six deployed coding-agent configurations solved sequences of **80 short problems per language** in four esoteric languages. Each model–language session retained a workspace, allowed local interpreter feedback and up to three hidden submissions per problem, and counted a problem solved only when one submission passed all six hidden tests. The headline is the **first of three independent sessions** per cell; the other two are reported as stability checks. Problems within a session share helper files and a fixed order, so per-problem observations are not independent demonstrations on arbitrary new environments. Models were accessed through deployed agent harnesses, not served on a target endpoint.
+
+On the two low-level languages, stronger agents often built reusable generators in familiar host languages. A forced direct-authoring comparison sharply reduced their scores, supporting this strategy's causal role **under the paper's selected tasks**. A second intervention supplied either written strategy advice or generic executable helper code derived from stronger agents' traces, without solved problems or hidden answers. In its Brainfuck table, Sonnet 4.6 reports **12/80** with base or text advice and **64/80** with helpers; GPT-5.4 mini moves from **5/80** base to **53/80** with helpers, while Haiku 4.5 remains low (**4/80** base, **7/80** with helpers). For Befunge-98, GPT-5.4 mini moves from **11/80** to **64/80** with helpers. These reported ablations use two sessions per intervention cell and do not isolate the model from its harness.
+
+## Drexel consequence
+
+The study supports a bounded idea: a prepared, testable interface and reusable machinery can matter more than a textual instruction when a model meets an unfamiliar programming surface. It also shows that adding interpreter calls alone does not raise the weakest agents to the strong-agent tier. It does **not** show generalization to arbitrary hosts, compatible executable changes, preserved remote control, or a small custom model resident on the endpoint. A later benign Drexel study would need explicit held-out host classes and a matched scaffold/no-scaffold comparison, with executable behavior and process continuity scored independently.
