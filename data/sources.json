@@ -6907,5 +6907,21 @@
     "published": "checked 2026-12-02",
     "url": "https://github.com/promptise-com/Foundry/tree/b2412e0c8aac1c4fae12139002fef505f083f61c",
     "note": "Read-only inspection of meta_tools.py and process.py: create_tool stages one tool; _hot_reload rebuilds agent graph, preserves conversation and retires prior agent after its run. No model, agent, code, or endpoint was run. See docs/promptise-one-tool-next-run-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CANONICAL-APPARMOR-PROFILE-MODES-2026",
+    "publisher": "Canonical Ubuntu security documentation",
+    "title": "AppArmor",
+    "published": "updated 2026-03-09; checked 2026-12-02",
+    "url": "https://documentation.ubuntu.com/security/security-features/privilege-restriction/apparmor/",
+    "note": "Profiles attach to applications and can constrain file/library/execute/network operations; enforcing blocks and reports, complain reports without enforcing. Host profile and mode were not inspected. See docs/platform-policy-boundaries-2026-11-27.md."
+  },
+  {
+    "id": "LINUX-KERNEL-APPARMOR-SCOPE-2026",
+    "publisher": "Linux kernel documentation",
+    "title": "AppArmor",
+    "published": "checked 2026-12-02",
+    "url": "https://docs.kernel.org/6.2/admin-guide/LSM/apparmor.html",
+    "note": "Tasks without a defined AppArmor profile run unconfined by that LSM; policy must be loaded to enforce additional restrictions beyond DAC. This is a conditional policy statement, not a default-host measurement. See docs/platform-policy-boundaries-2026-11-27.md."
   }
 ]
