@@ -6683,5 +6683,13 @@
     "published": "2026-10-04",
     "url": "https://github.com/denoslab/legitonedge/tree/c80f0ed68635e6ebd7c210eccc2f0ffbd07b85f3",
     "note": "Pinned benchmark code and protocol compare Q4_K_M models served on an 8GB Jetson and DGX Spark; differing Ollama builds confound hardware contrast. A 24-task, per-turn state-diff oracle checks sandbox state and termination but not returned read values; the associated raw result archive is absent. No co-resident payload or serial active revision. See docs/legitonedge-device-and-state-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ZHANG-AGENTEVOLVER-VERSIONED-CAPABILITIES-2026",
+    "publisher": "Zhang et al., arXiv preprint v1 and first-party release",
+    "title": "AgentEvolver: System-Wide Self-Evolution Through Task Execution",
+    "published": "2026-10-08",
+    "url": "https://arxiv.org/pdf/2610.11613",
+    "note": "Eight-family versioned capability lifecycle separates admission, evaluation, keep, and later consumer. Team-reported SWE-bench Pro Public 600/731 versus 578/731 lacks raw paired task records and realized config. Selected cases show same-project reuse; logical Agent process is not witnessed same OS process. No serial resident remote-access chain. See docs/agentevolver-versioned-consumer-evidence-boundary-2026-12-02.md."
   }
 ]
