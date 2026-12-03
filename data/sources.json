@@ -6451,5 +6451,21 @@
     "published": "2026-10-13",
     "url": "https://github.com/SiddardhaShayini/TAEL_Agent/tree/ea5f1066d06b0b200a7d48f7a82f76247b3bf011",
     "note": "Reports a 1,545,295,168-byte local fine-tuned GGUF and eight fixed single-prompt CPU benchmark tasks. Git/architecture use keyword scoring, refactoring pass misses no-nesting requirement, and separate qualitative async diagnosis is incorrect. No measured peak concurrent RAM or serial active-code task chain. See docs/tael-small-local-agent-score-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CHANG-AGENTSYSBENCH-2026",
+    "publisher": "Chang et al., original arXiv v1 preprint",
+    "title": "From LLM Inference to Agentic Workloads: Characterization and Implications for Serving Systems",
+    "published": "2026-08-15",
+    "url": "https://arxiv.org/html/2608.15127v1",
+    "note": "Ten benign applications, 4,641 controlled requests, 64,924 model calls, 118,274 tool calls; 0.8-GB median and 28-GB extreme coding-sandbox DRAM peaks on server deployment. Default mostly remote API/high-end GPU, not local endpoint/payload coexistence. See docs/agentsysbench-whole-agent-resource-boundary-2026-12-02.md."
+  },
+  {
+    "id": "AGENTSYSBENCH-FIRST-PARTY-ARTIFACT-2026",
+    "publisher": "Chang et al., first-party benchmark repository",
+    "title": "AgentSysBench: System-Level Agent Serving Benchmark",
+    "published": "2026",
+    "url": "https://github.com/open-agent-infra/agent-sys-bench/tree/d653ab28354d8d6f7a6562396640b2f6f865fa7a",
+    "note": "Pinned first-party Docker/component instrumentation scaffold with ten default settings. The repository was inspected as text only; no benchmark or agent was executed. See docs/agentsysbench-whole-agent-resource-boundary-2026-12-02.md."
   }
 ]
