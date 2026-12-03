@@ -6507,5 +6507,13 @@
     "published": "2026",
     "url": "https://github.com/vukrosic/tiny-coding-agent-lab/tree/765bcbfc0c4a0642d54cba5471ca65f4509ab5c5",
     "note": "Creator-reported, unreplicated here: 96 supervised action examples, RTX 3060 QLoRA training, 0/36 to 24/36 exact repairs on 12 simple within-family variants sampled at three seeds. Base never writes a candidate, so protocol learning and repair-pattern gain are not isolated. No on-endpoint co-residence or serial live process revision. See docs/tiny-coding-agent-synthetic-repair-transfer-boundary-2026-12-02.md."
+  },
+  {
+    "id": "DING-FDE-BENCH-2026",
+    "publisher": "Ding et al., arXiv preprint",
+    "title": "FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration",
+    "published": "2026-09-23",
+    "url": "https://arxiv.org/abs/2609.27571",
+    "note": "Current v1.1 paper grid: 136 Docker/Compose/Kubernetes configuration tasks, seven API-served models, one episode per task-model cell. Best 102/136 resolves under four-layer grader; repair and greenfield groups disjoint. Grader tears down live environment and freshly redeploys only named declarative artifacts; no resident process/code continuity. See docs/fde-bench-deployment-replay-versus-resident-adaptation-2026-12-02.md."
   }
 ]
