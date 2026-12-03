@@ -6259,5 +6259,13 @@
     "published": "2026-07-01",
     "url": "https://arxiv.org/html/2607.01360",
     "note": "440 selected Codeforces-derived Python wrong-answer programs, up to ten feedback turns; feedback model sees a reference program and hidden failing cases. Qwen3 Coder 30B 35.90% initial/90.90% final fix under controlled hints, not unassisted or live-resident success. See docs/pairbench-interactive-repair-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "REICHWALD-SLM-ENERGY-2026",
+    "publisher": "Reichwald et al., IJCAI 2026, original proceedings paper",
+    "title": "Mapping the Efficiency Landscape of Small Language Models",
+    "published": "2026-08; pages 5630-5638",
+    "url": "https://ijcai.org/proceedings/2026/627",
+    "note": "75 small models, five benchmarks including 1,000 single-turn BigCodeBench cases; BF16 on RTX A6000. Energy covers already-loaded GPU prefill/decode, excluding tokenization, tests, cold load, and whole-host cost. Larger LLM references use a different eight-H200 INT8 setup. Not a local serial repair result. See docs/slm-task-energy-and-coding-transfer-boundary-2026-12-02.md."
   }
 ]
