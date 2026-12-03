@@ -6923,5 +6923,13 @@
     "published": "checked 2026-12-02",
     "url": "https://docs.kernel.org/6.2/admin-guide/LSM/apparmor.html",
     "note": "Tasks without a defined AppArmor profile run unconfined by that LSM; policy must be loaded to enforce additional restrictions beyond DAC. This is a conditional policy statement, not a default-host measurement. See docs/platform-policy-boundaries-2026-11-27.md."
+  },
+  {
+    "id": "LI-AKIL-BERTINO-DRIFT-ROBUSTNESS-2026",
+    "publisher": "Li, Akil, and Bertino; original arXiv preprint",
+    "title": "Can Drift-Adaptive Malware Detectors Be Made Robust? Attacks and Defenses Under White-Box and Black-Box Threats",
+    "published": "2026-04-08",
+    "url": "https://arxiv.org/html/2604.06599v1",
+    "note": "Static Windows PE classifier over five monthly windows and three FPR points; ASR is conditional on the intersection of clean malware detected by every compared model (Table 2 cells 54-541). Matched feature and binary robustness do not transfer across tested challenge classes; no live EDR, model-authored serial payload code, or after-each remote task. See docs/drift-adaptive-static-detector-threat-pair-boundary-2026-12-02.md."
   }
 ]
