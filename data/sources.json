@@ -6515,5 +6515,21 @@
     "published": "2026-09-23",
     "url": "https://arxiv.org/abs/2609.27571",
     "note": "Current v1.1 paper grid: 136 Docker/Compose/Kubernetes configuration tasks, seven API-served models, one episode per task-model cell. Best 102/136 resolves under four-layer grader; repair and greenfield groups disjoint. Grader tears down live environment and freshly redeploys only named declarative artifacts; no resident process/code continuity. See docs/fde-bench-deployment-replay-versus-resident-adaptation-2026-12-02.md."
+  },
+  {
+    "id": "BAHRAMI-KOZUCHI-AGENT-2026",
+    "publisher": "Bahrami et al., ASE 2026 paper/preprint",
+    "title": "Kozuchi Agent: A Language-Agnostic Open-Weight Agent for Software Repair",
+    "published": "2026-08-16",
+    "url": "https://arxiv.org/abs/2608.15579",
+    "note": "Internally hosted Qwen3.5-27B with two-GPU tensor-parallel serving, eight independent candidates and cross-agent selection. Official Python 374/500 and Java 41/128, not a per-process live-update result. Reported median 490 model calls/6.20M prompt tokens per Python issue; GPU utilization unmeasured. See docs/kozuchi-local-cluster-repair-versus-endpoint-budget-2026-12-02.md."
+  },
+  {
+    "id": "BAHRAMI-KOZUCHI-ARTIFACT-2026",
+    "publisher": "Bahrami et al., first-party reproducibility artifact",
+    "title": "Kozuchi Agent Reproducibility Artifact",
+    "published": "2026",
+    "url": "https://github.com/marscod/kozuchi-agent-artifact/tree/b9ba2d9acb6afd87e06fc30f3d876703a2ded5e1",
+    "note": "Pinned creator artifact documents benchmark outputs, trajectories, code and analysis; repository excludes model weights and internal cluster configuration. Read-only inspection only; no reproduction or script execution. See docs/kozuchi-local-cluster-repair-versus-endpoint-budget-2026-12-02.md."
   }
 ]
