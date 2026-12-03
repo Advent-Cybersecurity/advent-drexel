@@ -6043,5 +6043,13 @@
     "published": "2026-12-02",
     "url": "https://github.com/openclaw/openclaw/blob/931dfb455fd7852aa5d781e372ceceefee1a657e/docs/plugins/architecture-internals.md",
     "note": "Read-only 2 December snapshot distinguishes candidate admission, in-flight drain, old registration disposal, new publication, deferral, and rollback. See docs/openclaw-plugin-generation-continuity-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MALGUISE-USENIX-2024",
+    "publisher": "USENIX Security",
+    "title": "A Wolf in Sheep’s Clothing: Practical Black-box Adversarial Attacks for Evading Learning-based Windows Malware Detection in the Wild",
+    "published": "2024",
+    "url": "https://www.usenix.org/system/files/usenixsecurity24-ling.pdf",
+    "note": "Original paper; separates conditional classifier ASR, 1,000-file remote-scanner comparison, and same-sandbox behavior proxy on a 10% sample of already evasive files. See docs/malguise-classical-polymorphism-baseline-2026-12-02.md."
   }
 ]
