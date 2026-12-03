@@ -1,0 +1,19 @@
+# Field AI attribution and defender correlation are different evidence joins
+
+2 December 2026, Advent Cybersecurity. Source-only comparison of four first-party investigations. The question is whether evidence from attacker-side development and defender-side observation can be joined into one Drexel outcome. No infrastructure, sample, product, model, or endpoint was accessed for this review.
+
+## Two 2026 campaign comparisons
+
+[Rapid7's exposed WebDAV workspace investigation](https://www.rapid7.com/blog/post/tr-exposed-webdav-malware-delivery-lab-analysis/) began with an MDR alert and recovered 1,048 mixed delivery, lure, payload, test, and documentation files from attacker infrastructure. Rapid7 inferred LLM assistance mainly from the structure, style, and volume of documentation and development materials. Those observations are evidence of a possible **operator-side production workflow**, not a directly observed model response causing a change in a resident payload. The artifact count is neither a count of AI-authored binaries nor a count of endpoint trials.
+
+[Darktrace's later behavioral account](https://www.darktrace.com/blog/ai-assisted-attacks-still-leave-a-behavioral-trace) reports two customer-environment chains with delivery and remote-communication behavior that aligned with the campaign Rapid7 described. Darktrace reports detections and alerts across multiple stages. The two organizations' reports correlate infrastructure and behavior; they do not publish a shared per-sample model-output, code-hash, process-instance, and post-revision task timeline. The observed behavioral alerts refute a blanket claim that AI-associated operations leave no defender-visible signals, but this selected case cannot estimate a product-wide detection rate.
+
+[Hunt.io's exposed-operations investigation](https://hunt.io/blog/chinese-operators-claude-deepseek-government-intrusion) has a stronger attacker-side AI witness: recovered operational files and logs associate Claude Code and DeepSeek with planning, script generation, and infrastructure work across several operator sessions. An operator's persistent agent session is not an implant's continuing process. [Darktrace's separate customer observation](https://www.darktrace.com/blog/ai-assisted-attacks-still-leave-a-behavioral-trace) finds rare-destination beaconing and suspicious process behavior related to the reported infrastructure. The field telemetry does not identify a model-written payload revision, its admission in the observed process, or two version-bound remote tasks.
+
+## Intervention versus observation
+
+[Darktrace's three ARTEX-associated investigations](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) report network, identity, and cloud anomalies with varying confidence in framework association. Its account says some autonomous-response actions were taken or recommended; many recommendations required human confirmation under the deployment's configuration. An alert, proposed response, actual block, and interrupted task must therefore be separate outcome fields. The cases were selected investigations with no disclosed denominator of all attempted agentic operations, and no evidence of the strict model-to-two-active-versions chain.
+
+## Drexel consequence
+
+Triangulation across attacker material and defender telemetry is valuable but does not automatically join observations to the **same artifact, process, time, and task**. Future claims should report the attribution basis (direct model log, inferred style, infrastructure association), the exact defender sensor and configured action, and the missing joins. These four accounts support observed field visibility in selected AI-associated campaigns and a bounded precedent for operator-side AI-assisted development; they provide no general invisibility rate or resident self-revision outcome.

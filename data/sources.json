@@ -6051,5 +6051,37 @@
     "published": "2024",
     "url": "https://www.usenix.org/system/files/usenixsecurity24-ling.pdf",
     "note": "Original paper; separates conditional classifier ASR, 1,000-file remote-scanner comparison, and same-sandbox behavior proxy on a 10% sample of already evasive files. See docs/malguise-classical-polymorphism-baseline-2026-12-02.md."
+  },
+  {
+    "id": "RAPID7-WEBDAV-AI-WORKFLOW-2026",
+    "publisher": "Rapid7",
+    "title": "From a Single Alert to 1,000 Files: Inside an Exposed WebDAV Malware Delivery Lab",
+    "published": "2026",
+    "url": "https://www.rapid7.com/blog/post/tr-exposed-webdav-malware-delivery-lab-analysis/",
+    "note": "Original investigator's exposed-workspace and MDR account; LLM role mainly inferred from development-document style, not direct implant model-to-code lineage. See docs/field-ai-attribution-and-defender-correlation-2026-12-02.md."
+  },
+  {
+    "id": "HUNT-TENCSHELL-AGENT-LOGS-2026",
+    "publisher": "Hunt.io",
+    "title": "Suspected Chinese Operators Use Claude Code and DeepSeek to Target Government and Financial Systems Across Four Countries",
+    "published": "2026-07-14",
+    "url": "https://hunt.io/blog/chinese-operators-claude-deepseek-government-intrusion",
+    "note": "Original exposed-operations account with recovered operator-side agent logs; persistent agent sessions and varied campaign artifacts are not one resident implant revision chain. See docs/field-ai-attribution-and-defender-correlation-2026-12-02.md."
+  },
+  {
+    "id": "DARKTRACE-AI-BEHAVIOR-FIELD-2026",
+    "publisher": "Darktrace",
+    "title": "AI-Assisted Attacks Still Leave a Behavioral Trace",
+    "published": "2026-09-30",
+    "url": "https://www.darktrace.com/blog/ai-assisted-attacks-still-leave-a-behavioral-trace",
+    "note": "First-party customer observations correlated by infrastructure/behavior with separate attacker-side reports; selected alerts do not establish model-to-active-version lineage or a detection denominator. See docs/field-ai-attribution-and-defender-correlation-2026-12-02.md."
+  },
+  {
+    "id": "DARKTRACE-ARTEX-FIELD-2026",
+    "publisher": "Darktrace",
+    "title": "Agentic attacks in the wild: Inside three ARTEX investigations",
+    "published": "2026-11-18",
+    "url": "https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations",
+    "note": "Selected field investigations separate anomaly/alert from taken or recommended response and vary in ARTEX attribution confidence; no two-version resident update chain. See docs/field-ai-attribution-and-defender-correlation-2026-12-02.md."
   }
 ]
