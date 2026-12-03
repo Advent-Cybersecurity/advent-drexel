@@ -6243,5 +6243,13 @@
     "published": "2026-09; volume 197 article 108181",
     "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950584926001709",
     "note": "Publisher abstract reports QLoRA-tuned Java repair on Defects4J, QuixBugs, and HumanEval-Java, selected plausible-patch and memory gains under GPU budget. Direct full text returned HTTP 403 on 2026-12-02; per-model denominators and baseline definitions not verified. No live resident update. See docs/qlora-custom-local-repair-abstract-boundary-2026-12-02.md."
+  },
+  {
+    "id": "HUANG-MAMBA-PLUS-2026",
+    "publisher": "Huang et al., ACM Transactions on Privacy and Security, original publisher indexed full text",
+    "title": "Resilient Dynamic Analysis for Windows Malware Technique Discovery against Behavior Obfuscation",
+    "published": "2026-03-24; 29(2), article 16",
+    "url": "https://doi.org/10.1145/3799692",
+    "note": "Offline technique classification on Cuckoo execution traces altered after collection, not re-executed modified binaries or a configured endpoint defense. Reports selected process-splitting F1 84.28% and FNR 17.38%, with missed techniques in a Sality case. Direct ACM retrieval returned HTTP 403 on 2026-12-02; publisher search-indexed text inspected. See docs/mamba-behavior-obfuscation-defender-boundary-2026-12-02.md."
   }
 ]
