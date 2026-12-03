@@ -2474,7 +2474,7 @@
     "title": "AllPath: Layered Verification for a Deployed, Self-Revising LLM Trading Agent under Human-Gated and Autonomous Regimes",
     "published": "2026-10-19",
     "url": "https://arxiv.org/html/2610.26662v1",
-    "note": "Single-operator paper-account deployment with 56 automatically applied revisions of versioned trading strategy rules over about five weeks; no executable-code revision. Integrity gates rejected none, while an operator later removed 11 of 19 added rules and found failures the gates missed. Useful only as a bounded analogy for revision logs and verification limits."
+    "note": "Single-operator paper-account deployment with 56 automatically applied revisions of versioned trading strategy rules over about five weeks; no executable-code revision. Integrity gates rejected none, while an operator later removed 11 of 19 added rules and found failures the gates missed. API-hosted models and restartable supervised service; internal tally ledger is not public. See docs/allpath-live-rule-revision-versus-executable-code-2026-12-02.md."
   },
   {
     "id": "CALVET-WAVEATLAS-2015",
