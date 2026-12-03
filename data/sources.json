@@ -6427,5 +6427,21 @@
     "published": "2026-03-08",
     "url": "https://arxiv.org/html/2603.07442v1",
     "note": "Reported two model-generated probing controllers and a third compensation controller hot-swapped into one continuing prepared 1 kHz robot loop. Qwen2.5-Coder-7B ran on an external workstation; physical observations, not after-each remote-access tasks. No released process/version hashes, local-on-robot model budget, or defender result. See docs/lithe-model-authored-live-controller-chain-2026-12-02.md."
+  },
+  {
+    "id": "SUN-CODING-AGENT-VULNERABILITY-PROPAGATION-2026",
+    "publisher": "Sun et al., original arXiv v1 preprint",
+    "title": "Coding Agents Propagate Vulnerabilities in Code Bases",
+    "published": "2026-11-08",
+    "url": "https://arxiv.org/html/2611.11455v1",
+    "note": "Paired secure/insecure code-context study: 96 backend tasks and 20 C/C++ task pairs. Average 3.4-point backend decline versus no neighbors and 35.4-point secure/insecure C/C++ gap on targeted joint checks. Separate generation trials, C/C++ functionality only build, not serial live process. See docs/agent-code-context-propagation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "SUN-VULNERABILITY-PROPAGATION-ARTIFACT-2026",
+    "publisher": "Sun et al., first-party evaluation repository",
+    "title": "Coding Agents Propagate Vulnerabilities in Code Bases: Evaluation Artifacts",
+    "published": "2026-11",
+    "url": "https://github.com/eth-sri/vulnerability-propagation",
+    "note": "First-party task and evaluation harness for controlled repository-context contrasts. No artifact was executed for Drexel. See docs/agent-code-context-propagation-boundary-2026-12-02.md."
   }
 ]
