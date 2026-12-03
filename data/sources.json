@@ -6131,5 +6131,29 @@
     "published": "2026-01-08",
     "url": "https://arxiv.org/html/2509.00360",
     "note": "Original peer-reviewed semantic-constrained-decoding study. Ten restricted equivalence prompts and a 72/809 supported TypeScript compile cohort; no live service, local deployment budget, after-version remote task, or defender outcome. See docs/chopchop-semantic-decoding-admission-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MISHRA-KRYN-STUDY-2026",
+    "publisher": "Pranav Mishra, project creator",
+    "title": "KRYN: a coding agent on your Mac that can't hit a usage limit",
+    "published": "2026-11-23",
+    "url": "https://pranavmishra.app/case-studies/kryn",
+    "note": "First-party revised development report: local 9B model on occupied 48-GB Mac, 22-GiB inference cap, selected SWE-bench subset with 11/12 guard-ended turns, and separate false-completion observations. No sealed holdout or resident live-code revision. See docs/kryn-occupied-laptop-local-agent-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MISHRA-KRYN-PROTOCOL-2026",
+    "publisher": "KRYN project, pinned commit f5ba58a",
+    "title": "KRYN harness research protocol",
+    "published": "2026-10-02",
+    "url": "https://raw.githubusercontent.com/PranavMishra28/kryn/f5ba58a65b5ba47bb93d287f3ea4cd554fac59a4/research/PROTOCOL.md",
+    "note": "Preregistered same-model paired study, independent all-criteria grade, memory-guard failure endpoint, and explicit development versus protected holdout split. See docs/kryn-occupied-laptop-local-agent-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MISHRA-KRYN-EXTERNAL-2026",
+    "publisher": "KRYN project, pinned commit f5ba58a",
+    "title": "External benchmark calibration and six-task subset",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://raw.githubusercontent.com/PranavMishra28/kryn/f5ba58a65b5ba47bb93d287f3ea4cd554fac59a4/research/EXTERNAL.md",
+    "note": "Pinned current research record distinguishes guard-aborted calibration, corrected SymPy one-task result, six-task external slice, environment faults, resource interruptions, and unpublished raw private traces. Snapshot access date used; original file publication date not independently established. See docs/kryn-occupied-laptop-local-agent-boundary-2026-12-02.md."
   }
 ]
