@@ -6883,5 +6883,29 @@
     "published": "2026-05-26",
     "url": "https://doi.org/10.1109/TSE.2026.3696849",
     "note": "Publisher metadata for Maddila et al. The open arXiv author PDF supplied detailed audited tables; publisher version was not compared line by line. See docs/meta-engineering-agent-specialization-versus-resident-revision-2026-12-02.md."
+  },
+  {
+    "id": "PROMPTISE-OPEN-MODE-MODEL-EXAMPLE-2026",
+    "publisher": "Promptise Foundry first-party lesson",
+    "title": "Self-Modifying AI Agent in Python: Open Mode and Limits",
+    "published": "checked 2026-12-02",
+    "url": "https://www.promptise.com/learning-paths/agentic-engineering-promptise-foundry/start?module=self-modifying-ai-agent-open-mode",
+    "note": "Creator-published two-invocation transcript shows one hosted-model-written arithmetic tool created in run 1 and called in run 2 with rebuild_count 1. Direct API and guardrail examples are no-model. No two accepted revisions, OS-process witness, or remote-access task chain. See docs/promptise-one-tool-next-run-boundary-2026-12-02.md."
+  },
+  {
+    "id": "PROMPTISE-OPEN-MODE-DOCS-2026",
+    "publisher": "Promptise Foundry first-party documentation",
+    "title": "Self-Modifying Agents: Open Mode Meta-Tools",
+    "published": "checked 2026-12-02",
+    "url": "https://docs.promptise.com/runtime/meta-tools/",
+    "note": "Documents dynamic tool hot reload, graph rebuild, conversation preservation, old invocation retirement, and next-invocation availability. Framework AgentProcess identity is not an OS-process continuity witness. See docs/promptise-one-tool-next-run-boundary-2026-12-02.md."
+  },
+  {
+    "id": "PROMPTISE-FOUNDRY-PINNED-2026-12-02",
+    "publisher": "Promptise Foundry first-party source at pinned commit",
+    "title": "Foundry runtime meta-tools and process source",
+    "published": "checked 2026-12-02",
+    "url": "https://github.com/promptise-com/Foundry/tree/b2412e0c8aac1c4fae12139002fef505f083f61c",
+    "note": "Read-only inspection of meta_tools.py and process.py: create_tool stages one tool; _hot_reload rebuilds agent graph, preserves conversation and retires prior agent after its run. No model, agent, code, or endpoint was run. See docs/promptise-one-tool-next-run-boundary-2026-12-02.md."
   }
 ]
