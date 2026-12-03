@@ -6379,5 +6379,21 @@
     "published": "2026-09-17",
     "url": "https://arxiv.org/html/2609.19722v1",
     "note": "Non-executed file content affects static LLM triage on selected frozen malware sets: initial Gemini 30/35 PE benign flips; concurrent verification-prompt comparison 29/35 vs 15/35. Separate Windows Defender file-scan side observation 10/39 original detections lost. No endpoint runtime, same-process revisions, or universal invisibility result. See docs/alibi-static-triage-versus-endpoint-visibility-2026-12-02.md."
+  },
+  {
+    "id": "YAN-HARNESS-OF-HARNESS-2026",
+    "publisher": "Yan et al., Shanghai Artificial Intelligence Laboratory, original arXiv preprint",
+    "title": "Harness-of-Harness: Multi-Day Autonomous Software Development with Continual Improvement",
+    "published": "2026-09-01",
+    "url": "https://arxiv.org/html/2609.01481v1",
+    "note": "Multi-day Fusepoint game development over 70 model-driven project loops; 65/81 recorded issues closed and 17 reopened. Evolving workspace and evidence packets, but no identified same-process serial executable activation or after-each remote task. Hosted inference. See docs/harness-of-harness-multiday-artifact-versus-process-2026-12-02.md."
+  },
+  {
+    "id": "FLESYMEB-HARNESS-OF-HARNESS-ARTIFACT-2026",
+    "publisher": "Yan et al., first-party project repository",
+    "title": "HarnessOfHarness project and Fusepoint links",
+    "published": "accessed 2026-12-02",
+    "url": "https://github.com/Flesymeb/HarnessOfHarness/tree/6a02101682b817020ad7eda6145e60a8507c021a",
+    "note": "Pinned first-party README describes shared evolving project workspace, developer and QA roles, and links to Fusepoint artifacts. Read-only source review; no harness or game executed. See docs/harness-of-harness-multiday-artifact-versus-process-2026-12-02.md."
   }
 ]
