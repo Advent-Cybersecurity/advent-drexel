@@ -6,11 +6,11 @@ This repository assesses public evidence for model-driven changes in deployed so
 
 1. [Project Drexel LaTeX paper and Zenodo upload bundle](paper/README.md) present Jashid Sany's publication-reviewed version 0.4 preprint and its archived evidence trail.
 2. [Master feasibility evidence](docs/master-feasibility-evidence.md) gives the central findings and evidence limits.
-3. [26 November source-review decision brief](docs/source-review-decision-brief-2026-11-26.md) summarizes the eight-hour source-only review and the remaining evidentiary gap.
-4. [27 November source-only research update](docs/source-only-research-update-2026-11-27.md) integrates the latest case, platform, and observation-validity reviews for a future paper version.
-5. [Accepted-version evidence chain](docs/live-update-evidence-chain-2026-11-27.md) examines four further live-update cases and the gap between accepted code and version-specific function.
-6. [Revision placement and continuity](docs/revision-placement-and-continuity-2026-11-27.md) compares five more primary cases and identifies where each change took effect.
-7. [Research guide](docs/README.md) indexes every detailed note by topic.
+3. [2 December source-only decision brief](docs/drexel-source-only-decision-brief-2026-12-02.md) gives the current component-feasibility verdict and the missing joined evidence; the [hypothesis hierarchy](docs/drexel-hypothesis-hierarchy-2026-12-02.md) separates the strict serial-process claim from local inference, customization, environmental adaptation, and defender observation.
+4. [2 December research log](docs/research-log-2026-12-02.md) records the eight-hour original-source review without new testing.
+5. [26 November source-review decision brief](docs/source-review-decision-brief-2026-11-26.md) and [27 November source-only research update](docs/source-only-research-update-2026-11-27.md) preserve earlier case and platform judgments.
+6. [Accepted-version evidence chain](docs/live-update-evidence-chain-2026-11-27.md) and [revision placement and continuity](docs/revision-placement-and-continuity-2026-11-27.md) examine additional live-update cases.
+7. [Research guide](docs/README.md) indexes the detailed notes by topic.
 8. [Data guide](data/README.md) explains source registries, raw runs, and incomplete trials.
 9. [Script guide](scripts/README.md) maps the reproducibility tools to their studies.
 
