@@ -6819,5 +6819,13 @@
     "published": "2026",
     "url": "https://github.com/abekek/evolvetool-bench/blob/3f572a8c7e3c9e940c88805a2d3c1b9664abfc57/results_inregime_pilot/conformance_aggregate.json",
     "note": "Read-only inspection confirms 84 CREATOR-style, 119 one-shot, 19 ToolMaker-style distinct tools and 77, 119, 19 zero-correct records respectively. No benchmark or generated tool was executed. See docs/evolvetool-task-versus-artifact-conformance-2026-12-02.md."
+  },
+  {
+    "id": "APPLE-IOS-RUNTIME-PROCESS-SECURITY-OVERVIEW",
+    "publisher": "Apple Platform Security official documentation",
+    "title": "Security of runtime process in iOS, iPadOS, and visionOS",
+    "published": "undated, checked 2026-12-02",
+    "url": "https://support.apple.com/en-ie/guide/security-pdf/sec15bfe098e/1/web/1",
+    "note": "Documents app sandbox, signed entitlements, background-execution limits, and controlled writable/executable memory on ordinary Apple mobile platforms. Not a specific process-policy measurement or Drexel outcome. See docs/platform-policy-boundaries-2026-11-27.md, 2 December addendum."
   }
 ]

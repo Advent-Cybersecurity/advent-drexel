@@ -49,6 +49,8 @@ The frozen purposive 31-case ledger has **zero documented or reported after-each
 
    [CoAgent's online tool-library study](coagent-online-tool-and-state-boundary-2026-12-02.md) adds a different prepared-host mechanism: 25 constrained tools accumulate over 71 selected service tasks with hosted inference and explicit object footprints/reversibility. Its separate contention study misses five of 100 state invariants when a model misjudges a conflict. Interface growth and task repair do not establish arbitrary-host transfer or a resident payload-code lineage.
 
+   The [platform-policy matrix and Apple mobile addendum](platform-policy-boundaries-2026-11-27.md#2-december-2026-addendum-apple-mobile-runtime-boundary) document further host-class differences. Android 14 imposes a read-only condition on dynamically loaded files for apps targeting API 34 or higher; Apple documents signed entitlements and controlled executable memory for ordinary mobile apps. These official rules are conditional on actual app and device state, not measured Drexel blocks, and reinforce the need to specify hosts rather than claim adaptation to any environment.
+
 ## Research priorities after this pass
 
 **First:** seek an original, time-ordered public trace that joins model output to accepted executable bytes, two activations and new-body invocations, process-instance identity, and a fresh completed remote task after each. Search individual run artifacts before relying on aggregate author statements, diagrams, or cross-run examples.
