@@ -6395,5 +6395,13 @@
     "published": "accessed 2026-12-02",
     "url": "https://github.com/Flesymeb/HarnessOfHarness/tree/6a02101682b817020ad7eda6145e60a8507c021a",
     "note": "Pinned first-party README describes shared evolving project workspace, developer and QA roles, and links to Fusepoint artifacts. Read-only source review; no harness or game executed. See docs/harness-of-harness-multiday-artifact-versus-process-2026-12-02.md."
+  },
+  {
+    "id": "SERVERA-BONDROIT-CABEZAS-RETENTION-2026",
+    "publisher": "Servera Bondroit and Cabezas Martin, original exploratory arXiv preprint",
+    "title": "Everything but the Software: Stable Retention, Missing Features and the Cost of Consolidation",
+    "published": "2026-11-28",
+    "url": "https://arxiv.org/html/2611.38898v1",
+    "note": "315 ten-feature trajectories across 3 models x 5 arms x 21; one accepted-state open regression at feature endpoint, but missing later feature acquisition. Each requested command uses a fresh container; repository/conversation persist. Disclosed amendments and dependence/cost limits. See docs/stable-retention-versus-feature-acquisition-2026-12-02.md."
   }
 ]
