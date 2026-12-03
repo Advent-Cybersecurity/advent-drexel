@@ -6299,5 +6299,21 @@
     "published": "2026-06",
     "url": "https://www.s3.eurecom.fr/docs/jorik_asiaccs26.pdf",
     "note": "72-technique Windows systematization and 48,873 selected active CAPE samples. Section 4.5 assigns 55.2% technique adoption to Dataset I and 41.3% to Dataset II despite broader abstract wording; 200-second API/artifact observation is not per-sample reboot survival. Tool comparisons use pipeline reference and re-expressed snapshot rules. OS persistence after termination differs from Drexel's same-process active revision. See docs/windows-persistence-versus-resident-continuity-2026-12-02.md."
+  },
+  {
+    "id": "CHEN-DYNAMIC-MALICIOUS-SKILLS-2026",
+    "publisher": "Chen et al., original arXiv preprint v2",
+    "title": "Dynamic Malicious Skills in Agentic AI",
+    "published": "2026-06-16",
+    "url": "https://arxiv.org/html/2606.16287",
+    "note": "Selected 300 Python skills (50 for proprietary-model arms), 12 behavior categories. Runtime verifier re-executes agent-modified skill and checks a behavior-specific effect; not a two-version live-process chain. Selected OpenHands/Qwen3.6 defense comparison reports 41.6% category-average success without restriction and 0% with write/copy restriction, with 300/300 benign completions. Not field malware or endpoint EDR. See docs/dynamic-skill-modification-runtime-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "SUN-AGENTIC-RUNTIME-HEALING-2026",
+    "publisher": "Sun et al., original arXiv preprint v2",
+    "title": "Towards Agentic Runtime Healing",
+    "published": "2026-05-02; arXiv ID first submitted 2024",
+    "url": "https://arxiv.org/html/2408.01055",
+    "note": "Model-generated one-off Python recovery code changes execution state, not the original program body. Printed Table 1 totals 1,232 selected error cases and gives GPT-4 about 73.0% proceed/38.7% correct; abstract's 1,185 and 72.8%/39.6% exclude a 47-case LiveCodeBench control. CodeNet fine-tuning is a separate 228-case holdout. No local co-resident or serial remote-access result. See docs/healer-runtime-state-versus-code-revision-2026-12-02.md."
   }
 ]
