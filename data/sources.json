@@ -6827,5 +6827,21 @@
     "published": "undated, checked 2026-12-02",
     "url": "https://support.apple.com/en-ie/guide/security-pdf/sec15bfe098e/1/web/1",
     "note": "Documents app sandbox, signed entitlements, background-execution limits, and controlled writable/executable memory on ordinary Apple mobile platforms. Not a specific process-policy measurement or Drexel outcome. See docs/platform-policy-boundaries-2026-11-27.md, 2 December addendum."
+  },
+  {
+    "id": "JIANG-CASCADE-ICSE-SEIP-2026",
+    "publisher": "Jiang, Kovuri, Tao, and Tan; ICSE-SEIP 2026",
+    "title": "CASCADE: LLM-powered JavaScript Deobfuscator at Google",
+    "published": "2026-04",
+    "url": "https://shanjiang98.github.io/assets/pdf/papers/cascade.pdf",
+    "note": "Selected Obfuscator.IO JavaScript: 11,604/11,655 correct prelude locations conditional on response; 11,610/11,736 separate transformation completions under a crash/timeout failure rule, without all-literals-correct measurement. Authors report Google production use; neither metric is live malware-detection sensitivity or a Drexel endpoint outcome. See docs/cascade-deobfuscation-versus-live-defender-outcome-2026-12-02.md."
+  },
+  {
+    "id": "GOOGLE-JSIR-PINNED-2026-12-02",
+    "publisher": "Google first-party JSIR repository at pinned commit",
+    "title": "JSIR public source tree",
+    "published": "checked 2026-12-02",
+    "url": "https://github.com/google/jsir/tree/14045e82cb653be203cbeb9c5f2be193993823d5",
+    "note": "Read-only inventory found prelude-extraction and dynamic-constant-propagation source but no visible full CASCADE service, prompt/evaluation archive, or production records in the pinned tree. No source was run. See docs/cascade-deobfuscation-versus-live-defender-outcome-2026-12-02.md."
   }
 ]

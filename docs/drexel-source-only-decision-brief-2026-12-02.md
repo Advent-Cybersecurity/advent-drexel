@@ -81,4 +81,6 @@ The [ANUBIS workshop study](anubis-detection-outcome-and-denominator-boundary-20
 
 [Fard et al.'s shape-shifting cover-file study](shape-shifting-cover-files-versus-runtime-adaptation-2026-12-02.md) shows a different AI-enabled polymorphism: model-assisted encoding during preparation, then victim-side decoding without a model. Its 28-person file-outlier study and selected generated-content detectors do not observe a running payload, an endpoint agent, or a serial revision lineage. Polymorphic appearance alone cannot fill the Drexel adaptation or defender cells.
 
+[Google's CASCADE deobfuscation study](cascade-deobfuscation-versus-live-defender-outcome-2026-12-02.md) supplies a defender-side counterpoint: a model and compiler pipeline recover strings in selected Obfuscator.IO JavaScript files. Its 98.93% prepared-file transformation-completion result is not an all-literals-correct fraction, malicious-verdict sensitivity, or live EDR result; the full service and production records are not public in the inspected release. It supports a bounded claim that selected obfuscation remains analyzable, not that Drexel would be detected or invisible.
+
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.
