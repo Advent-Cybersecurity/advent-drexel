@@ -6371,5 +6371,13 @@
     "published": "accessed 2026-12-02",
     "url": "https://github.com/DeepCommit-ai/SWE-Milestone/tree/17a8f1593e172e26b36cea15e2b30fb9536c93f5",
     "note": "Pinned README specifies persistent development container, git-tag snapshots, and one-time isolated evaluation containers. Read-only review; no benchmark or model executed. See docs/swe-milestone-continuous-workspace-versus-resident-code-2026-12-02.md."
+  },
+  {
+    "id": "CHOI-ALIBI-STATIC-TRIAGE-2026",
+    "publisher": "Choi et al., original arXiv preprint",
+    "title": "ALIBI: Adversarial Legitimacy Injection in Binary Input against LLM Malware Analyzers",
+    "published": "2026-09-17",
+    "url": "https://arxiv.org/html/2609.19722v1",
+    "note": "Non-executed file content affects static LLM triage on selected frozen malware sets: initial Gemini 30/35 PE benign flips; concurrent verification-prompt comparison 29/35 vs 15/35. Separate Windows Defender file-scan side observation 10/39 original detections lost. No endpoint runtime, same-process revisions, or universal invisibility result. See docs/alibi-static-triage-versus-endpoint-visibility-2026-12-02.md."
   }
 ]

@@ -325,6 +325,8 @@ The following choices make the **research question** tractable without claiming 
 
    [Huang et al.'s MAMBA+ study](mamba-behavior-obfuscation-defender-boundary-2026-12-02.md) supplies a useful measurement boundary. Its reported 84.28% F1 and 17.38% false-negative rate for process-split API traces are offline ATT&CK-technique classification metrics under Cuckoo-derived labels. The transformations were applied to recorded traces; no modified binary was re-executed. Its selected Sality case both retained multiple technique labels and missed two. This is evidence that behavior classification can survive some alterations while having limits, not an estimate of real endpoint alerting or Drexel invisibility.
 
+   [Choi et al.'s ALIBI study](alibi-static-triage-versus-endpoint-visibility-2026-12-02.md) changes non-executed file content and measures static LLM triage. Gemini's first comparison flips 30/35 baseline-malicious PE verdicts; a separate concurrent control yields 29/35 without and 15/35 with verification prompting. A Windows Defender file-scan side observation loses 10/39 original detections, a different mechanism and denominator. None of these is a configured endpoint run of active Drexel revisions or a universal invisibility estimate.
+
 
 This synthesis does not rank these choices by an invented likelihood. The immediate evidence gap is **conjunctive**: strong component precedents sit in different systems, and the public record does not yet join model authorship, active versions, one continuing process, and two independent post-change remote results.
 
