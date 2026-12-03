@@ -6747,5 +6747,29 @@
     "published": "2026-06-17",
     "url": "https://www.sysdig.com/blog/llmjacking-evolved-attackers-are-using-stolen-ai-compute-to-build-offensive-agentic-tools",
     "note": "Captured requests to an exposed external Ollama server show a developing agent controller on private practice targets over 12 and 14 June. Two instruction stages each have three textual versions, attributed to actor-side iteration; no model-authored active payload revision, same target process, after-each remote task, endpoint-local custom model, or named defender outcome. See docs/sysdig-stolen-inference-controller-iteration-boundary-2026-12-02.md."
+  },
+  {
+    "id": "XU-ORISA-LOCAL-LLM-FORENSICS-2026",
+    "publisher": "Xu et al.; IEEE Symposium on Security and Privacy 2026, author camera-ready paper",
+    "title": "Recovering and Rehosting Mobile Local LLM Conversations and Contexts via Memory Forensics",
+    "published": "2026-07-01",
+    "url": "https://haichuanxuken.github.io/pdfs/ORISA_camera_ready.pdf",
+    "note": "Controlled post-incident Android local-LLM memory recovery across 60 selected app/model/context configurations; 100% of active-window tokens and cache tensors recovered under its capture protocol. Requires acquired memory and disk images. Not a live endpoint-detection trial or evidence of Drexel's revision chain. See docs/local-model-observability-boundary-2026-12-02.md."
+  },
+  {
+    "id": "XU-ORISA-PINNED-ARTIFACT-2026",
+    "publisher": "Xu et al.; first-party ORISA repository",
+    "title": "ORISA public artifact inventory at pinned commit",
+    "published": "2026-05-14",
+    "url": "https://github.com/CyFI-Lab-Public/ORISA/tree/6e43a938cb06559cd8ff042760e7c69cbe2b8cdc",
+    "note": "Read-only tree inventory contains utilities and a small test inventory; no complete 60-configuration raw results or clearly complete ORISA program were found. Paper aggregates remain author-reported. See docs/local-model-observability-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MICROSOFT-DEFENDER-LOCAL-AGENT-INVENTORY-2026",
+    "publisher": "Microsoft Defender for Endpoint product documentation",
+    "title": "Discover local AI agents with Microsoft Defender for Endpoint",
+    "published": "2026-11-03",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents",
+    "note": "Describes supported local-agent and MCP inventory on eligible onboarded endpoints. A process-based inventory entry does not prove prompt use or AI-service access; no sensitivity denominator for arbitrary custom runtimes or Drexel. See docs/local-model-observability-boundary-2026-12-02.md."
   }
 ]

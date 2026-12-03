@@ -69,4 +69,6 @@ The [ANUBIS workshop study](anubis-detection-outcome-and-denominator-boundary-20
 
 [Marchetto's VirusTotal study](virustotal-delay-versus-endpoint-outcome-2026-12-02.md) illustrates a second denominator error to avoid: an undetected file verdict lasting 23 days is not 23 days of active process survival. Its 54% sandbox-rule non-trigger group includes possible execution and environment failures, not just successful evasion. Neither result establishes a named endpoint's alert, prevention, or post-revision task outcome.
 
+[Local-model observability evidence](local-model-observability-boundary-2026-12-02.md) narrows the placement claim further. ORISA recovers selected local-model conversation state after acquiring Android process memory; Microsoft's product documentation describes inventory for supported local agents on eligible onboarded endpoints. Forensic recovery and inventory are different from a live alert, and neither establishes that a custom Drexel system would be detected. Conversely, no provider-side inference traffic cannot support an endpoint-invisibility claim.
+
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.
