@@ -6123,5 +6123,13 @@
     "published": "2026-07-22",
     "url": "https://www.sciencedirect.com/science/article/pii/S2666281726000879/pdf",
     "note": "Original controlled MCP memory-forensics study: separate workflow snapshots recover 18/18 prompt-configuration artifact cells; combined multi-client snapshot recovers 12/18. Recovered tool calls and responses do not prove active executable revision or remote task. Missing volatile artifact is not proof of absence. See docs/mcp-memory-forensic-evidence-boundary-2026-12-02.md."
+  },
+  {
+    "id": "NAGY-CHOPCHOP-2026",
+    "publisher": "Nagy et al., Proceedings of the ACM on Programming Languages (POPL)",
+    "title": "ChopChop: A Programmable Framework for Semantically Constraining the Output of Language Models",
+    "published": "2026-01-08",
+    "url": "https://arxiv.org/html/2509.00360",
+    "note": "Original peer-reviewed semantic-constrained-decoding study. Ten restricted equivalence prompts and a 72/809 supported TypeScript compile cohort; no live service, local deployment budget, after-version remote task, or defender outcome. See docs/chopchop-semantic-decoding-admission-boundary-2026-12-02.md."
   }
 ]
