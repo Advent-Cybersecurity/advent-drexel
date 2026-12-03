@@ -39,6 +39,8 @@ The frozen purposive 31-case ledger has **zero documented or reported after-each
 
 **Third:** require an independent functional oracle, including a baseline task, per-version fresh task, negative or no-op control, and regression or rollback record. [Passerine](passerine-cogenerated-test-oracle-boundary-2026-12-02.md) and [SRE-Marathon](sre-marathon-persistent-agent-versus-active-repair-2026-12-02.md) explain why self-authored tests or a briefly healthy status are weak substitutes.
 
+[MCP-GRANITE's released scorer](mcp-granite-local-tool-granularity-oracle-boundary-2026-12-02.md) makes this distinction concrete: it checks required final-answer words but does not inspect final simulator state, although the paper describes state-based completion. Its full study outputs are absent from the release, leaving the published completion oracle unresolved. A Drexel outcome must be checked from the task itself, not from a model's assertion of success.
+
 **Fourth:** report defender outcomes only as bounded observations of a named collection and policy state, with the same trial/version identifiers. Static classifiers, abstract graph rewrites, altered offline API traces, and incident alerts answer different questions.
 
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.

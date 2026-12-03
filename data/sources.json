@@ -6563,5 +6563,21 @@
     "published": "2026",
     "url": "https://huggingface.co/datasets/agent-perf-bench/AgentPerfBench/raw/722f2b9d8a6acd222811f4e210a96865f774f6ee/README.md",
     "note": "Pinned card records 3,197 serving-sweep rows, successful-request filtering, three-request warmup, fitted synthetic-profile limits and closed-loop concurrency. Paper artifact URL is an anonymized placeholder; title/counts support identification. See docs/agentperfbench-agentic-serving-versus-endpoint-footprint-2026-12-02.md."
+  },
+  {
+    "id": "PASCHALIDES-MCP-GRANITE-2026",
+    "publisher": "Paschalides et al., arXiv preprint",
+    "title": "MCP-GRANITE Benchmark: GRANularity Interface TEsting for MCP-Based LLM Agents",
+    "published": "2026-09-21",
+    "url": "https://arxiv.org/html/2609.24161",
+    "note": "Reports 8,748 local T4-workstation mock-server runs and tool-interface effects, but paper task-completion state/output definition differs from released final-answer substring scorer. Complete outcomes absent from repository. See docs/mcp-granite-local-tool-granularity-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "PASCHALIDES-MCP-GRANITE-ARTIFACT-2026",
+    "publisher": "Paschalides et al., first-party release",
+    "title": "MCP-GRANITE Benchmark Release",
+    "published": "2026",
+    "url": "https://github.com/dpasch01/mcp-granite/tree/fbc29280813e9f091e2933b66dc0474c7f6f2cfd",
+    "note": "Pinned README and evaluator source state that completion checks only final-answer substrings and does not validate final simulator state. Four sample records only; full 8,748 outputs planned separately. Read-only inspection; no artifact run. See docs/mcp-granite-local-tool-granularity-oracle-boundary-2026-12-02.md."
   }
 ]
