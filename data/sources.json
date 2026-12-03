@@ -6587,5 +6587,13 @@
     "published": "2026-11-01",
     "url": "https://arxiv.org/html/2611.01930",
     "note": "Controlled benign command study: 18/156 selected prompting invocations return status zero without effect under closed input. Hidden final-state verifiers distinguish agent claims and task completion in 25 paired tasks; selected five-model/15-pair trap condition changes false claims 34 to 9 with process-state receipts. No resident code revision/remote-access or defender outcome. See docs/receipt-tool-return-versus-completed-effect-2026-12-02.md."
+  },
+  {
+    "id": "MUNGELL-ELAGENT-2026",
+    "publisher": "MunGell, creator repository",
+    "title": "elagent: self-improving Emacs agent harness",
+    "published": "2026",
+    "url": "https://github.com/MunGell/elagent/tree/4cb51e96c73b2dbf129df1a9f17af2b5b56e7ab3",
+    "note": "Pinned same-interpreter Lisp reload mechanism after subprocess ERT, with fixed no-op health check. Model-loop tests stub inference; no published live-model two-revision lineage, remote task, or defender result. Source-only inspection; no code run. See docs/elagent-live-emacs-self-edit-mechanism-boundary-2026-12-02.md."
   }
 ]
