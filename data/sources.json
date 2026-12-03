@@ -6611,5 +6611,21 @@
     "published": "2026",
     "url": "https://github.com/GLEAM-Lab/intact-bash-mod/tree/b1025dece303df88f3ba025e2bb64548a89740c8",
     "note": "Pinned first-party Windows Bash-tool delivery artifact, not complete production corpus, six-path benchmark dataset, or live model-code lineage. Read-only inspection, no artifact run. See docs/intact-intent-execution-correspondence-boundary-2026-12-02.md."
+  },
+  {
+    "id": "RAJENDRAN-LOCAL-CODING-GX10-2026",
+    "publisher": "Adithya Rajendran, creator benchmark release",
+    "title": "DGX Spark Benchmarks: Local Coding Agents (pinned October snapshot)",
+    "published": "2026-10-25",
+    "url": "https://github.com/Adithya-Rajendran/dgx-spark-benchmarks/tree/f69a046e4b43c5f477f42e59debdbe3aca20edd7",
+    "note": "Seven local-workstation model/server configurations, 18 primary fresh-PR and 11 Pro tasks, hidden-test grading, per-attempt data and GPU-only telemetry on one 128-GB GX10. Server and coding microVM are separate; no co-resident payload, serial active revisions or remote task. Pinned commit has post-v0.3.0 additions. See docs/rajendran-local-coding-agent-host-budget-boundary-2026-12-02.md."
+  },
+  {
+    "id": "CHOI-AGENT-RESOURCE-DYNAMICS-2026",
+    "publisher": "Choi et al., arXiv preprint v2",
+    "title": "Not All AI Agents Are Equal: Characterizing Resource and Performance Dynamics",
+    "published": "2026-10-12",
+    "url": "https://arxiv.org/html/2609.19947",
+    "note": "Recorded Gemini-API agent trajectories replayed on a 24-vCPU/216-GB Azure VM; coding tool CPU, disk and container memory differ by benchmark. Excludes remote model GPU and is not a whole-agent or endpoint-local budget. See docs/choi-agent-resource-replay-boundary-2026-12-02.md."
   }
 ]
