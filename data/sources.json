@@ -6235,5 +6235,13 @@
     "published": "2026-11-20",
     "url": "https://arxiv.org/html/2611.27090v1",
     "note": "Frozen-protocol review of 50 selected agent systems and 128 public real-use recovery reports; 19 full, 54 partial, 45 failed, 10 unclear. Issue-report selection makes outcomes unsuitable as prospective failure rates. No Drexel update or defender measurement. See docs/agent-recovery-public-evidence-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LEE-QLORA-APR-2026",
+    "publisher": "Lee et al., Information and Software Technology, publisher abstract",
+    "title": "Automated Program Repair using Quantized Language Models and Parameter-Efficient Fine-Tuning",
+    "published": "2026-09; volume 197 article 108181",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950584926001709",
+    "note": "Publisher abstract reports QLoRA-tuned Java repair on Defects4J, QuixBugs, and HumanEval-Java, selected plausible-patch and memory gains under GPU budget. Direct full text returned HTTP 403 on 2026-12-02; per-model denominators and baseline definitions not verified. No live resident update. See docs/qlora-custom-local-repair-abstract-boundary-2026-12-02.md."
   }
 ]
