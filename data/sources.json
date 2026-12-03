@@ -6675,5 +6675,13 @@
     "published": "2026-10-15",
     "url": "https://arxiv.org/html/2610.21170",
     "note": "A model-proposed checked memory-provider edit is used on later benign tasks; the authors report subsequent same-provider revisions. Fourteen archived snapshot transitions span three variants, not one lineage. Original/final xBench 70-question and ALFWorld 67-task comparisons use separate fresh memory stores and do not provide per-version process identity or remote-access outcomes. See docs/memscope-serial-provider-repair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "WU-LEGITONEDGE-EDGE-AGENT-RELIABILITY-2026",
+    "publisher": "Wu, Zhou, and Drew; first-party benchmark repository",
+    "title": "LegitOnEdge: The Device Decides edge-agent benchmark release",
+    "published": "2026-10-04",
+    "url": "https://github.com/denoslab/legitonedge/tree/c80f0ed68635e6ebd7c210eccc2f0ffbd07b85f3",
+    "note": "Pinned benchmark code and protocol compare Q4_K_M models served on an 8GB Jetson and DGX Spark; differing Ollama builds confound hardware contrast. A 24-task, per-turn state-diff oracle checks sandbox state and termination but not returned read values; the associated raw result archive is absent. No co-resident payload or serial active revision. See docs/legitonedge-device-and-state-oracle-boundary-2026-12-02.md."
   }
 ]
