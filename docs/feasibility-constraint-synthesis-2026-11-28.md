@@ -303,6 +303,7 @@ The following choices make the **research question** tractable without claiming 
 
    [Huang et al.'s MAMBA+ study](mamba-behavior-obfuscation-defender-boundary-2026-12-02.md) supplies a useful measurement boundary. Its reported 84.28% F1 and 17.38% false-negative rate for process-split API traces are offline ATT&CK-technique classification metrics under Cuckoo-derived labels. The transformations were applied to recorded traces; no modified binary was re-executed. Its selected Sality case both retained multiple technique labels and missed two. This is evidence that behavior classification can survive some alterations while having limits, not an estimate of real endpoint alerting or Drexel invisibility.
 
+
 This synthesis does not rank these choices by an invented likelihood. The immediate evidence gap is **conjunctive**: strong component precedents sit in different systems, and the public record does not yet join model authorship, active versions, one continuing process, and two independent post-change remote results.
 
 The [constraint-substitution map](constraint-substitution-map-2026-11-28.md) aligns each possible narrowing with the precise resource, timing, admission, continuity, environment, or observation claim it would test. It keeps useful adjacent designs from being counted as a strict Drexel result.
