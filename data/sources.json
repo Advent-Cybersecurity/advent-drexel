@@ -6419,5 +6419,13 @@
     "published": "2026-10-04",
     "url": "https://arxiv.org/html/2610.04824v1",
     "note": "Model Designer may revise symbolic executable program, but reported 92.6% GSM-Symbolic and 20.1% augmented GAIA reuse avoids new authoring; transfer executions have no model call. Claude Sonnet 4.6; no two accepted live versions in one resident remote-access process or after-each task. See docs/abcagent-program-reuse-versus-serial-active-revision-2026-12-02.md."
+  },
+  {
+    "id": "LIM-CLITES-LITHE-LIVE-CONTROLLER-2026",
+    "publisher": "Lim and Clites, original arXiv v1 manuscript",
+    "title": "LITHE: Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux",
+    "published": "2026-03-08",
+    "url": "https://arxiv.org/html/2603.07442v1",
+    "note": "Reported two model-generated probing controllers and a third compensation controller hot-swapped into one continuing prepared 1 kHz robot loop. Qwen2.5-Coder-7B ran on an external workstation; physical observations, not after-each remote-access tasks. No released process/version hashes, local-on-robot model budget, or defender result. See docs/lithe-model-authored-live-controller-chain-2026-12-02.md."
   }
 ]
