@@ -6659,5 +6659,13 @@
     "published": "2026-10",
     "url": "https://dl.acm.org/doi/pdf/10.1145/3832284",
     "note": "GPT-4o framework produces one repository adaptation patch. Test oracle N=259/65.2% and separate manual oracle N=693/62.3%; combined 63.1% is mixed-oracle. No live same-process serial revisions or endpoint-local inference. See docs/adaptagent-repository-code-adaptation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "JIMENEZ-CARRERO-JETSON-LOCAL-AGENT-2026",
+    "publisher": "Jiménez Carrero, first-party local-agent-arena repository",
+    "title": "Choosing a Local Coding Model for Jetson Orin Nano 8GB with pi",
+    "published": "2026-10-03",
+    "url": "https://github.com/jimenezcarrero/local-agent-arena/tree/0284b729a45d25644a7164589b286af0b018d962",
+    "note": "One 8GB Jetson with 2GB swap runs selected local coding-agent sessions. Three phase-H Ornith 65K runs report 11/11 green cumulative-test checkpoints and zero server restarts, but turn 11 adds no test, holdout isolation is unproven, and kernel kill history was lost. No co-resident payload or serial live revision. See docs/jetson-local-agent-session-boundary-2026-12-02.md."
   }
 ]
