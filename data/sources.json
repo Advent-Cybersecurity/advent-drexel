@@ -6155,5 +6155,29 @@
     "published": "accessed 2026-12-02; original file date not verified",
     "url": "https://raw.githubusercontent.com/PranavMishra28/kryn/f5ba58a65b5ba47bb93d287f3ea4cd554fac59a4/research/EXTERNAL.md",
     "note": "Pinned current research record distinguishes guard-aborted calibration, corrected SymPy one-task result, six-task external slice, environment faults, resource interruptions, and unpublished raw private traces. Snapshot access date used; original file publication date not independently established. See docs/kryn-occupied-laptop-local-agent-boundary-2026-12-02.md."
+  },
+  {
+    "id": "BENYOVSZKY-HEALING-AGENT-README-2026",
+    "publisher": "Healing Agent project creator, pinned first-party repository",
+    "title": "Healing Agent project documentation",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://github.com/matebenyovszky/healing-agent/tree/d24c46cdc867d24ebe0809d388377941aed131c2",
+    "note": "Creator-described model-directed Python function repair and data-drift examples. No public joined two-version same-process remote-task trace or defender result. See docs/healing-agent-in-process-reload-evidence-boundary-2026-12-02.md."
+  },
+  {
+    "id": "BENYOVSZKY-HEALING-AGENT-LOOP-2026",
+    "publisher": "Healing Agent project, pinned implementation",
+    "title": "In-process healing loop and module reload",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://github.com/matebenyovszky/healing-agent/blob/d24c46cdc867d24ebe0809d388377941aed131c2/healing_agent/healing_agent.py",
+    "note": "After model-proposed function replacement and gates, compiles changed module source into a new module object in current interpreter and re-invokes the function. Source mechanism, not an independently observed serial live-revision success rate. See docs/healing-agent-in-process-reload-evidence-boundary-2026-12-02.md."
+  },
+  {
+    "id": "BENYOVSZKY-HEALING-AGENT-LIVE-TESTS-2026",
+    "publisher": "Healing Agent project, pinned acceptance-scenario source",
+    "title": "Data-drift live acceptance scenarios",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://github.com/matebenyovszky/healing-agent/blob/d24c46cdc867d24ebe0809d388377941aed131c2/tests/test_data_drift.py",
+    "note": "Each provider-gated scenario uses a separate temporary module, one triggering repair, and fresh re-import checks; workbook case permits retries. No published per-version process and independent remote-task trace. See docs/healing-agent-in-process-reload-evidence-boundary-2026-12-02.md."
   }
 ]
