@@ -6083,5 +6083,13 @@
     "published": "2026-11-18",
     "url": "https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations",
     "note": "Selected field investigations separate anomaly/alert from taken or recommended response and vary in ARTEX attribution confidence; no two-version resident update chain. See docs/field-ai-attribution-and-defender-correlation-2026-12-02.md."
+  },
+  {
+    "id": "HOULAMY-SPLITBENCH-2026",
+    "publisher": "Houlamy et al., arXiv version 1",
+    "title": "Who Grades the Agent? Privilege Separation for Coding-Agent Benchmarks",
+    "published": "2026-11-20",
+    "url": "https://arxiv.org/html/2611.27860",
+    "note": "Original protected-grader study; paired-verdict and distinct attack-campaign denominators are conditional, and running-service tasks are explicitly outside its implemented scope. See docs/splitbench-trusted-oracle-running-service-boundary-2026-12-02.md."
   }
 ]
