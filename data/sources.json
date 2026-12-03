@@ -6843,5 +6843,29 @@
     "published": "checked 2026-12-02",
     "url": "https://github.com/google/jsir/tree/14045e82cb653be203cbeb9c5f2be193993823d5",
     "note": "Read-only inventory found prelude-extraction and dynamic-constant-propagation source but no visible full CASCADE service, prompt/evaluation archive, or production records in the pinned tree. No source was run. See docs/cascade-deobfuscation-versus-live-defender-outcome-2026-12-02.md."
+  },
+  {
+    "id": "ZHOU-JSIMPLIFIER-NDSS-2026",
+    "publisher": "Zhou, Ying, Chai, and Wang; NDSS 2026",
+    "title": "From Obfuscated to Obvious: A Comprehensive JavaScript Deobfuscation Tool for Security Analysis",
+    "published": "2026-02",
+    "url": "https://www.ndss-symposium.org/wp-content/uploads/2026-f2198-paper.pdf",
+    "note": "44,421 selected malicious/benign JS files processed in an arm excluding the optional LLM Humanizer; 400/400 syntactically correct on a detailed subset and 83/100 semantically consistent on a separate subset. No live endpoint alert or serial-revision result. See docs/jsimplifier-processing-versus-semantic-and-defender-outcome-2026-12-02.md."
+  },
+  {
+    "id": "XINGTULAB-JSIMPLIFIER-PINNED-2026-12-02",
+    "publisher": "XingTuLab first-party repository at pinned commit",
+    "title": "JSIMPLIFIER public source tree",
+    "published": "checked 2026-12-02",
+    "url": "https://github.com/XingTuLab/JSIMPLIFIER/tree/eaa72ae63758957ac95b2f5e3391fefb96827987",
+    "note": "Read-only inventory found implementation source, no visible large raw result archive in the GitHub tree. No code was run. See docs/jsimplifier-processing-versus-semantic-and-defender-outcome-2026-12-02.md."
+  },
+  {
+    "id": "XINGTULAB-JSIMPLIFIER-ZENODO-2025",
+    "publisher": "Zhou et al. first-party Zenodo software deposit",
+    "title": "JSIMPLIFIER",
+    "published": "2025-11-05",
+    "url": "https://zenodo.org/records/17531662",
+    "note": "Deposit lists one 3.0-GB archive. Metadata was inspected, but archive and malware samples were not downloaded or run. See docs/jsimplifier-processing-versus-semantic-and-defender-outcome-2026-12-02.md."
   }
 ]
