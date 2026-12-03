@@ -94,4 +94,6 @@ The [ANUBIS workshop study](anubis-detection-outcome-and-denominator-boundary-20
 
 [Google's already audited Agent Runtime detection documentation](agent-runtime-telemetry-boundary-2026-11-28.md) names modified-malicious-artifact and remote-command findings and states that its watcher may take up to one minute to begin collecting. It stores no collected information when analysis identifies no incident. This is a Preview product surface for supported hosted agents, not a measured detection rate. A later D claim must bind the sensor's actual readiness and module state to each active version and task; an empty findings view cannot by itself prove that no relevant event was collected or that the activity was invisible.
 
+[Elastic's first-party detection-engineering report](elastic-runtime-telemetry-versus-detection-outcome-2026-12-02.md) describes product-versioned Windows memory-operation and macOS dynamic-library-load telemetry, and a same-process rule for one selected script behavior. Its qualitative test account gives no sensitivity or false-positive denominator for that rule, and no model-driven live-revision trial. It is an observation-surface source, not a Drexel detector outcome.
+
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.
