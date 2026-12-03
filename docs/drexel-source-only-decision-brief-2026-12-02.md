@@ -1,8 +1,10 @@
 # Project Drexel: source-only feasibility decision brief
 
-**Advent Cybersecurity · 2 December 2026 · working synthesis**
+**Advent Cybersecurity · 2 December 2026 · eight-hour source-review synthesis**
 
-This brief consolidates the [2 December source log](research-log-2026-12-02.md) and earlier [31-case evidence audit](claim-chain-coverage-and-bottlenecks-2026-11-28.md). It is not a new empirical result, a revision of the [deposited v0.4 paper](../paper/drexel-feasibility-v0.4.tex), or an estimate of attack success. No model, malware, defender, endpoint, or benchmark was tested in this source-only window. The brief should be rechecked at the close of the requested research period.
+This brief consolidates the [2 December source log](research-log-2026-12-02.md) and earlier [31-case evidence audit](claim-chain-coverage-and-bottlenecks-2026-11-28.md). The requested source-only interval ran from 15:51:52 to 23:51:52 EST on 2 December 2026; this is the closing review. It is not a new empirical result, a revision of the [deposited v0.4 paper](../paper/drexel-feasibility-v0.4.tex), or an estimate of attack success. No model, malware, defender, endpoint, or benchmark was tested.
+
+The source registry contains 879 distinct IDs and URLs at cutoff, compared with 666 before this interval. This is an activity and provenance count, not a systematic literature denominator or an efficacy sample. The fixed 31-case ledger was not enlarged by the newer source screens.
 
 ## Decision as of this review
 
