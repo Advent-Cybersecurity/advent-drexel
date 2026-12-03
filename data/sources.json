@@ -6242,7 +6242,7 @@
     "title": "Automated Program Repair using Quantized Language Models and Parameter-Efficient Fine-Tuning",
     "published": "2026-09; volume 197 article 108181",
     "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950584926001709",
-    "note": "Publisher abstract reports QLoRA-tuned Java repair on Defects4J, QuixBugs, and HumanEval-Java, selected plausible-patch and memory gains under GPU budget. Direct full text returned HTTP 403 on 2026-12-02; per-model denominators and baseline definitions not verified. No live resident update. See docs/qlora-custom-local-repair-abstract-boundary-2026-12-02.md."
+    "note": "Publisher abstract and indexed article text report QLoRA-tuned Java repair. The 51%/71% memory and 27%/5% plausible-patch comparisons are against full fine-tuning at CodeGen/InCoder 6B; a 16B versus 6B comparison under 24 GB inference memory trades 35% more plausible patches for 2.90x inference time. Direct full text returned HTTP 403 on 2026-12-02; full tables and per-benchmark denominators not verified. No live resident update. See docs/qlora-custom-local-repair-abstract-boundary-2026-12-02.md."
   },
   {
     "id": "HUANG-MAMBA-PLUS-2026",
