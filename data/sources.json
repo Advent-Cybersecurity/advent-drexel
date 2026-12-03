@@ -6939,5 +6939,13 @@
     "published": "2026-11-29 (v2); checked 2026-12-02",
     "url": "https://arxiv.org/html/2611.18856",
     "note": "Executable agent-harness optimization across selected compatible benchmark/model interfaces. An Opus-evolved harness initially scores below Gemini's seed in all four tested domains; ten paired coding source runs show a 2.36-point mean SIM continuation advantage. Separate episodes, fixed policy weights, no local custom model, same-process remote-access lineage, or defender outcome. See docs/self-improvement-memory-model-and-task-transfer-2026-12-02.md."
+  },
+  {
+    "id": "MICROSOFT-BOXBOX-PINNED-2026-11-30",
+    "publisher": "Microsoft first-party source release",
+    "title": "BOXBOX and PerfRace research implementation",
+    "published": "2026-11-30 pinned commit; checked 2026-12-02",
+    "url": "https://github.com/microsoft/DKI_LLM/tree/80d78e7156c7a68489a50a893e6d29c91cb47142/BOXBOX",
+    "note": "Read-only source inspection: fixed kernel imports commit-addressed Python runtime package in its host interpreter, transfers state and the same terminal-session object, and records provisional/rollback transitions. Target workspace is in a separate container; tests use fake runtimes; no inspected raw model-authored two-version run with OS process witness or after-each remote task. See docs/boxbox-harness-hot-reload-versus-one-process-2026-12-02.md."
   }
 ]
