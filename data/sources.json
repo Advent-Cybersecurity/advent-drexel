@@ -6179,5 +6179,21 @@
     "published": "accessed 2026-12-02; original file date not verified",
     "url": "https://github.com/matebenyovszky/healing-agent/blob/d24c46cdc867d24ebe0809d388377941aed131c2/tests/test_data_drift.py",
     "note": "Each provider-gated scenario uses a separate temporary module, one triggering repair, and fresh re-import checks; workbook case permits retries. No published per-version process and independent remote-task trace. See docs/healing-agent-in-process-reload-evidence-boundary-2026-12-02.md."
+  },
+  {
+    "id": "KASNESIS-WACTORZ-EDGE-2026",
+    "publisher": "Kasnesis et al., original arXiv extended demonstration paper",
+    "title": "Wactorz: Self-Writing LLM Agents That Discover, Repair, and Migrate at the Edge",
+    "published": "2026-11-22",
+    "url": "https://arxiv.org/html/2611.29619v1",
+    "note": "One recorded hosted-model actor repair with counter-state continuation, followed by stop and re-spawn migration to Raspberry Pi. Authors report no systematic repair rate and say restored liveness did not preserve requested intent. See docs/wactorz-edge-actor-repair-continuity-boundary-2026-12-02.md."
+  },
+  {
+    "id": "WALDIEZ-WACTORZ-REPAIR-TESTS-2026",
+    "publisher": "Wactorz project, pinned first-party tests",
+    "title": "Dynamic actor self-repair tests",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://github.com/waldiez/wactorz/blob/982d724e000b86eb0469db139ed99f66ab35bf16/tests/test_dynamic_agent_self_repair.py",
+    "note": "Scripted-provider tests check active repaired process() dispatch, old program-task teardown, and failed-then-working two-answer retry. Separate from hosted-model recorded demo; no two successful accepted versions with independent tasks. See docs/wactorz-edge-actor-repair-continuity-boundary-2026-12-02.md."
   }
 ]
