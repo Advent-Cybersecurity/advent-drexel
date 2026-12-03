@@ -6739,5 +6739,13 @@
     "published": "2026-08-28",
     "url": "https://link.springer.com/article/10.1007/s11416-026-00663-8",
     "note": "Small installed-AV file-scan arm and distinct VirusTotal arms (7,623 initial; 1,298 longitudinal). About 5% lacking selected engine verdict after 23 days is not active endpoint survival. No sandbox IDS rule for 54% of 7,623 files has multiple possible causes, including failed execution and absent infrastructure. No Drexel version/process/task/defender trial. See docs/virustotal-delay-versus-endpoint-outcome-2026-12-02.md."
+  },
+  {
+    "id": "SYSDIG-STOLEN-INFERENCE-CONTROLLER-2026",
+    "publisher": "Clark and Sysdig Threat Research Team, first-party field report",
+    "title": "LLMjacking evolved: Attackers are using stolen AI compute to build offensive agentic tools",
+    "published": "2026-06-17",
+    "url": "https://www.sysdig.com/blog/llmjacking-evolved-attackers-are-using-stolen-ai-compute-to-build-offensive-agentic-tools",
+    "note": "Captured requests to an exposed external Ollama server show a developing agent controller on private practice targets over 12 and 14 June. Two instruction stages each have three textual versions, attributed to actor-side iteration; no model-authored active payload revision, same target process, after-each remote task, endpoint-local custom model, or named defender outcome. See docs/sysdig-stolen-inference-controller-iteration-boundary-2026-12-02.md."
   }
 ]
