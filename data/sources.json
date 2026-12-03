@@ -6467,5 +6467,21 @@
     "published": "2026",
     "url": "https://github.com/open-agent-infra/agent-sys-bench/tree/d653ab28354d8d6f7a6562396640b2f6f865fa7a",
     "note": "Pinned first-party Docker/component instrumentation scaffold with ten default settings. The repository was inspected as text only; no benchmark or agent was executed. See docs/agentsysbench-whole-agent-resource-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MITTAL-AGENT-HORIZON-2026",
+    "publisher": "Mittal, original arXiv v1 preprint",
+    "title": "How Fast Do Agents Rot? An Empirical Study of Long-Horizon Degradation in LLM Agents for Production Decision-Making",
+    "published": "2026-08-31",
+    "url": "https://arxiv.org/pdf/2609.01660",
+    "note": "10,664 independent synthetic trajectories; selected ToolQA cells have 15 trials (one 14) per model/horizon and decline by H=16. Paper says 28/36 geometric fits, released summary 27/36. Forecasted benchmark/production scores use streaming-family per-step accuracies, excluding ToolQA. No live code update or Drexel rate. See docs/agent-horizon-degradation-projection-audit-2026-12-02.md."
+  },
+  {
+    "id": "MITTAL-AGENT-HORIZON-ARTIFACT-2026",
+    "publisher": "Mittal, first-party data and analysis repository",
+    "title": "Agent Horizon Degradation: Code, Raw Trajectories, and Results Trail",
+    "published": "2026",
+    "url": "https://github.com/shubmittal/agent-horizon-degradation/tree/7fd20f6953fcaeb69a9ef38c78a352d3963de1be",
+    "note": "Pinned creator artifact; read-only inspection of RESULTS.md, summary.json, curve_fits.csv, cell_table.csv, runner.py, tasks.py, analysis.py. None executed. See docs/agent-horizon-degradation-projection-audit-2026-12-02.md."
   }
 ]
