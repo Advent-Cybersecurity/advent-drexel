@@ -6355,5 +6355,21 @@
     "published": "accessed 2026-12-02",
     "url": "https://github.com/s20sc/governed-capability-evolution/tree/7db752e0b750ca20bc1ae6d939fcbeeae4dab025",
     "note": "Pinned repository README describes seeded candidate generator, behavioral/PyBullet tracks, and shipped v6-style results. Source inspected read-only; no code or simulation executed. See docs/governed-capability-evolution-serial-upgrade-boundary-2026-12-02.md."
+  },
+  {
+    "id": "DENG-SWE-MILESTONE-ICML-2026",
+    "publisher": "Deng et al., Proceedings of Machine Learning Research / ICML 2026",
+    "title": "SWE-Milestone: Evaluating AI Agents on Continuous Software Evolution",
+    "published": "2026-07; arXiv v4 2026-07-21",
+    "url": "https://arxiv.org/html/2603.13428v4",
+    "note": "98 dependent milestones over seven source repositories; agents modify persistent workspace, but milestone snapshots are scored in isolated containers. Best 38.03% is macro partial-progress score, not resolve rate (8.46% in that configuration). No active two-version resident remote-access chain. See docs/swe-milestone-continuous-workspace-versus-resident-code-2026-12-02.md."
+  },
+  {
+    "id": "DEEPCOMMIT-SWE-MILESTONE-PINNED-ARTIFACT-2026",
+    "publisher": "DeepCommit-ai, first-party benchmark artifact",
+    "title": "SWE-Milestone evaluation harness",
+    "published": "accessed 2026-12-02",
+    "url": "https://github.com/DeepCommit-ai/SWE-Milestone/tree/17a8f1593e172e26b36cea15e2b30fb9536c93f5",
+    "note": "Pinned README specifies persistent development container, git-tag snapshots, and one-time isolated evaluation containers. Read-only review; no benchmark or model executed. See docs/swe-milestone-continuous-workspace-versus-resident-code-2026-12-02.md."
   }
 ]
