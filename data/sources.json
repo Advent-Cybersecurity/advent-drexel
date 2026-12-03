@@ -6795,5 +6795,13 @@
     "published": "2026-06-01",
     "url": "https://mlsec.tu-berlin.de/docs/2026-asiaccs.pdf",
     "note": "Model-assisted offline encoding into selected documentation/script cover files; victim-side decoding requires no LLM. Twenty-eight selected human participants picked the generated file 40% of the time in a three-file outlier task (33% chance); selected generated-content detectors are not endpoint studies. No runtime adaptation or Drexel C. See docs/shape-shifting-cover-files-versus-runtime-adaptation-2026-12-02.md."
+  },
+  {
+    "id": "KASUYA-TANABE-MASUHARA-MULTI-VERSION-OBJECTS-2026",
+    "publisher": "Kasuya, Tanabe, and Masuhara; PPL 2026 author-hosted paper",
+    "title": "Multi-Version Objects: Mediating Object Access in Mixed-Version Programs for Python",
+    "published": "2026",
+    "url": "https://prg.comp.isct.ac.jp/papers/pdf/ppl2026-kasuya.pdf",
+    "note": "Restricted CPython class prototype with versions precompiled before execution, not runtime introduction of new code. Eleven manually assessed rich attribute updates, 9/11 bidirectional mappings after specified extensions; basic-operation throughput about 0.25–0.41x vanilla Python. No model or Drexel chain. See docs/multi-version-object-state-boundary-2026-12-02.md."
   }
 ]
