@@ -6443,5 +6443,13 @@
     "published": "2026-11",
     "url": "https://github.com/eth-sri/vulnerability-propagation",
     "note": "First-party task and evaluation harness for controlled repository-context contrasts. No artifact was executed for Drexel. See docs/agent-code-context-propagation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "TAEL-AGENT-CREATOR-ARTIFACT-2026",
+    "publisher": "Shayini, first-party TAEL Agent release",
+    "title": "TAEL Agent: benchmark report, scoring source, and local model verification",
+    "published": "2026-10-13",
+    "url": "https://github.com/SiddardhaShayini/TAEL_Agent/tree/ea5f1066d06b0b200a7d48f7a82f76247b3bf011",
+    "note": "Reports a 1,545,295,168-byte local fine-tuned GGUF and eight fixed single-prompt CPU benchmark tasks. Git/architecture use keyword scoring, refactoring pass misses no-nesting requirement, and separate qualitative async diagnosis is incorrect. No measured peak concurrent RAM or serial active-code task chain. See docs/tael-small-local-agent-score-boundary-2026-12-02.md."
   }
 ]
