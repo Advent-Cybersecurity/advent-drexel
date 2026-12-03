@@ -6867,5 +6867,21 @@
     "published": "2025-11-05",
     "url": "https://zenodo.org/records/17531662",
     "note": "Deposit lists one 3.0-GB archive. Metadata was inspected, but archive and malware samples were not downloaded or run. See docs/jsimplifier-processing-versus-semantic-and-defender-outcome-2026-12-02.md."
+  },
+  {
+    "id": "MADDILA-META-ENGINEERING-AGENT-2026",
+    "publisher": "Maddila et al.; IEEE Transactions on Software Engineering 2026; open author preprint",
+    "title": "Agentic Program Repair from Test Failures at Scale: A Neuro-symbolic approach with static analysis and test execution feedback",
+    "published": "2026-05-26 journal; arXiv v1 2025-07-24",
+    "url": "https://arxiv.org/pdf/2507.18755",
+    "note": "Custom iCodeLlama-70B patch model approaches a 405B model on selected 210-task PatchGen search/replace arm. Agent's selected 123-case test-pass benchmark and 1589-published/1285-reviewed/405-landed production diffs have distinct denominators. Human-reviewed repository landing is not active same-process serial code revision. Table 4 class-precision prose conflicts with displayed table. See docs/meta-engineering-agent-specialization-versus-resident-revision-2026-12-02.md."
+  },
+  {
+    "id": "MADDILA-META-ENGINEERING-AGENT-IEEE-2026",
+    "publisher": "IEEE Transactions on Software Engineering publisher record",
+    "title": "Agentic Program Repair From Test Failures at Scale: A Neuro-Symbolic Approach With Static Analysis and Test Execution Feedback",
+    "published": "2026-05-26",
+    "url": "https://doi.org/10.1109/TSE.2026.3696849",
+    "note": "Publisher metadata for Maddila et al. The open arXiv author PDF supplied detailed audited tables; publisher version was not compared line by line. See docs/meta-engineering-agent-specialization-versus-resident-revision-2026-12-02.md."
   }
 ]
