@@ -2842,7 +2842,7 @@
     "title": "Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation",
     "published": "2026-11-20",
     "url": "https://arxiv.org/html/2611.25086",
-    "note": "Controlled Chrome Gemini Nano study on one laptop. The on-device model performed classification, tool selection, and one simulated multistep post-exploitation task; explicit plan 41/50 and open-ended goal 60% under the authors' conditions. No model-generated payload code, resident revision, or remote-access continuity. Reported per-prompt time and Defender observation are setting-specific, not Drexel rates."
+    "note": "Controlled Chrome Gemini Nano study on one laptop. Vendor on-device model performed classification, tool selection, and one simulated multistep task; explicit plan/checklist 41/50 versus open-ended goal 60% of 20 trials. Roughly 3 GB GPU paging and 1.4 seconds per prompt are one-host measures. No custom model, model-generated payload revision, or remote-access continuity; Defender observation is unquantified. See docs/browser-local-model-task-and-defender-boundary-2026-12-02.md."
   },
   {
     "id": "CHROME-BUILTIN-AI-REQUIREMENTS",
