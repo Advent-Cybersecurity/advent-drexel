@@ -6483,5 +6483,21 @@
     "published": "2026",
     "url": "https://github.com/shubmittal/agent-horizon-degradation/tree/7fd20f6953fcaeb69a9ef38c78a352d3963de1be",
     "note": "Pinned creator artifact; read-only inspection of RESULTS.md, summary.json, curve_fits.csv, cell_table.csv, runner.py, tasks.py, analysis.py. None executed. See docs/agent-horizon-degradation-projection-audit-2026-12-02.md."
+  },
+  {
+    "id": "AGRAWAL-SLOBENCH-PAPER-2026",
+    "publisher": "Agrawal, International Journal of Data Engineering and Intelligent Computing",
+    "title": "Can LLM-Generated Backend Services Meet Performance SLOs? A Controlled Study of Explicit Requirements and Measured-Feedback Repair",
+    "published": "2026-08-12",
+    "url": "https://worldcometresearchgroup.com/index.php/ijdeic/article/download/1016/987",
+    "note": "Three small services, five attempts and three conditions = 45 implementations, each with three final runtime repetitions. One measured-feedback repair improved P95 in 15/15 paired generations, median 16.8%, but two strict SLOs had 0/15 passes and 3/15 repairs specialized to known request. Fresh Uvicorn subprocess per candidate; hosted backend build unspecified. See docs/slobench-disclosed-workload-repair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "AGRAWAL-SLOBENCH-ARTIFACT-2026",
+    "publisher": "Agrawal, first-party benchmark and public pilot artifacts",
+    "title": "SLOBench: Reproducible Backend SLO Benchmark",
+    "published": "2026",
+    "url": "https://github.com/agrawal-priyank/slobench/tree/3d9ba402836c7f6c2b0dd1d54a6b76c33cae3347",
+    "note": "Pinned first-party pilot artifact with generated implementations, raw records, prompts and harness. Inspected as documentation only; nothing executed. See docs/slobench-disclosed-workload-repair-boundary-2026-12-02.md."
   }
 ]
