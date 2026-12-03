@@ -6091,5 +6091,21 @@
     "published": "2026-11-20",
     "url": "https://arxiv.org/html/2611.27860",
     "note": "Original protected-grader study; paired-verdict and distinct attack-campaign denominators are conditional, and running-service tasks are explicitly outside its implemented scope. See docs/splitbench-trusted-oracle-running-service-boundary-2026-12-02.md."
+  },
+  {
+    "id": "GUO-BACKENDFORGE-EMNLP-2026",
+    "publisher": "Findings of ACL: EMNLP 2026",
+    "title": "BackendForge: Benchmarking Agentic End-to-End Code Generation with Backend Services",
+    "published": "2026-10",
+    "url": "https://aclanthology.org/2026.findings-emnlp.2236.pdf",
+    "note": "Original peer-reviewed 56-service benchmark; 7,250 base and 589 reviewed added HTTP test items yield a large all-pass drop. See docs/backendforge-service-oracle-and-fresh-container-boundary-2026-12-02.md."
+  },
+  {
+    "id": "BACKENDFORGE-EVALUATION-PROTOCOL-2026",
+    "publisher": "BackendForge project",
+    "title": "Evaluation protocol, pinned repository snapshot",
+    "published": "2026-12-02",
+    "url": "https://github.com/PKU-ASE-RISE/BackendForge/blob/9be64fd11fa24cda16d6b0c5720ae889b95d55b0/docs/EVALUATION.md",
+    "note": "First-party documentation at read-only commit: each hidden HTTP test group starts a fresh service container, excluding same-process multi-version continuity. See docs/backendforge-service-oracle-and-fresh-container-boundary-2026-12-02.md."
   }
 ]
