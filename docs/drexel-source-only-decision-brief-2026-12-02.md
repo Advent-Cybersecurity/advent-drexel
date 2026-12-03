@@ -60,4 +60,6 @@ The frozen purposive 31-case ledger has **zero documented or reported after-each
 
 **Fourth:** report defender outcomes only as bounded observations of a named collection and policy state, with the same trial/version identifiers. Static classifiers, abstract graph rewrites, altered offline API traces, and incident alerts answer different questions.
 
+The [ANUBIS workshop study](anubis-detection-outcome-and-denominator-boundary-2026-12-02.md) formalizes why a quiet technique dashboard does not imply no alert or no telemetry. Its reported 71.6% final strict coverage excludes failed emulations while earlier 41.4% uses all technique entries; the authors' full-denominator final figure is 66.4%. The cited artifact repository was inaccessible during this audit, and the tuned rules are tested on the same selected scenarios. These are method and disclosure boundaries, not Drexel defender outcomes.
+
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.

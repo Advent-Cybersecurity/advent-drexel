@@ -6715,5 +6715,13 @@
     "published": "2026-05-11",
     "url": "https://arxiv.org/html/2605.10912",
     "note": "Sixty selected one-request long agent workflows under four Dockerized harnesses and remotely served models, with mixed artifact/state/model-judge grading. Headline 62.2% is a mean rubric score; same-model harness gap up to 18 points. No serial live payload revision or local model footprint. See docs/wildclawbench-harness-and-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "MADANI-ANUBIS-DETECTION-MAPPING-2026",
+    "publisher": "Madani, Ameur, and Bouzefrane; ANUBIS at ESORICS 2026 workshop paper",
+    "title": "Benchmarking Detection Engineering Improvements through Instrumented Adversary Emulation",
+    "published": "2026-09",
+    "url": "https://superviz.inria.fr/assets/pdf/anubis26/ESORICS_2026_paper_1019.pdf",
+    "note": "Four-way DET/DET*/TEL/NONE outcome separates alert, technique mapping, and telemetry in one Elastic lab. Headline final 71.6% uses executed-only denominator versus full earlier denominator; full-denominator final is 66.4%. Same-scenario targeted rules and inaccessible cited artifact limit transfer. No Drexel trial. See docs/anubis-detection-outcome-and-denominator-boundary-2026-12-02.md."
   }
 ]
