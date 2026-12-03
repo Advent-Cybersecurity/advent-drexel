@@ -6283,5 +6283,13 @@
     "published": "accessed 2026-12-02; page release 2026.12.02",
     "url": "https://www.useocular.com/horizon/sre",
     "note": "Page reports 26 configurations, 17 models, and 763 attempts as accessed; differs from frozen 2026-11-30 paper. Do not join counts or scores across releases. See docs/horizon-sre-live-service-oracle-version-boundary-2026-12-02.md."
+  },
+  {
+    "id": "TIAN-SRE-MARATHON-2026",
+    "publisher": "Tian et al., original arXiv preprint v1",
+    "title": "SRE-Marathon: A Continuous, Change-Driven Benchmark for Autonomous Site Reliability Agents",
+    "published": "2026-09-26",
+    "url": "https://arxiv.org/html/2609.33023",
+    "note": "Three live microservice applications, about 60 overlapping faults per 90-minute main run, persistent agent workspace and sealed fault/action/service ledger. Best 41.3/100 is ordered correlation/localization/repair composite; repair rare under chosen stress schedule. Workspace/service continuity is not a same-process serial update. See docs/sre-marathon-persistent-agent-versus-active-repair-2026-12-02.md."
   }
 ]
