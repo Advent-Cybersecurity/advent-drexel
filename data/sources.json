@@ -6267,5 +6267,21 @@
     "published": "2026-08; pages 5630-5638",
     "url": "https://ijcai.org/proceedings/2026/627",
     "note": "75 small models, five benchmarks including 1,000 single-turn BigCodeBench cases; BF16 on RTX A6000. Energy covers already-loaded GPU prefill/decode, excluding tokenization, tests, cold load, and whole-host cost. Larger LLM references use a different eight-H200 INT8 setup. Not a local serial repair result. See docs/slm-task-energy-and-coding-transfer-boundary-2026-12-02.md."
+  },
+  {
+    "id": "OCULAR-HORIZON-SRE-PAPER-2026",
+    "publisher": "Moyo, Murerwa, and Ocular AI Research, original versioned technical report",
+    "title": "Horizon-SRE: Putting Frontier Agents On Call, a Benchmark for Long-Horizon Incident Response",
+    "published": "2026-11-30; paper version",
+    "url": "https://byjsdgsbon244a0h.public.blob.vercel-storage.com/horizon/sre/2026.11.30/horizon-sre.pdf",
+    "note": "Live emulated retailer benchmark with 10 tasks, final-state fresh-traffic and collateral-change checks. Frozen paper: 22 configurations, 13 models, 644 graded attempts, 0 attempts at 0.95 near-solve. Scores are weighted rubrics, not outage-resolution rates. Current leaderboard expanded; do not mix cohorts. See docs/horizon-sre-live-service-oracle-version-boundary-2026-12-02.md."
+  },
+  {
+    "id": "OCULAR-HORIZON-SRE-LEADERBOARD-2026-12-02",
+    "publisher": "Ocular AI, first-party changing benchmark page",
+    "title": "Horizon-SRE benchmark leaderboard, 2 December state",
+    "published": "accessed 2026-12-02; page release 2026.12.02",
+    "url": "https://www.useocular.com/horizon/sre",
+    "note": "Page reports 26 configurations, 17 models, and 763 attempts as accessed; differs from frozen 2026-11-30 paper. Do not join counts or scores across releases. See docs/horizon-sre-live-service-oracle-version-boundary-2026-12-02.md."
   }
 ]
