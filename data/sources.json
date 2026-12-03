@@ -6635,5 +6635,13 @@
     "published": "2026-11-30",
     "url": "https://arxiv.org/html/2612.00510",
     "note": "Cloud-learned Qwen3-VL-4B policy updates delivered to three Jetson tiers; the paper's code-flip patches change quantized model-weight codes, not executable payload code. No local learner, process identity or remote-access revision chain. See docs/tierflow-edge-model-update-versus-executable-revision-2026-12-02.md."
+  },
+  {
+    "id": "SINGH-AGNI-ENVIRONMENT-NOVELTY-2026",
+    "publisher": "Singh et al., arXiv preprint v1",
+    "title": "When Successful Strategies Fail: Adaptation to Environmental Novelty in Terminal Agents",
+    "published": "2026-09-27",
+    "url": "https://arxiv.org/html/2609.33870",
+    "note": "Paired base/novel terminal tasks preserve instruction and grader, but are fresh runs on curated solvable changes. Seven-model average base-to-novel gaps and Qwen3-8B novelty-training gains are not arbitrary-host, resident-code, or remote-access results. See docs/agni-environmental-novelty-and-adaptation-boundary-2026-12-02.md."
   }
 ]
