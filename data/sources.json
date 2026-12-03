@@ -5506,7 +5506,7 @@
     "title": "RSIPod end to end on a real vLLM engine",
     "published": "2026-12-02 access to pinned commit",
     "url": "https://github.com/hao-ai-lab/rsipod/blob/bd7ac16d481190080b712659d080427b2d3476f0/repos/vllm/examples/rsipod-e2e/README.md",
-    "note": "Describes real-vLLM API case protocol and expressly limits eager single-GPU cases: no CUDA graphs/torch.compile proof, cumulative witnesses for some no-op paths, fresh comparison conditional on resources. Distinct from broader blog stress/race claims. See docs/rsipod-serial-live-edit-evidence-boundary-2026-12-02.md."
+    "note": "Earlier 2026-12-02 read-only inspection: describes real-vLLM API case protocol and expressly limits eager single-GPU cases: no CUDA graphs/torch.compile proof, cumulative witnesses for some no-op paths, fresh comparison conditional on resources. The canonical repository and pinned URL returned HTTP 404 on recheck at 19:29 EST; reason unknown. Distinct from broader accessible blog stress/race claims. See docs/rsipod-serial-live-edit-evidence-boundary-2026-12-02.md."
   },
   {
     "id": "NAM-YANG-HIDDEN-DEPENDENCIES-ESEM-2026",

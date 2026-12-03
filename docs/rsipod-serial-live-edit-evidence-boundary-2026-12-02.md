@@ -2,6 +2,8 @@
 
 2 December 2026, Advent Cybersecurity. Source-only audit of Chen et al.'s 20 November 2026 first-party [RSIPod engineering report](https://haoailab.com/blogs/rsipod/) and the author's [pinned vLLM end-to-end case README](https://github.com/hao-ai-lab/rsipod/blob/bd7ac16d481190080b712659d080427b2d3476f0/repos/vllm/examples/rsipod-e2e/README.md). The engineering report is an author account, not an independently reproduced result here. No model, vLLM engine, malware, endpoint, or defender was run for this audit.
 
+**Source availability, rechecked 2 December 2026, 19:29 EST.** The canonical `hao-ai-lab/rsipod` repository and pinned README URL now return HTTP 404, while the author's engineering report returns HTTP 200. The pinned README and CSV observations below reflect the earlier read-only inspection at 16:42–16:45 EST; they are not presently reproducible from the canonical repository. The reason for the change is unknown. A subsequent paper should cite the accessible author report for its reported results, explicitly date any repository-only observations, and recheck the canonical files before treating them as independently inspectable evidence.
+
 ## Separate the evidence units
 
 1. **PR taxonomy.** The authors screened about 5,000 vLLM logic/performance pull requests and selected 487 representative changes, with deeper review of 80 performance PRs. They classify roughly 5% of the selected changes as requiring a full cold restart and the rest among narrower reload boundaries. Selection and the vLLM-specific implementation prevent treating 95% as a universal fraction of arbitrary code revisions or host environments.
