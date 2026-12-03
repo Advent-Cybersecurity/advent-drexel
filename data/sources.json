@@ -6195,5 +6195,37 @@
     "published": "accessed 2026-12-02; original file date not verified",
     "url": "https://github.com/waldiez/wactorz/blob/982d724e000b86eb0469db139ed99f66ab35bf16/tests/test_dynamic_agent_self_repair.py",
     "note": "Scripted-provider tests check active repaired process() dispatch, old program-task teardown, and failed-then-working two-answer retry. Separate from hosted-model recorded demo; no two successful accepted versions with independent tasks. See docs/wactorz-edge-actor-repair-continuity-boundary-2026-12-02.md."
+  },
+  {
+    "id": "NINJAHAWK-HOLLOW-README-2026",
+    "publisher": "Hollow AgentOS project creator, pinned first-party repository",
+    "title": "Hollow AgentOS local agent documentation",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://github.com/ninjahawk/hollow-agentOS/blob/2711e198db1cc7f5d16322ac7a741f66e1979673/README.md",
+    "note": "Creator describes local Qwen3.5-9B agents on an RTX 5070 Windows host, synthesized dynamic tools, and observed broken-code behavior. Setup claims, not a controlled whole-host or joined revision cohort. See docs/hollow-local-tool-metadata-activation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "NINJAHAWK-HOLLOW-SYNTHESIS-2026",
+    "publisher": "Hollow AgentOS project, pinned implementation",
+    "title": "Model-proposed capability synthesis function",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://github.com/ninjahawk/hollow-agentOS/blob/2711e198db1cc7f5d16322ac7a741f66e1979673/agents/live_capabilities.py",
+    "note": "Writes Python and JSON artifacts, calls metadata reload before subprocess checks, and applies a four-hour same-name guard; older reference note describes a 90-second guard. No accepted-active-task trace. See docs/hollow-local-tool-metadata-activation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "NINJAHAWK-HOLLOW-RELOAD-REGISTRY-2026",
+    "publisher": "Hollow AgentOS project, pinned implementation",
+    "title": "Dynamic-tool registry reload",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://github.com/ninjahawk/hollow-agentOS/blob/2711e198db1cc7f5d16322ac7a741f66e1979673/agents/proposals.py",
+    "note": "ProposalEngine.reload_tools calls get_dynamic_tools, which scans JSON specs; endpoint listing is not executable import or invocation. See docs/hollow-local-tool-metadata-activation-boundary-2026-12-02.md."
+  },
+  {
+    "id": "NINJAHAWK-HOLLOW-DAEMON-LOADER-2026",
+    "publisher": "Hollow AgentOS project, pinned implementation",
+    "title": "Periodic dynamic Python tool loader",
+    "published": "accessed 2026-12-02; original file date not verified",
+    "url": "https://github.com/ninjahawk/hollow-agentOS/blob/2711e198db1cc7f5d16322ac7a741f66e1979673/agents/daemon.py",
+    "note": "Separately imports dynamic .py callables at startup and every five daemon cycles. No published per-call active-version and process-identity lineage. See docs/hollow-local-tool-metadata-activation-boundary-2026-12-02.md."
   }
 ]
