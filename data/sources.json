@@ -6499,5 +6499,13 @@
     "published": "2026",
     "url": "https://github.com/agrawal-priyank/slobench/tree/3d9ba402836c7f6c2b0dd1d54a6b76c33cae3347",
     "note": "Pinned first-party pilot artifact with generated implementations, raw records, prompts and harness. Inspected as documentation only; nothing executed. See docs/slobench-disclosed-workload-repair-boundary-2026-12-02.md."
+  },
+  {
+    "id": "VUKROSIC-TINY-CODING-AGENT-2026",
+    "publisher": "Vuk Rosić, first-party research repository",
+    "title": "A 126-Second Coding-Trace Intervention for a 0.8B Agent",
+    "published": "2026",
+    "url": "https://github.com/vukrosic/tiny-coding-agent-lab/tree/765bcbfc0c4a0642d54cba5471ca65f4509ab5c5",
+    "note": "Creator-reported, unreplicated here: 96 supervised action examples, RTX 3060 QLoRA training, 0/36 to 24/36 exact repairs on 12 simple within-family variants sampled at three seeds. Base never writes a candidate, so protocol learning and repair-pattern gain are not isolated. No on-endpoint co-residence or serial live process revision. See docs/tiny-coding-agent-synthetic-repair-transfer-boundary-2026-12-02.md."
   }
 ]
