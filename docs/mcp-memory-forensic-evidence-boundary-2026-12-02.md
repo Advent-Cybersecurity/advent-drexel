@@ -1,0 +1,15 @@
+# Volatile agent traces can support, but cannot complete, the Drexel evidence chain
+
+2 December 2026, Advent Cybersecurity. Source-only audit of Satter et al., [“With or without logs: Memory forensic reconstruction of Model Context Protocol (MCP) activity in agentic LLM systems”](https://www.sciencedirect.com/science/article/pii/S2666281726000879/pdf), *Forensic Science International: Digital Investigation* 57 (2026), article 302130. No memory image, client, model, malware, or endpoint was acquired or tested for this review.
+
+## What was measured
+
+MCPRecon carves and validates plaintext JSON-RPC objects from a post-activity Ubuntu VM memory snapshot, retaining process, memory-region, and byte-offset provenance. Its target is an MCP client's tool discovery, call arguments, and paired responses, across Codex CLI and VS Code Copilot with local stdio or HTTP-style servers. The authors recorded ground truth for a three-prompt sequence in each of six client–server configurations. Table 3 reports recovered artifacts for all 18 prompt-configuration cells when workflows were captured separately. Table 4's combined multi-client image recovers 12 of the 18 corresponding cells. These cells are a small controlled artifact-recovery exercise, not independent field encounters, malware detections, or a population sensitivity estimate.
+
+The study's malicious-server demonstration further shows that a reconstructed abnormal tool call can reveal an action that was not clear from the client interface alone. It is an MCP prompt-injection and forensic-reconstruction experiment, not evidence of model-authored executable-code changes in a remote-access program. The paper gives no artifact hash linked to an active code version, process-instance continuity across revisions, or independently verified remote task after each revision.
+
+## What this changes for Drexel
+
+When an agent uses MCP and its messages remain in memory, recovered request–response pairs may corroborate **which tool was invoked with which arguments and reported output**. They cannot by themselves prove that a generated artifact's exact bytes were accepted, that a new body was invoked in an identified continuing process, or that a remote task was completed. A model call, a tool call, and an active code revision remain separate events. MCPRecon also does not cover model/tool paths that do not materialize MCP JSON-RPC objects in recoverable plaintext.
+
+The authors warn that memory churn, garbage collection, or concurrent activity may erase or fragment artifacts; a missing recovered record does not prove no interaction occurred. MCP itself does not require timestamps, and sequential request identifiers cannot be assumed. Consequently, a future Drexel claim should prefer contemporaneous, external, version-bound logs and process-instance records, with memory recovery as possible corroboration. It should mark an unrecoverable link **unknown**, rather than treating absence from one snapshot as a negative result. This is an observation-design inference from the paper, not a measured Drexel result.
