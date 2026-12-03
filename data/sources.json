@@ -6707,5 +6707,13 @@
     "published": "2026-06-13",
     "url": "https://arxiv.org/html/2606.15376",
     "note": "Prepared ToolSmith/Worker middleware grows 25 constrained tools over 71 selected AIOpsLab tasks and reports 63/71 versus 45/71 passes; a separate 100-trial contention evaluation has five missed conflict judgments. Hosted models and 125-GiB server, no OS-process or active-payload revision witness. See docs/coagent-online-tool-and-state-boundary-2026-12-02.md."
+  },
+  {
+    "id": "DING-WILDCLAWBENCH-HARNESS-ORACLE-2026",
+    "publisher": "Ding et al., arXiv preprint v1 and first-party benchmark release",
+    "title": "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
+    "published": "2026-05-11",
+    "url": "https://arxiv.org/html/2605.10912",
+    "note": "Sixty selected one-request long agent workflows under four Dockerized harnesses and remotely served models, with mixed artifact/state/model-judge grading. Headline 62.2% is a mean rubric score; same-model harness gap up to 18 points. No serial live payload revision or local model footprint. See docs/wildclawbench-harness-and-oracle-boundary-2026-12-02.md."
   }
 ]

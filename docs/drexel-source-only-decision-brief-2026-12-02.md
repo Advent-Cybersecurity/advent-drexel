@@ -56,6 +56,8 @@ The frozen purposive 31-case ledger has **zero documented or reported after-each
 
 [RECEIPT](receipt-tool-return-versus-completed-effect-2026-12-02.md) supplies a second caution from benign service operations: selected commands can return status zero without their requested effect, and model success claims can differ from hidden final-state checks. It does not measure remote-access or active revision, but it motivates recording a fresh independent outcome per version rather than trusting a tool return or agent summary.
 
+[WildClawBench](wildclawbench-harness-and-oracle-boundary-2026-12-02.md) adds a 60-task long-agent measurement contrast: a same-model score changes by up to 18 points with the harness, and greater reasoning time can exhaust a fixed task budget. Its 62.2% headline is a mean partial-credit grade under remotely served inference, not a binary task-completion rate or a local Drexel result. The grader combines artifacts, service state and semantic judging; it does not record two active payload versions.
+
 **Fourth:** report defender outcomes only as bounded observations of a named collection and policy state, with the same trial/version identifiers. Static classifiers, abstract graph rewrites, altered offline API traces, and incident alerts answer different questions.
 
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.
