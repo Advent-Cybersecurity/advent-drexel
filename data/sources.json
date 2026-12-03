@@ -6251,5 +6251,13 @@
     "published": "2026-03-24; 29(2), article 16",
     "url": "https://doi.org/10.1145/3799692",
     "note": "Offline technique classification on Cuckoo execution traces altered after collection, not re-executed modified binaries or a configured endpoint defense. Reports selected process-splitting F1 84.28% and FNR 17.38%, with missed techniques in a Sality case. Direct ACM retrieval returned HTTP 403 on 2026-12-02; publisher search-indexed text inspected. See docs/mamba-behavior-obfuscation-defender-boundary-2026-12-02.md."
+  },
+  {
+    "id": "LE-PAIR-BENCH-2026",
+    "publisher": "Le et al., original arXiv preprint v1",
+    "title": "Benchmarking Code Improvement with Progressive, Adaptive, and Interactive Feedback",
+    "published": "2026-07-01",
+    "url": "https://arxiv.org/html/2607.01360",
+    "note": "440 selected Codeforces-derived Python wrong-answer programs, up to ten feedback turns; feedback model sees a reference program and hidden failing cases. Qwen3 Coder 30B 35.90% initial/90.90% final fix under controlled hints, not unassisted or live-resident success. See docs/pairbench-interactive-repair-oracle-boundary-2026-12-02.md."
   }
 ]
