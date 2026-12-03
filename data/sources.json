@@ -6995,5 +6995,13 @@
     "published": "2026; checked 2026-12-02",
     "url": "https://etd.ohiolink.edu/acprod/odb_etd/r/etd/search/10?clear=10&p10_accession_num=ucin1787577302717967",
     "note": "Original PDF read. Five 20-generation offline reconstructions of safe recurring-execution stand-ins, with separate compilation, functional, and telemetry-derived fitness stages; Table 6.1 best-champion scores are composite, not Drexel task rates. No continuing remote-access process, two active model-caused code revisions, or after-each remote task. See docs/schladt-telemetry-guided-reconstruction-boundary-2026-12-02.md."
+  },
+  {
+    "id": "SCHLADT-GIMC-PINNED-2026",
+    "publisher": "Schladt; first-party implementation repository",
+    "title": "GIMC: Genetically Improved Malicious Code",
+    "published": "2026-05-18 pinned commit; checked 2026-12-02",
+    "url": "https://github.com/schladt/GIMC/tree/0d7cf48e4166b77fb22e243176d6171b19f45248",
+    "note": "Read-only 120-entry tree inventory and analytics-notebook metadata; saved notebook outputs exist, but no separate generation checkpoint or candidate-run file appears in the inspected tree. No code or stand-in bundles opened or run. See docs/schladt-telemetry-guided-reconstruction-boundary-2026-12-02.md."
   }
 ]
