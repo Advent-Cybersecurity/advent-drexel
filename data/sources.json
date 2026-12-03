@@ -6987,5 +6987,13 @@
     "published": "2026 pinned commit; checked 2026-12-02",
     "url": "https://github.com/flex-rsi/rsi-bench/tree/ebff61558d15dfd0ad64f636ca8318aec0386adb",
     "note": "Read-only inventory of released harness, tasks, protocol and tests; no raw per-run trajectory or version-to-task ledger in inspected tree. Benchmark rounds and task-solution scores do not identify a resident remote-access process. See docs/flex-rsi-harness-transfer-versus-resident-revision-2026-12-02.md."
+  },
+  {
+    "id": "SCHLADT-TELEMETRY-RECONSTRUCTION-DISSERTATION-2026",
+    "publisher": "Schladt; University of Cincinnati doctoral dissertation via OhioLINK",
+    "title": "Genetically Improved Malicious Code: Reconstructing Malicious Procedures from Endpoint Telemetry via LLM-Seeded AST Evolution",
+    "published": "2026; checked 2026-12-02",
+    "url": "https://etd.ohiolink.edu/acprod/odb_etd/r/etd/search/10?clear=10&p10_accession_num=ucin1787577302717967",
+    "note": "Original PDF read. Five 20-generation offline reconstructions of safe recurring-execution stand-ins, with separate compilation, functional, and telemetry-derived fitness stages; Table 6.1 best-champion scores are composite, not Drexel task rates. No continuing remote-access process, two active model-caused code revisions, or after-each remote task. See docs/schladt-telemetry-guided-reconstruction-boundary-2026-12-02.md."
   }
 ]
