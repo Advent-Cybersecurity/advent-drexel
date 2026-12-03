@@ -6019,5 +6019,29 @@
     "published": "2026-06-22",
     "url": "https://arxiv.org/html/2606.23075",
     "note": "Selected agent-skill-path comparison: 1/40 blocked on a scanned install path, 40/40 persisted on a separate unscanned path. These are not endpoint defender outcomes; stated run total and repetitions do not reconcile. See docs/self-evolving-agent-scanner-scope-2026-12-02.md."
+  },
+  {
+    "id": "OPENCLAW-PLUGIN-RELEASE-2026-08",
+    "publisher": "OpenClaw",
+    "title": "v2026.8.1: Plugins and Integrations",
+    "published": "2026-08-31",
+    "url": "https://docs.openclaw.ai/releases/2026.8.1/plugins-and-integrations",
+    "note": "First-party release account of binding in-flight plugin work to its starting generation and moving later work after successful replacement. Not a model-to-two-version remote-access trace. See docs/openclaw-plugin-generation-continuity-boundary-2026-12-02.md."
+  },
+  {
+    "id": "OPENCLAW-PLUGIN-ARCHITECTURE-2026-12",
+    "publisher": "OpenClaw",
+    "title": "Plugin architecture, pinned source snapshot",
+    "published": "2026-12-02",
+    "url": "https://github.com/openclaw/openclaw/blob/931dfb455fd7852aa5d781e372ceceefee1a657e/docs/plugins/architecture.md",
+    "note": "Read-only 2 December snapshot states native plugins run in the Gateway process; mechanism documentation is not an observed joined update run. See docs/openclaw-plugin-generation-continuity-boundary-2026-12-02.md."
+  },
+  {
+    "id": "OPENCLAW-PLUGIN-INTERNALS-2026-12",
+    "publisher": "OpenClaw",
+    "title": "Plugin architecture internals, pinned source snapshot",
+    "published": "2026-12-02",
+    "url": "https://github.com/openclaw/openclaw/blob/931dfb455fd7852aa5d781e372ceceefee1a657e/docs/plugins/architecture-internals.md",
+    "note": "Read-only 2 December snapshot distinguishes candidate admission, in-flight drain, old registration disposal, new publication, deferral, and rollback. See docs/openclaw-plugin-generation-continuity-boundary-2026-12-02.md."
   }
 ]
