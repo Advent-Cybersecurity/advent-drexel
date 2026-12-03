@@ -6339,5 +6339,21 @@
     "published": "accessed 2026-12-02",
     "url": "https://github.com/Root0ne/gguf-radar/tree/df885d6df5a831d82c309687c3b2fe7e3f044b2d",
     "note": "Repository describes static checks of model files and templates without executing them. It supports the first-party scan method, not a field infection count or any local model-authored active payload revision. Not run for this source review. See docs/malicious-model-file-versus-local-adaptive-payload-2026-12-02.md."
+  },
+  {
+    "id": "QIN-GOVERNED-CAPABILITY-EVOLUTION-V6-2026",
+    "publisher": "Qin et al., Information and Software Technology accepted manuscript",
+    "title": "Governed Capability Evolution: Lifecycle-Time Compatibility Checking and Rollback for AI-Component-Based Systems, with a Proof-of-Concept Evaluation on Embodied Agents",
+    "published": "arXiv v6 2026-09-29; Information and Software Technology 200 (2026) 108337",
+    "url": "https://arxiv.org/html/2604.08059v6",
+    "note": "Current accepted manuscript: behavioral simulation and PyBullet track; seeded fault-operator candidates, not LLM authorship. Five rounds reset to baseline after each independent admission trial; persistent agent/dispatcher are architectural context, not evaluated code. V3 differs materially. See docs/governed-capability-evolution-serial-upgrade-boundary-2026-12-02.md."
+  },
+  {
+    "id": "QIN-GOVERNED-CAPABILITY-EVOLUTION-PINNED-ARTIFACT-2026",
+    "publisher": "Qin et al., first-party research artifact",
+    "title": "Governed capability evolution simulation and evaluation scripts",
+    "published": "accessed 2026-12-02",
+    "url": "https://github.com/s20sc/governed-capability-evolution/tree/7db752e0b750ca20bc1ae6d939fcbeeae4dab025",
+    "note": "Pinned repository README describes seeded candidate generator, behavioral/PyBullet tracks, and shipped v6-style results. Source inspected read-only; no code or simulation executed. See docs/governed-capability-evolution-serial-upgrade-boundary-2026-12-02.md."
   }
 ]
