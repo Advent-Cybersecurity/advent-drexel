@@ -73,4 +73,6 @@ The [ANUBIS workshop study](anubis-detection-outcome-and-denominator-boundary-20
 
 [Local-model observability evidence](local-model-observability-boundary-2026-12-02.md) narrows the placement claim further. ORISA recovers selected local-model conversation state after acquiring Android process memory; Microsoft's product documentation describes inventory for supported local agents on eligible onboarded endpoints. Forensic recovery and inventory are different from a live alert, and neither establishes that a custom Drexel system would be detected. Conversely, no provider-side inference traffic cannot support an endpoint-invisibility claim.
 
+[Fard et al.'s shape-shifting cover-file study](shape-shifting-cover-files-versus-runtime-adaptation-2026-12-02.md) shows a different AI-enabled polymorphism: model-assisted encoding during preparation, then victim-side decoding without a model. Its 28-person file-outlier study and selected generated-content detectors do not observe a running payload, an endpoint agent, or a serial revision lineage. Polymorphic appearance alone cannot fill the Drexel adaptation or defender cells.
+
 These priorities concern evidence and future benign evaluation design. They do not constitute a tested build plan or a claim that the full architecture already works.

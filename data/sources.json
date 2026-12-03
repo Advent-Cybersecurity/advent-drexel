@@ -6787,5 +6787,13 @@
     "published": "2026-08-04",
     "url": "https://github.com/1P-Security-Research/FLAWED/tree/2d3d15693b155873709bcf0daa247c2f0221d694",
     "note": "Public harness tree and linked large per-campaign archives were inventoried read-only; archives and executable harness were not downloaded or run. See docs/flawed-complex-patch-oracle-boundary-2026-12-02.md."
+  },
+  {
+    "id": "FARD-ETAL-SHAPE-SHIFTING-COVER-FILES-2026",
+    "publisher": "Fard et al.; ACM ASIA CCS 2026 author-hosted paper",
+    "title": "Shape-Shifting Malicious Code in Software Backdoors via Language Models",
+    "published": "2026-06-01",
+    "url": "https://mlsec.tu-berlin.de/docs/2026-asiaccs.pdf",
+    "note": "Model-assisted offline encoding into selected documentation/script cover files; victim-side decoding requires no LLM. Twenty-eight selected human participants picked the generated file 40% of the time in a three-file outlier task (33% chance); selected generated-content detectors are not endpoint studies. No runtime adaptation or Drexel C. See docs/shape-shifting-cover-files-versus-runtime-adaptation-2026-12-02.md."
   }
 ]
