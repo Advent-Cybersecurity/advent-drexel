@@ -6403,5 +6403,13 @@
     "published": "2026-11-28",
     "url": "https://arxiv.org/html/2611.38898v1",
     "note": "315 ten-feature trajectories across 3 models x 5 arms x 21; one accepted-state open regression at feature endpoint, but missing later feature acquisition. Each requested command uses a fresh container; repository/conversation persist. Disclosed amendments and dependence/cost limits. See docs/stable-retention-versus-feature-acquisition-2026-12-02.md."
+  },
+  {
+    "id": "ZHANG-JIANG-LINGLONG-AGENT-SERVICE-V2-2026",
+    "publisher": "Zhang and Jiang, original arXiv v2 research report",
+    "title": "Linglong Agent Service: A Runtime for Centralized Agent Reasoning and Distributed Execution",
+    "published": "2026-11-26",
+    "url": "https://arxiv.org/html/2611.21129v2",
+    "note": "Process-scale debugger can execute inspection tools in incident process; source repair and prompt-level reproduction request do not activate loaded code. Runtime patch activation/recovery unimplemented; mechanism checks scripted and model-driven repair rows zero. See docs/linglong-process-inspection-versus-activation-2026-12-02.md."
   }
 ]
