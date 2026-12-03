@@ -6803,5 +6803,21 @@
     "published": "2026",
     "url": "https://prg.comp.isct.ac.jp/papers/pdf/ppl2026-kasuya.pdf",
     "note": "Restricted CPython class prototype with versions precompiled before execution, not runtime introduction of new code. Eleven manually assessed rich attribute updates, 9/11 bidirectional mappings after specified extensions; basic-operation throughput about 0.25–0.41x vanilla Python. No model or Drexel chain. See docs/multi-version-object-state-boundary-2026-12-02.md."
+  },
+  {
+    "id": "KALIYEV-MARYANSKYY-EVOLVETOOL-CONFORMANCE-2026",
+    "publisher": "Kaliyev and Maryanskyy; arXiv v2, KDD 2026 Agentic AI Evaluation and Trustworthiness workshop",
+    "title": "Beyond Task Completion: A Verification-vs.-Conformance Gap in Tool-Evolving Agents",
+    "published": "2026-07-04",
+    "url": "https://arxiv.org/abs/2604.00392",
+    "note": "Selected Haiku 4.5 tool-creation pilot: 215/222 preserved tools zero-correct on capability-aligned held-out inputs in a separate re-execution; full 99-task design exceeds the strict verified subset. No resident payload revision or Drexel outcome. See docs/evolvetool-task-versus-artifact-conformance-2026-12-02.md."
+  },
+  {
+    "id": "EVOLVETOOL-PINNED-CONFORMANCE-AGGREGATE-2026",
+    "publisher": "EvolveTool-Bench first-party repository at pinned commit",
+    "title": "Conformance aggregate for in-regime tool-creation pilot",
+    "published": "2026",
+    "url": "https://github.com/abekek/evolvetool-bench/blob/3f572a8c7e3c9e940c88805a2d3c1b9664abfc57/results_inregime_pilot/conformance_aggregate.json",
+    "note": "Read-only inspection confirms 84 CREATOR-style, 119 one-shot, 19 ToolMaker-style distinct tools and 77, 119, 19 zero-correct records respectively. No benchmark or generated tool was executed. See docs/evolvetool-task-versus-artifact-conformance-2026-12-02.md."
   }
 ]
