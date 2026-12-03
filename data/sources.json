@@ -6971,5 +6971,21 @@
     "published": "2026-10-29 (v1.2); checked 2026-12-02",
     "url": "https://arxiv.org/pdf/2610.39468",
     "note": "One developer's 45 VS Code Copilot sessions: 893 code-editing episodes, 322 completed edit-backed to-dos, and 40/3548 edit requests not acknowledged successful. Corrected 23.4% no-after-edit-check estimate is corpus/classifier-specific; a check is not correctness. Private raw corpus and path-level lineage; no same-process remote-access revision. See docs/soei-acknowledgement-and-proof-boundary-2026-12-02.md."
+  },
+  {
+    "id": "ZHANG-FLEX-RSI-2026-V1",
+    "publisher": "Zhang et al.; original arXiv preprint",
+    "title": "Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents",
+    "published": "2026-11-06 (v1); checked 2026-12-02",
+    "url": "https://arxiv.org/html/2611.08946v1",
+    "note": "Executor edits task solution; improver edits next-round harness under fixed weights. Six of seven selected editable/frozen pairs have higher final test scores, with different realized round counts in all seven; stronger-to-weaker harness transfer helps on two of four selected tasks. No identified same-process remote-access code revision. See docs/flex-rsi-harness-transfer-versus-resident-revision-2026-12-02.md."
+  },
+  {
+    "id": "FLEX-RSI-PINNED-BENCHMARK-2026",
+    "publisher": "Flex-RSI team; first-party benchmark source",
+    "title": "Flex-RSI Bench",
+    "published": "2026 pinned commit; checked 2026-12-02",
+    "url": "https://github.com/flex-rsi/rsi-bench/tree/ebff61558d15dfd0ad64f636ca8318aec0386adb",
+    "note": "Read-only inventory of released harness, tasks, protocol and tests; no raw per-run trajectory or version-to-task ledger in inspected tree. Benchmark rounds and task-solution scores do not identify a resident remote-access process. See docs/flex-rsi-harness-transfer-versus-resident-revision-2026-12-02.md."
   }
 ]

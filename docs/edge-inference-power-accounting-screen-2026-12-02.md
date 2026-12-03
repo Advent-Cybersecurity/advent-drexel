@@ -1,6 +1,6 @@
 # Edge-inference study: sustained decode versus complete local-agent cost
 
-2 December 2026, Advent Cybersecurity. Source-only screen of Tummalapalli et al., [*LLM Inference at the Edge*, arXiv:2603.23640v2](https://arxiv.org/html/2603.23640). We did not run its models, devices, code, or benchmarks.
+2 December 2026, Advent Cybersecurity. Source-only screen of Tummalapalli et al., [*LLM Inference at the Edge*, arXiv:2603.23640v2](https://arxiv.org/html/2603.23640). The disputed table values were cross-checked in the [v2 PDF](https://arxiv.org/pdf/2603.23640v2), not inferred from HTML conversion alone. We did not run its models, devices, code, or benchmarks.
 
 ## What was measured
 
